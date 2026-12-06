@@ -1,38 +1,159 @@
 {
-  "syncedAt": "2026-12-06T03:01:58.764Z",
+  "syncedAt": "2026-12-06T12:58:49.932Z",
   "items": [
     {
-      "source": "Hacker News",
-      "title": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
-      "link": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
-      "summary": "Article URL: https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd\nComments URL: https://news.ycombinator.com/item?id=50780292\nPoints: 3\n# Comments: 2",
-      "publishedAt": "2026-12-06T02:29:31.000Z",
-      "image": "https://www.nsf.gov/themes/custom/nsf_theme/logo-200x200.png",
+      "source": "Ars Technica",
+      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+      "publishedAt": "2026-12-06T12:15:42.000Z",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/encave.jpg",
       "sourceCount": 1,
       "related": [],
-      "latestActivity": "2026-12-06T02:29:31.000Z"
+      "latestActivity": "2026-12-06T12:15:42.000Z"
+    },
+    {
+      "source": "Wired",
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+      "publishedAt": "2026-12-06T12:00:00.000Z",
+      "image": "https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/191:100/w_1280,c_limit/GettyImages-1245691514.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-06T12:00:00.000Z"
+    },
+    {
+      "source": "Wired",
+      "title": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated",
+      "link": "https://www.wired.com/gallery/the-best-space-heaters/",
+      "summary": "These portable heaters will heat a room quickly, quietly, and safely.",
+      "publishedAt": "2026-12-06T11:30:00.000Z",
+      "image": "https://media.wired.com/photos/6b130f94b3df1e6e4a7f3d83/191:100/w_1280,c_limit/The-Best-Space-Heaters-for-Portable-Warmth.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-06T11:30:00.000Z"
+    },
+    {
+      "source": "Wired",
+      "title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
+      "link": "https://www.wired.com/review/akai-mpc-sample/",
+      "summary": "After two months with this sampler, it’s the one I’d recommend to anyone who wants to make beats with something other than their laptop.",
+      "publishedAt": "2026-12-06T11:05:00.000Z",
+      "image": "https://media.wired.com/photos/6b130e45cfff6bd3b7898cd6/191:100/w_1280,c_limit/Review--Akai-Professional-MPC-Sample-Standalone-Sampler.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-06T11:05:00.000Z"
+    },
+    {
+      "source": "Wired",
+      "title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
+      "link": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/",
+      "summary": "Astronomers have largely ignored the interstellar medium, but new research shows that this matter between stars—long assumed to be inert—is constantly changing.",
+      "publishedAt": "2026-12-06T10:30:00.000Z",
+      "image": "https://media.wired.com/photos/6b0fee200f68a2c8b8582e86/191:100/w_1280,c_limit/Mapping-ISM-cr.NASA-Lede.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-06T10:30:00.000Z"
+    },
+    {
+      "source": "Wired",
+      "title": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond",
+      "link": "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/",
+      "summary": "The biologist saw creatures he never expected to encounter and, in some cases, didn’t even recognize—thriving in a vibrant ecosystem despite being surrounded by concrete.",
+      "publishedAt": "2026-12-06T10:00:00.000Z",
+      "image": "https://media.wired.com/photos/6b13424f1b7b568cd5ab6141/191:100/w_1280,c_limit/Climate-Desk-Science-Home-Depot-Thumbnail.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-06T10:00:00.000Z"
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: Bebox – back end in a box, inside a single process",
-      "link": "https://bebox.run",
-      "summary": "api router, database, route handlers, and more, all in one process.\ncache settings, auth checks, rate limiting, etc are configured in a TOML.\nwrite your handlers in virtually any l…",
-      "publishedAt": "2026-12-06T02:25:51.000Z",
-      "image": "https://bebox.run/bebox-dark-512.png",
+      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2 (Benchmark)",
+      "link": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+      "summary": "Article URL: https://bair.berkeley.edu/blog/2026/12/03/fcs2/\nComments URL: https://news.ycombinator.com/item?id=50782250\nPoints: 9\n# Comments: 6",
+      "publishedAt": "2026-12-06T09:03:28.000Z",
+      "image": "https://bair.berkeley.edu/static/blog/fcs2/fcs2-social.png",
       "sourceCount": 1,
       "related": [],
-      "latestActivity": "2026-12-06T02:25:51.000Z"
+      "latestActivity": "2026-12-06T09:03:28.000Z"
     },
     {
       "source": "Hacker News",
-      "title": "Open Music Theory",
-      "link": "https://viva.pressbooks.pub/openmusictheory/",
-      "summary": "Article URL: https://viva.pressbooks.pub/openmusictheory/\nComments URL: https://news.ycombinator.com/item?id=50780145\nPoints: 18\n# Comments: 3",
-      "publishedAt": "2026-12-06T02:03:12.000Z",
-      "image": "https://viva.pressbooks.pub/app/uploads/sites/12/2021/07/OMT-cover-lower-res-1.png",
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "summary": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m\nComments URL: https:…",
+      "publishedAt": "2026-12-06T07:53:47.000Z",
+      "image": "https://tldrdailynews.com/og/6fbTyuuPmzy4uwogD.png",
       "sourceCount": 1,
       "related": [],
-      "latestActivity": "2026-12-06T02:03:12.000Z"
+      "latestActivity": "2026-12-06T07:53:47.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Minisign 2 Is Here",
+      "link": "https://00f.net/2026/12/04/minisign2/",
+      "summary": "Article URL: https://00f.net/2026/12/04/minisign2/\nComments URL: https://news.ycombinator.com/item?id=50781605\nPoints: 106\n# Comments: 12",
+      "publishedAt": "2026-12-06T06:49:14.000Z",
+      "image": "https://00f.net/favicon.ico",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-06T06:49:14.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
+      "link": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
+      "summary": "Article URL: https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812\nComments URL: https://news.ycombinator.com/item?id=50781441\nPoints: 28\n# Comments: 16",
+      "publishedAt": "2026-12-06T06:12:48.000Z",
+      "image": "https://noc.org/images/og/og-noc-wp-rocket-vulnerability-exploit-cve-2026-125812.png",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-06T06:12:48.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "summary": "Article URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94\nComments URL: https://news.ycombinator.com/item?id=50781297\nPoints: 245\n# C…",
+      "publishedAt": "2026-12-06T05:37:18.000Z",
+      "image": "https://opengraph.githubassets.com/86c7547bd948f2cb48bb98652a42f0a022d83b914a3492fc361060a1d9d50c54/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-06T05:37:18.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "summary": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/\nComments URL: https://news.ycombinator.com/item?id=50780836\nPoints: 275\n# Comments: 86",
+      "publishedAt": "2026-12-06T04:03:56.000Z",
+      "image": "https://microsoft.ai/wp-content/uploads/2026/12/Transcribe_2.5_Header_2.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-06T04:03:56.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "summary": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key\nComments URL: https://news.ycombinator.com/item?id=50780294\nPoints: 83\n# Comments: 22",
+      "publishedAt": "2026-12-06T02:30:00.000Z",
+      "image": "https://hazyresearch.stanford.edu/hazy-logo.png",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-06T02:30:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "summary": "Article URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond\nComments URL: https://news.ycombinator.com/i…",
+      "publishedAt": "2026-12-06T02:14:12.000Z",
+      "image": "https://media.esa.int/global/public/common/image/2026/11/402784/image-thumb__402784__social_share/gaia-dr4-rgb-cartesian-2000x1000.5eca8c7c.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-06T02:14:12.000Z"
     },
     {
       "source": "Engadget",
@@ -68,17 +189,6 @@
       "latestActivity": "2026-12-06T00:45:00.000Z"
     },
     {
-      "source": "Hacker News",
-      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-      "link": "https://github.com/ActionRetro/nugget-linux",
-      "summary": "Article URL: https://github.com/ActionRetro/nugget-linux\nComments URL: https://news.ycombinator.com/item?id=50779630\nPoints: 59\n# Comments: 13",
-      "publishedAt": "2026-12-06T00:37:45.000Z",
-      "image": "https://opengraph.githubassets.com/a6e14ea9c07a43b921cae5977f13472e72cf7b733b629a0f7ae66a560b236284/ActionRetro/nugget-linux",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-06T00:37:45.000Z"
-    },
-    {
       "source": "Engadget",
       "title": "5 Android phones that outlast the iPhone 18 Pro on battery life",
       "link": "https://www.engadget.com/2332127/androids-with-better-battery-life-than-iphone-18-pro/",
@@ -99,28 +209,6 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-06T00:15:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "The bitter lesson for agent memory",
-      "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory\nComments URL: https://news.ycombinator.com/item?id=50779419\nPoints: 130\n# Comments: 41",
-      "publishedAt": "2026-12-06T00:06:28.000Z",
-      "image": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory/opengraph-image",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-06T00:06:28.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-      "link": "https://ghollbeck.github.io/claude-coke-blog/",
-      "summary": "Article URL: https://ghollbeck.github.io/claude-coke-blog/\nComments URL: https://news.ycombinator.com/item?id=50779417\nPoints: 17\n# Comments: 5",
-      "publishedAt": "2026-12-06T00:06:27.000Z",
-      "image": "https://ghollbeck.github.io/claude-coke-blog/assets/social-preview.jpg?v=2",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-06T00:06:27.000Z"
     },
     {
       "source": "Engadget",
@@ -154,28 +242,6 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-05T23:30:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Secret Elliptic Curveballs",
-      "link": "https://www.netmeister.org/blog/curveballs.html",
-      "summary": "Article URL: https://www.netmeister.org/blog/curveballs.html\nComments URL: https://news.ycombinator.com/item?id=50779126\nPoints: 37\n# Comments: 5",
-      "publishedAt": "2026-12-05T23:29:00.000Z",
-      "image": "https://www.netmeister.org/blog/images/curveball.png",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-05T23:29:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "I gave Claude a $100 drone and some instructions",
-      "link": "https://oleksgorpynich.com/blog/claude-drone",
-      "summary": "Article URL: https://oleksgorpynich.com/blog/claude-drone\nComments URL: https://news.ycombinator.com/item?id=50778976\nPoints: 37\n# Comments: 8",
-      "publishedAt": "2026-12-05T23:13:03.000Z",
-      "image": null,
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-05T23:13:03.000Z"
     },
     {
       "source": "The Verge",
@@ -321,50 +387,6 @@
       "latestActivity": "2026-12-05T11:30:00.000Z"
     },
     {
-      "source": "Wired",
-      "title": "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades",
-      "link": "https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/",
-      "summary": "A new study reveals a few key molecular features that allow tardigrade cells to lose all their water without getting damaged.",
-      "publishedAt": "2026-12-05T11:00:00.000Z",
-      "image": "https://media.wired.com/photos/6b13106cf0d8fad8b2a11a31/191:100/w_1280,c_limit/674416897",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-05T11:00:00.000Z"
-    },
-    {
-      "source": "Wired",
-      "title": "Installing Your Own Fonts Is the Ultimate Kindle Customization Hack",
-      "link": "https://www.wired.com/story/installing-your-own-fonts-is-the-ultimate-kindle-customization-hack/",
-      "summary": "Make your Amazon e-reader more personal and improve its readability by giving it a typeface upgrade.",
-      "publishedAt": "2026-12-05T10:30:00.000Z",
-      "image": "https://media.wired.com/photos/6abe14fb3a4c3fd22e420eef/191:100/w_1280,c_limit/Page%20turn%20buttons%20with%20Kindle%20case%20SOURCE%20Julian%20Chokkattu.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-05T10:30:00.000Z"
-    },
-    {
-      "source": "Wired",
-      "title": "Somebody Made a Better Desktop App for Spotify",
-      "link": "https://www.wired.com/story/somebody-made-a-better-desktop-app-for-spotify/",
-      "summary": "If you’re tired of wrestling with Spotify’s bloated official app, take the free (and unofficial) Spotifast for a spin.",
-      "publishedAt": "2026-12-05T10:00:00.000Z",
-      "image": "https://media.wired.com/photos/6b12c985b0a64506f8dee148/191:100/w_1280,c_limit/GettyImages-1246534061.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-05T10:00:00.000Z"
-    },
-    {
-      "source": "Wired",
-      "title": "Hungryroot Coupon Codes: 30% Off This December 2026",
-      "link": "https://www.wired.com/story/hungryroot-promo-code/",
-      "summary": "Get up to 30% off your first order and free gifts using a Hungryroot promo code today. Discover our best coupons and discounts to let you save on your healthy groceries as a new or…",
-      "publishedAt": "2026-12-05T06:00:00.000Z",
-      "image": "https://media.wired.com/photos/67b63b972c751893c256c1e6/191:100/w_1280,c_limit/WIRED-Coupons-R2_16.png",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-05T06:00:00.000Z"
-    },
-    {
       "source": "Ars Technica",
       "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
       "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
@@ -418,28 +440,6 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-04T20:09:20.000Z"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "Ars Live: How to make sure AI benefits society",
-      "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-      "publishedAt": "2026-12-04T19:48:39.000Z",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-04T19:48:39.000Z"
-    },
-    {
-      "source": "Wired",
-      "title": "Jensen Huang’s Testimony Was an Embarrassment",
-      "link": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/",
-      "summary": "The reinstated Nvidia CEO came across as unrepentant, testy, and naive in congressional hearings this week. It’s time for him to go.",
-      "publishedAt": "2026-12-04T16:00:00.000Z",
-      "image": "https://media.wired.com/photos/6b11ead77e9470a00ed37db4/191:100/w_1280,c_limit/Backchannel-Jensen-Testifies-2307466435-Business.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-04T16:00:00.000Z"
     },
     {
       "source": "MIT Technology Review",
