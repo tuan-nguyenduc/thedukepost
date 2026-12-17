@@ -1,6 +1,127 @@
 {
-  "syncedAt": "2026-12-16T22:56:29.439Z",
+  "syncedAt": "2026-12-17T05:03:35.319Z",
   "items": [
+    {
+      "source": "Engadget",
+      "title": "US Senate approves ban on cars made by Chinese automakers",
+      "link": "https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers/",
+      "summary": "The Senate has approved the Connected Vehicle Security Act of 2026, less than a week after the House had voted to pass its version.",
+      "publishedAt": "2026-12-17T03:41:54.000Z",
+      "image": "https://www.engadget.com/img/gallery/senate-approves-ban-on-cars-made-by-chinese-automakers/l-intro-1797478794.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-17T03:41:54.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "A woman buried in France 23k years ago carried Siberian DNA",
+      "link": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+      "summary": "Article URL: https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635\nComments URL: htt…",
+      "publishedAt": "2026-12-17T01:49:38.000Z",
+      "image": "https://images.theconversation.com/files/777837/original/file-20261210-62-dcp9xy.jpg?ixlib=rb-4.1.1&rect=0%2C1170%2C8192%2C4096&q=45&auto=format&w=1356&h=668&fit=crop",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-17T01:49:38.000Z"
+    },
+    {
+      "source": "Engadget",
+      "title": "The Justice Department was targeted in an AI-powered cyberattack",
+      "link": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/",
+      "summary": "The Department of Justice has confirmed that it suffered a breach affecting a 'legacy system that was being decommissioned.'",
+      "publishedAt": "2026-12-17T01:39:32.000Z",
+      "image": "https://www.engadget.com/img/gallery/the-justice-department-was-targeted-in-an-ai-powered-cyberattack/l-intro-1797471313.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-17T01:39:32.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "summary": "Article URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x\nComments URL: https://news.ycombinator.com/item?id=50928992\nPoints: 89\n# Comments: 11",
+      "publishedAt": "2026-12-17T01:12:08.000Z",
+      "image": null,
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-17T01:12:08.000Z"
+    },
+    {
+      "source": "Engadget",
+      "title": "Muse can now create and edit longer videos",
+      "link": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/",
+      "summary": "The AI agent's image generation tools have also gotten an upgrade.",
+      "publishedAt": "2026-12-17T00:09:42.000Z",
+      "image": "https://www.engadget.com/img/gallery/muse-can-now-create-and-edit-longer-videos/l-intro-1797464736.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-17T00:09:42.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "link": "https://seclists.org/oss-sec/2026/q4/1214",
+      "summary": "https://agus.red/DirtyWrap\nComments URL: https://news.ycombinator.com/item?id=50928210\nPoints: 222\n# Comments: 70",
+      "publishedAt": "2026-12-17T00:04:32.000Z",
+      "image": "https://seclists.org/images/oss-sec-img.png",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-17T00:04:32.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "CU scientists discover first new land mammal from the US in 8 decades",
+      "link": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+      "summary": "Article URL: https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades\nComments URL: https://news.ycombinator.com/item?id=50927987\nPoints:…",
+      "publishedAt": "2026-12-16T23:45:36.000Z",
+      "image": "https://www.colorado.edu/today/sites/default/files/2026-11/45646963094_2fd73c8ae2_o.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-16T23:45:36.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "link": "https://news.ycombinator.com/item?id=50927980",
+      "summary": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to…",
+      "publishedAt": "2026-12-16T23:44:46.000Z",
+      "image": null,
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-16T23:44:46.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "I don't want your goddamn Claude output",
+      "link": "https://news.ycombinator.com/item?id=50927814",
+      "summary": "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or…",
+      "publishedAt": "2026-12-16T23:28:40.000Z",
+      "image": null,
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-16T23:28:40.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "link": "https://wisdomtable.ai/",
+      "summary": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi…",
+      "publishedAt": "2026-12-16T23:02:25.000Z",
+      "image": "https://wisdomtable.ai/og-image-v2.png",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-16T23:02:25.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Windscribe Is Leaving Canada",
+      "link": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "summary": "Article URL: https://windscribe.com/blog/windscribe-is-leaving-canada/\nComments URL: https://news.ycombinator.com/item?id=50926931\nPoints: 189\n# Comments: 22",
+      "publishedAt": "2026-12-16T22:05:48.000Z",
+      "image": "https://windscribe.com/blog/content/images/size/w1200/2026/12/Thumbs-Up-Robot-with-Toronto-Skyline.png",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-16T22:05:48.000Z"
+    },
     {
       "source": "Engadget",
       "title": "The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'",
@@ -22,17 +143,6 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-16T21:00:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "OpenCode – Degraded Performance",
-      "link": "https://opencode.ai/status/",
-      "summary": "Article URL: https://opencode.ai/status/\nComments URL: https://news.ycombinator.com/item?id=50926021\nPoints: 17\n# Comments: 6",
-      "publishedAt": "2026-12-16T20:58:30.000Z",
-      "image": null,
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-16T20:58:30.000Z"
     },
     {
       "source": "The Verge",
@@ -64,17 +174,6 @@
       "latestActivity": "2026-12-16T20:45:00.000Z"
     },
     {
-      "source": "Hacker News",
-      "title": "Muse Ember 1.1",
-      "link": "https://dev.meta.ai/models/muse-ember",
-      "summary": "Article URL: https://dev.meta.ai/models/muse-ember\nComments URL: https://news.ycombinator.com/item?id=50925648\nPoints: 70\n# Comments: 25",
-      "publishedAt": "2026-12-16T20:31:53.000Z",
-      "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.2365-6/895292251_1469043251991755_4974222624759695634_n.png?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa6a2f&_nc_ohc=CDmr2utynl8Q7kNvwG9i93j&_nc_oc=Adq2Sj4z-2c5jDPGD8Xq5kaNmAqe3rX4TuIEwxmwAkxPvCiAMQeWgrTazqion6xlWLY&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&edm=ADsB9xMEAAAA&_nc_gid=QXOhehRSC2Kx7m6EPfsphQ&oh=00_AQU3TAvQ9BM0zi0P_Xfn3jZs4dQqDFxDXaCrc0rwMmdqMw&oe=6B28EC18",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-16T20:31:53.000Z"
-    },
-    {
       "source": "The Verge",
       "title": "This compact 45W power bank with two built-in cables is down to $30",
       "link": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
@@ -97,17 +196,6 @@
       "latestActivity": "2026-12-16T20:21:56.000Z"
     },
     {
-      "source": "Hacker News",
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/\nComments URL: https://news.ycombinator.com/item?id=50925298\nPoints: 168\n#…",
-      "publishedAt": "2026-12-16T20:07:25.000Z",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-16T20:07:25.000Z"
-    },
-    {
       "source": "The Verge",
       "title": "Alexa is coming to the Amazon Photos app",
       "link": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
@@ -117,28 +205,6 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-16T20:06:29.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Own Your Phone Initiative",
-      "link": "https://www.ownyourphone.org/",
-      "summary": "Article URL: https://www.ownyourphone.org/\nComments URL: https://news.ycombinator.com/item?id=50925154\nPoints: 425\n# Comments: 141",
-      "publishedAt": "2026-12-16T19:58:25.000Z",
-      "image": "https://www.ownyourphone.org/hero-phone.png",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-16T19:58:25.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Xorg-Server 26.1.0",
-      "link": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
-      "summary": "Article URL: https://lists.x.org/archives/xorg-announce/2026-December/003775.html\nComments URL: https://news.ycombinator.com/item?id=50925118\nPoints: 99\n# Comments: 20",
-      "publishedAt": "2026-12-16T19:55:58.000Z",
-      "image": null,
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-16T19:55:58.000Z"
     },
     {
       "source": "Ars Technica",
@@ -163,17 +229,6 @@
       "latestActivity": "2026-12-16T19:45:40.000Z"
     },
     {
-      "source": "Hacker News",
-      "title": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
-      "link": "https://github.com/ClickHouse/ClickHouse/pull/140426",
-      "summary": "Article URL: https://github.com/ClickHouse/ClickHouse/pull/140426\nComments URL: https://news.ycombinator.com/item?id=50924795\nPoints: 25\n# Comments: 8",
-      "publishedAt": "2026-12-16T19:34:37.000Z",
-      "image": "https://opengraph.githubassets.com/2fe0c35820dd05d1b208ed026e77dc9f59a7cf50c01cd7378cc4a61a01fe4b83/ClickHouse/ClickHouse/pull/140426",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-16T19:34:37.000Z"
-    },
-    {
       "source": "Engadget",
       "title": "Spotify offers 15 more hours of Audiobooks+ per month with new add-on",
       "link": "https://www.engadget.com/2348453/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/",
@@ -183,28 +238,6 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-16T19:33:04.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-      "link": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-      "summary": "Article URL: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/\nComments URL: https://news.ycombinator.com/item?id=50924548\nPoints: 243\n# Comments: 66",
-      "publishedAt": "2026-12-16T19:19:40.000Z",
-      "image": "https://dbg.re/og/base_hu_1dbc2fedc377cce6.png",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-16T19:19:40.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-      "link": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-      "summary": "Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html\nComments URL: https://news.ycombinator.com/item?id=50924467\nPoints: 111\n# Comments: 53",
-      "publishedAt": "2026-12-16T19:15:05.000Z",
-      "image": null,
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-16T19:15:05.000Z"
     },
     {
       "source": "Ars Technica",
@@ -251,17 +284,6 @@
       "latestActivity": "2026-12-16T18:06:54.000Z"
     },
     {
-      "source": "Engadget",
-      "title": "NVIDIA CEO Jensen Huang reportedly admitted to more affairs involving foreign women",
-      "link": "https://www.engadget.com/2348257/nvidia-ceo-jensen-huang-reportedly-admitted-to-more-affairs-involving-foreign-women/",
-      "summary": "It appears he may have had at least two other affairs that he didn't disclose to Congress.",
-      "publishedAt": "2026-12-16T18:02:12.000Z",
-      "image": "https://www.engadget.com/img/gallery/nvidia-ceo-jensen-huang-reportedly-admitted-to-more-affairs-involving-foreign-women/l-intro-1797443993.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-16T18:02:12.000Z"
-    },
-    {
       "source": "The Verge",
       "title": "Even Apple can’t make ‘health age’ a good idea",
       "link": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
@@ -282,28 +304,6 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-16T17:49:10.000Z"
-    },
-    {
-      "source": "Engadget",
-      "title": "5 Costco electronics with deep discounts for December 2026",
-      "link": "https://www.engadget.com/2347523/costco-electronics-deep-discounts-december-2026/",
-      "summary": "Looking for electronics for yourself or a loved one? Costco has some solid deals on tablets, drones, and Bluetooth speakers you'll want to check out.",
-      "publishedAt": "2026-12-16T17:45:00.000Z",
-      "image": "https://www.engadget.com/img/gallery/5-costco-electronics-with-deep-discounts-for-december-2026/l-intro-1797394504.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-16T17:45:00.000Z"
-    },
-    {
-      "source": "Engadget",
-      "title": "Adobe Photoshop now has an AI killswitch for those who just don't want it",
-      "link": "https://www.engadget.com/2348144/adobe-photoshop-has-an-ai-killswitch/",
-      "summary": "This toggle is also coming to Illustrator, InDesign, Premiere and After Effects.",
-      "publishedAt": "2026-12-16T17:10:53.000Z",
-      "image": "https://www.engadget.com/img/gallery/adobe-photoshop-now-has-an-ai-killswitch-for-those-who-just-arent-feeling-it/l-intro-1797440919.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-16T17:10:53.000Z"
     },
     {
       "source": "Ars Technica",
