@@ -1,12 +1,10 @@
 ---
-import { Image } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Post from '../../components/Post.astro';
 import { getCollection } from 'astro:content';
 import { authorSlug, authorHref } from '../../lib/authors';
 import { breadcrumbJsonLd } from '../../lib/breadcrumbs';
-import { calculateReadingTime, formatReadingTime } from '../../lib/readingTime';
-import { categoryHref, categoryLabel } from '../../lib/categories';
 
 export async function getStaticPaths() {
   const articles = await getCollection('articles', ({ data }) => !data.draft);
@@ -41,43 +39,14 @@ const breadcrumbItems = [
   jsonLd={breadcrumbJsonLd(breadcrumbItems, Astro.site)}
   additionalFeed={{ href: `/authors/${Astro.params.name}.xml`, title: `${authorName} — The Duke Post` }}
 >
-  <section class="wrap page">
+  <section class="column page">
     <Breadcrumbs items={breadcrumbItems} />
     <h1>{authorName}</h1>
     <p class="count">{articles.length} article{articles.length === 1 ? '' : 's'} · <a href={`/authors/${Astro.params.name}.xml`}>Subscribe via RSS</a></p>
     {articles.length > 0 ? (
-      <ul class="list">
-        {articles.map((a) => (
-          <li>
-            <a href={`/articles/${a.slug}`} class="sticker card">
-              {a.data.image && <Image class="card__image" src={a.data.image} alt="" loading="lazy" densities={[1, 2]} />}
-              <div class="card__body">
-                <h2>{a.data.title}</h2>
-                <p>{a.data.description}</p>
-                <span class="byline">{a.data.pubDate.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })} · {formatReadingTime(calculateReadingTime(a.body))}</span>
-              </div>
-            </a>
-            <a href={categoryHref(a.data.category)} class="eyebrow card__eyebrow">{categoryLabel(a.data.category)}</a>
-            <button
-              type="button"
-              class="card__save"
-              data-save-toggle
-              data-save-slug={a.slug}
-              data-save-title={a.data.title}
-              data-save-href={`/articles/${a.slug}`}
-              data-save-description={a.data.description}
-              data-save-image={a.data.image?.src ?? ''}
-              data-save-category={a.data.category}
-              data-save-pub-date={a.data.pubDate.toISOString()}
-              aria-pressed="false"
-              title="Save to reading list"
-              aria-label="Save to reading list"
-            >
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg>
-            </button>
-          </li>
-        ))}
-      </ul>
+      <ol class="feed">
+        {articles.map((a) => <li><Post kind="article" article={a} /></li>)}
+      </ol>
     ) : (
       <p class="empty">No articles yet.</p>
     )}
@@ -85,53 +54,11 @@ const breadcrumbItems = [
 </BaseLayout>
 
 <style>
-  .page { padding: 48px 24px 80px; }
+  .page { padding-block: 48px 80px; }
   h1 { font-size: 36px; margin-bottom: 8px; }
   .count { font-family: var(--font-mono); font-size: 13px; color: var(--slate); margin-bottom: 36px; }
   .count a { color: var(--accent); border-bottom: 2px solid var(--accent-soft); }
   .count a:hover { border-color: var(--accent); }
-  .list { list-style: none; margin: 0; padding: 0; display: grid; gap: 24px; }
-  .list li { position: relative; margin: 0; min-width: 0; }
-  .list .card { padding: 24px; }
-  .card { display: flex; gap: 20px; align-items: flex-start; min-width: 0; }
-  .card__eyebrow { position: absolute; top: 14px; left: 14px; z-index: 2; }
-  .card__image {
-    width: 140px;
-    height: 100px;
-    object-fit: cover;
-    border-radius: 10px;
-    border: 2px solid var(--ink);
-    flex-shrink: 0;
-  }
-  .card__body { flex: 1; min-width: 0; }
-  .list h2 { font-size: 24px; margin: 0 0 8px; overflow-wrap: anywhere; }
-  .list p { color: var(--slate); margin: 0 0 8px; overflow-wrap: anywhere; }
   .empty { color: var(--slate); font-size: 17px; }
 
-  .card__save {
-    position: absolute;
-    top: 14px;
-    right: 14px;
-    z-index: 2;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 32px;
-    height: 32px;
-    border-radius: 50%;
-    border: 2px solid var(--ink);
-    background: var(--paper);
-    color: var(--ink);
-    cursor: pointer;
-    transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
-  }
-  .card__save svg { width: 16px; height: 16px; }
-  .card__save:hover { background: var(--accent); border-color: var(--accent); color: var(--paper); }
-  .card__save.is-saved { background: var(--signal); border-color: var(--signal); color: var(--ink-fixed); }
-  .card__save.is-saved svg { fill: currentColor; }
-
-  @media (max-width: 560px) {
-    .card { flex-direction: column; }
-    .card__image { width: 100%; height: 160px; }
-  }
 </style>

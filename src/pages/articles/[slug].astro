@@ -7,7 +7,7 @@ import TableOfContents from '../../components/TableOfContents.astro';
 import ReadingProgress from '../../components/ReadingProgress.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { getCollection, render } from 'astro:content';
-import { categoryHref, categoryLabel } from '../../lib/categories';
+import { categoryLabel } from '../../lib/categories';
 import { tagHref, tagSlug } from '../../lib/tags';
 import { authorHref } from '../../lib/authors';
 import { calculateReadingTime, formatReadingTime } from '../../lib/readingTime';
@@ -71,7 +71,6 @@ const articleJsonLd = {
 const breadcrumbItems = [
   { label: 'Home', href: '/' },
   { label: 'Articles', href: '/articles' },
-  { label: categoryLabel(article.data.category), href: categoryHref(article.data.category) },
   { label: article.data.title, href: `/articles/${article.slug}` },
 ];
 ---
@@ -86,7 +85,7 @@ const breadcrumbItems = [
   <article class="wrap article">
     <Breadcrumbs items={breadcrumbItems} />
     {article.data.image && <Image class="article__hero" src={article.data.image} alt="" densities={[1, 2]} loading="eager" fetchpriority="high" />}
-    <a href={categoryHref(article.data.category)} class="eyebrow">{categoryLabel(article.data.category)}</a>
+    <span class="eyebrow">{categoryLabel(article.data.category)}</span>
     <h1>{article.data.title}</h1>
     <p class="byline"><a href={authorHref(article.data.author)}>{article.data.author}</a> · {article.data.pubDate.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })} · {formatReadingTime(readingTime)}</p>
     {article.data.tags.length > 0 && (
@@ -251,7 +250,7 @@ const breadcrumbItems = [
     max-height: 420px;
     object-fit: cover;
     border-radius: 16px;
-    border: 2px solid var(--ink);
+    border: 1px solid var(--paper-line);
     margin-bottom: 28px;
   }
   .article h1 { font-size: clamp(28px, 4vw, 42px); margin: 10px 0 14px; }
@@ -307,7 +306,7 @@ const breadcrumbItems = [
   .content :global(figure) { margin: 0 0 28px; }
   .content :global(figure img) {
     border-radius: 12px;
-    border: 2px solid var(--ink);
+    border: 1px solid var(--paper-line);
     width: 100%;
     margin-bottom: 10px;
   }
@@ -331,7 +330,7 @@ const breadcrumbItems = [
     flex-direction: column;
     gap: 6px;
     padding: 18px;
-    border: 2px solid var(--ink);
+    border: 1px solid var(--paper-line);
     border-radius: 12px;
     min-width: 0;
     transition: background 0.15s ease, color 0.15s ease, transform 0.15s ease;
@@ -365,7 +364,7 @@ const breadcrumbItems = [
     justify-content: center;
     width: 44px;
     height: 44px;
-    border: 2px solid var(--ink);
+    border: 1px solid var(--paper-line);
     border-radius: 8px;
     background: var(--paper);
     color: var(--ink);
@@ -376,18 +375,18 @@ const breadcrumbItems = [
   .share__button:hover { transform: rotate(-2deg); }
   .share__button--twitter:hover { background: #1DA1F2; border-color: #1DA1F2; color: white; }
   .share__button--linkedin:hover { background: #0A66C2; border-color: #0A66C2; color: white; }
-  .share__button--email:hover { background: var(--accent); border-color: var(--accent); color: var(--paper); }
+  .share__button--email:hover { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
   .share__button--copy,
   .share__button--print,
   .share__button--save { cursor: pointer; }
   .share__button--copy:hover,
   .share__button--print:hover,
-  .share__button--save:hover { background: var(--accent); border-color: var(--accent); color: var(--paper); }
-  .share__button--copied { background: var(--signal); border-color: var(--signal); color: var(--ink-fixed); }
+  .share__button--save:hover { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  .share__button--copied { background: var(--signal); border-color: var(--signal); color: var(--on-accent); }
   .share__button--save.is-saved {
     background: var(--signal);
     border-color: var(--signal);
-    color: var(--ink-fixed);
+    color: var(--on-accent);
   }
   .share__button--save.is-saved svg { fill: currentColor; }
 
@@ -400,7 +399,7 @@ const breadcrumbItems = [
     height: 70px;
     object-fit: cover;
     border-radius: 8px;
-    border: 2px solid var(--ink);
+    border: 1px solid var(--paper-line);
     flex-shrink: 0;
   }
   .related__body { flex: 1; min-width: 0; }

@@ -40,8 +40,8 @@ then run:
 npm run sync-feeds
 ```
 
-This writes `src/data/wire.json`, which both the homepage and `/wire` page
-read from. A GitHub Action (`.github/workflows/sync-feeds.yml`) is already
+This writes `src/data/wire.json`, which the homepage feed
+reads from. A GitHub Action (`.github/workflows/sync-feeds.yml`) is already
 set up to run this automatically every 2 hours and commit the result —
 just push this repo to GitHub and it'll start working (Actions are enabled
 by default on public repos; enable them in Settings → Actions if private).
@@ -116,7 +116,7 @@ src/
   content/articles/   ← your original posts (Markdown)
   data/wire.json      ← curated feed cache (auto-generated, don't hand-edit)
   layouts/            ← shared page shell
-  pages/               ← routes (index, /articles, /wire, /about)
+  pages/               ← routes (index, /articles, /about)
   styles/global.css   ← design tokens (colors, fonts)
 scripts/sync-feeds.mjs ← RSS puller
 ```

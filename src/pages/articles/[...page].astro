@@ -1,9 +1,9 @@
 ---
 import type { GetStaticPaths } from 'astro';
-import { Image } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import Post from '../../components/Post.astro';
 import { getCollection } from 'astro:content';
-import { categoryHref, categoryLabel } from '../../lib/categories';
+import { categoryLabel } from '../../lib/categories';
 import { calculateReadingTime, formatReadingTime } from '../../lib/readingTime';
 import { itemListJsonLd } from '../../lib/itemList';
 
@@ -31,8 +31,7 @@ const clientItems = allArticles.map((a) => ({
   image: a.data.image?.src ?? null,
   category: a.data.category,
   categoryLabel: categoryLabel(a.data.category),
-  categoryHref: categoryHref(a.data.category),
-  byline: `${a.data.pubDate.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })} · ${formatReadingTime(calculateReadingTime(a.body))}`,
+  byline: `${a.data.pubDate.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })} · ${formatReadingTime(calculateReadingTime(a.body))}`,
   pubDate: a.data.pubDate.toISOString(),
 }));
 
@@ -53,7 +52,7 @@ const pageTitle = page.currentPage === 1
     }
   )}
 >
-  <section class="wrap page">
+  <section class="column page">
     <h1>Articles</h1>
     {allArticles.length > 0 ? (
       <>
@@ -70,38 +69,9 @@ const pageTitle = page.currentPage === 1
         )}
 
         <div id="static-view">
-          <ul class="list">
-            {page.data.map((a) => (
-              <li>
-                <a href={`/articles/${a.slug}`} class="sticker card">
-                  {a.data.image && <Image class="card__image" src={a.data.image} alt="" loading="lazy" densities={[1, 2]} />}
-                  <div class="card__body">
-                    <h2>{a.data.title}</h2>
-                    <p>{a.data.description}</p>
-                    <span class="byline">{a.data.pubDate.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })} · {formatReadingTime(calculateReadingTime(a.body))}</span>
-                  </div>
-                </a>
-                <a href={categoryHref(a.data.category)} class="eyebrow card__eyebrow">{categoryLabel(a.data.category)}</a>
-                <button
-                  type="button"
-                  class="card__save"
-                  data-save-toggle
-                  data-save-slug={a.slug}
-                  data-save-title={a.data.title}
-                  data-save-href={`/articles/${a.slug}`}
-                  data-save-description={a.data.description}
-                  data-save-image={a.data.image?.src ?? ''}
-                  data-save-category={a.data.category}
-                  data-save-pub-date={a.data.pubDate.toISOString()}
-                  aria-pressed="false"
-                  title="Save to reading list"
-                  aria-label="Save to reading list"
-                >
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg>
-                </button>
-              </li>
-            ))}
-          </ul>
+          <ol class="feed">
+            {page.data.map((a) => <li><Post kind="article" article={a} /></li>)}
+          </ol>
 
           {page.lastPage > 1 && (
             <nav class="pager" aria-label="Pagination">
@@ -124,7 +94,7 @@ const pageTitle = page.currentPage === 1
         </div>
 
         <div id="filtered-view" hidden>
-          <ul class="list" id="filtered-list"></ul>
+          <ol class="feed" id="filtered-list"></ol>
           <p class="empty" id="empty-filtered" hidden>No articles match your search.</p>
           <nav class="pager" id="filtered-pager" aria-label="Pagination"></nav>
         </div>
@@ -171,65 +141,41 @@ const pageTitle = page.currentPage === 1
       return normalizeText(item.title).includes(query) || normalizeText(item.description).includes(query);
     }
 
+    function escapeHtml(text) {
+      return String(text ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+    }
+
+    // Mirrors src/components/Post.astro (article variant) — keep in step.
     function buildCard(item) {
       const li = document.createElement('li');
-
-      const a = document.createElement('a');
-      a.href = `/articles/${item.slug}`;
-      a.className = 'sticker card';
-
-      if (item.image) {
-        const img = document.createElement('img');
-        img.className = 'card__image';
-        img.src = item.image;
-        img.alt = '';
-        img.loading = 'lazy';
-        a.appendChild(img);
-      }
-
-      const body = document.createElement('div');
-      body.className = 'card__body';
-
-      const h2 = document.createElement('h2');
-      h2.textContent = item.title;
-
-      const p = document.createElement('p');
-      p.textContent = item.description;
-
-      const byline = document.createElement('span');
-      byline.className = 'byline';
-      byline.textContent = item.byline;
-
-      body.append(h2, p, byline);
-      a.appendChild(body);
-      li.appendChild(a);
-
-      const eyebrow = document.createElement('a');
-      eyebrow.href = item.categoryHref;
-      eyebrow.className = 'eyebrow card__eyebrow';
-      eyebrow.textContent = item.categoryLabel;
-      li.appendChild(eyebrow);
-
-      const saveBtn = document.createElement('button');
-      saveBtn.type = 'button';
-      saveBtn.className = 'card__save';
-      saveBtn.setAttribute('data-save-toggle', '');
-      saveBtn.dataset.saveSlug = item.slug;
-      saveBtn.dataset.saveTitle = item.title;
-      saveBtn.dataset.saveHref = `/articles/${item.slug}`;
-      saveBtn.dataset.saveDescription = item.description;
-      saveBtn.dataset.saveImage = item.image || '';
-      saveBtn.dataset.saveCategory = item.category;
-      saveBtn.dataset.savePubDate = item.pubDate;
+      const href = `/articles/${item.slug}`;
       const saved = isSaved(item.slug);
-      saveBtn.classList.toggle('is-saved', saved);
-      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
       const saveLabel = saved ? 'Remove from reading list' : 'Save to reading list';
-      saveBtn.setAttribute('aria-label', saveLabel);
-      saveBtn.setAttribute('title', saveLabel);
-      saveBtn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg>';
-      li.appendChild(saveBtn);
-
+      li.innerHTML = `
+        <article class="post post--desk">
+          <header class="post__head">
+            <img class="post__avatar" src="/icon-96.png" alt="" width="40" height="40" loading="lazy">
+            <div>
+              <span class="post__name">The Duke Post <span class="post__tag">Original</span></span>
+              <span class="post__sub">${escapeHtml(item.categoryLabel)} · ${escapeHtml(item.byline)}</span>
+            </div>
+          </header>
+          <a href="${escapeHtml(href)}" class="post__link">
+            <h2 class="post__title">${escapeHtml(item.title)}</h2>
+            <p class="post__text">${escapeHtml(item.description)}</p>
+            ${item.image ? `<img class="post__image" src="${escapeHtml(item.image)}" alt="" loading="lazy">` : ''}
+          </a>
+          <footer class="post__actions">
+            <button type="button" class="action${saved ? ' is-saved' : ''}" data-save-toggle
+              data-save-slug="${escapeHtml(item.slug)}" data-save-title="${escapeHtml(item.title)}"
+              data-save-href="${escapeHtml(href)}" data-save-description="${escapeHtml(item.description)}"
+              data-save-image="${escapeHtml(item.image || '')}" data-save-category="${escapeHtml(item.category)}"
+              data-save-pub-date="${escapeHtml(item.pubDate)}" aria-pressed="${saved}"
+              title="${saveLabel}" aria-label="${saveLabel}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg> Save</button>
+            <button type="button" class="action" data-share="${escapeHtml(href)}" data-share-title="${escapeHtml(item.title)}">↗ Share</button>
+            <a class="action" href="${escapeHtml(href)}">Read article</a>
+          </footer>
+        </article>`;
       return li;
     }
 
@@ -361,7 +307,7 @@ const pageTitle = page.currentPage === 1
 </BaseLayout>
 
 <style>
-  .page { padding: 48px 24px 80px; }
+  .page { padding-block: 48px 80px; }
   h1 { font-size: 36px; margin-bottom: 36px; }
 
   .search-container { margin-bottom: 28px; }
@@ -371,7 +317,7 @@ const pageTitle = page.currentPage === 1
     padding: 12px 16px;
     font-family: var(--font-body);
     font-size: 16px;
-    border: 2px solid var(--ink);
+    border: 1px solid var(--paper-line);
     border-radius: 10px;
     background: var(--paper);
     color: var(--ink);
@@ -393,7 +339,7 @@ const pageTitle = page.currentPage === 1
     text-transform: uppercase;
     letter-spacing: 0.03em;
     padding: 8px 16px;
-    border: 2px solid var(--ink);
+    border: 1px solid var(--paper-line);
     border-radius: 999px;
     background: transparent;
     color: var(--ink);
@@ -401,58 +347,9 @@ const pageTitle = page.currentPage === 1
     transition: background 0.15s ease, color 0.15s ease, transform 0.15s ease;
   }
   .chip:hover { transform: rotate(-1deg); }
-  .chip--active { background: var(--signal); border-color: var(--signal); color: var(--ink-fixed); }
+  .chip--active { background: var(--signal); border-color: var(--signal); color: var(--on-accent); }
 
-  .list { list-style: none; margin: 0; padding: 0; display: grid; gap: 24px; }
-
-  /*
-   * The rules below are wrapped in :global() because they style cards and
-   * pager controls that get rebuilt client-side (buildCard()/renderFiltered()
-   * in the script above) when a category filter or search query is active.
-   * Astro's scoped-style mechanism stamps a data-astro-cid attribute onto
-   * template-rendered elements and appends it to these selectors at build
-   * time, but document.createElement() nodes never receive that attribute —
-   * so without :global() this CSS would silently only apply to the
-   * server-rendered (unfiltered) view, leaving filtered/search results
-   * unstyled.
-   */
-  :global(.list li) { position: relative; margin: 0; min-width: 0; }
-  :global(.card__eyebrow) { position: absolute; top: 14px; left: 14px; z-index: 2; }
-  :global(.card) { display: flex; gap: 20px; align-items: flex-start; min-width: 0; padding: 24px; }
-  :global(.card__image) {
-    width: 140px;
-    height: 100px;
-    object-fit: cover;
-    border-radius: 10px;
-    border: 2px solid var(--ink);
-    flex-shrink: 0;
-  }
-  :global(.card__body) { flex: 1; min-width: 0; }
-  :global(.list h2) { font-size: 24px; margin: 0 0 8px; overflow-wrap: anywhere; }
-  :global(.list p) { color: var(--slate); margin: 0 0 8px; overflow-wrap: anywhere; }
   .empty { color: var(--slate); font-size: 17px; }
-
-  :global(.card__save) {
-    position: absolute;
-    top: 14px;
-    right: 14px;
-    z-index: 2;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 32px;
-    height: 32px;
-    border-radius: 50%;
-    border: 2px solid var(--ink);
-    background: var(--paper);
-    color: var(--ink);
-    cursor: pointer;
-    transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
-  }
-  :global(.card__save svg) { width: 16px; height: 16px; }
-  :global(.card__save:hover) { background: var(--accent); border-color: var(--accent); color: var(--paper); }
-  :global(.card__save.is-saved) { background: var(--signal); border-color: var(--signal); color: var(--ink-fixed); }
-  :global(.card__save.is-saved svg) { fill: currentColor; }
 
   :global(.pager) {
     margin-top: 48px;
@@ -468,7 +365,7 @@ const pageTitle = page.currentPage === 1
   }
   :global(.pager__link) {
     padding: 10px 18px;
-    border: 2px solid var(--ink);
+    border: 1px solid var(--paper-line);
     border-radius: 999px;
     transition: background 0.15s ease, color 0.15s ease, transform 0.15s ease;
   }
@@ -502,7 +399,7 @@ const pageTitle = page.currentPage === 1
     justify-content: center;
     width: 32px;
     height: 32px;
-    border: 2px solid var(--ink);
+    border: 1px solid var(--paper-line);
     border-radius: 50%;
     transition: background 0.15s ease, color 0.15s ease, transform 0.15s ease;
   }
@@ -515,12 +412,10 @@ const pageTitle = page.currentPage === 1
   :global(.pager__num--active) {
     background: var(--signal);
     border-color: var(--signal);
-    color: var(--ink-fixed);
+    color: var(--on-accent);
   }
 
   @media (max-width: 560px) {
-    :global(.card) { flex-direction: column; }
-    :global(.card__image) { width: 100%; height: 160px; }
     :global(.pager__row) { font-size: 12px; }
     :global(.pager__link) { padding: 8px 12px; }
   }

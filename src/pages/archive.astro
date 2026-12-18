@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
-import { categoryHref, categoryLabel } from '../lib/categories';
+import { categoryLabel } from '../lib/categories';
 import { itemListJsonLd } from '../lib/itemList';
 
 const articles = (await getCollection('articles', ({ data }) => !data.draft))
@@ -67,7 +67,7 @@ for (const article of articles) {
                         {a.data.pubDate.toLocaleDateString('en-US', { day: '2-digit' })}
                       </time>
                       <a href={`/articles/${a.slug}`} class="entry__title">{a.data.title}</a>
-                      <a href={categoryHref(a.data.category)} class="entry__category">{categoryLabel(a.data.category)}</a>
+                      <span class="entry__category">{categoryLabel(a.data.category)}</span>
                       <button
                         type="button"
                         class="entry__save"
@@ -148,15 +148,15 @@ for (const article of articles) {
     text-transform: uppercase;
     letter-spacing: 0.03em;
     padding: 8px 16px;
-    border: 2px solid var(--ink);
+    border: 1px solid var(--paper-line);
     border-radius: 999px;
     color: var(--ink);
     transition: background 0.15s ease, color 0.15s ease, transform 0.15s ease;
   }
-  .jump a:hover { background: var(--signal); border-color: var(--signal); color: var(--ink-fixed); transform: rotate(-1deg); }
+  .jump a:hover { background: var(--signal); border-color: var(--signal); color: var(--on-accent); transform: rotate(-1deg); }
   .jump__count { color: var(--slate); }
   .jump a:hover .jump__count { color: inherit; opacity: 0.75; }
-  .jump a[aria-current] { background: var(--signal); border-color: var(--signal); color: var(--ink-fixed); }
+  .jump a[aria-current] { background: var(--signal); border-color: var(--signal); color: var(--on-accent); }
   .jump a[aria-current] .jump__count { color: inherit; opacity: 0.75; }
 
   .year { margin-bottom: 48px; scroll-margin-top: 24px; }
@@ -215,7 +215,6 @@ for (const article of articles) {
     color: var(--slate);
     flex-shrink: 0;
   }
-  .entry__category:hover { color: var(--ink); }
 
   .entry__save {
     display: inline-flex;
@@ -232,8 +231,8 @@ for (const article of articles) {
     transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
   }
   .entry__save svg { width: 12px; height: 12px; }
-  .entry__save:hover { background: var(--accent); border-color: var(--accent); color: var(--paper); }
-  .entry__save.is-saved { background: var(--signal); border-color: var(--signal); color: var(--ink-fixed); }
+  .entry__save:hover { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  .entry__save.is-saved { background: var(--signal); border-color: var(--signal); color: var(--on-accent); }
   .entry__save.is-saved svg { fill: currentColor; }
 
   @media (max-width: 560px) {

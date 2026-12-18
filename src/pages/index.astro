@@ -1,45 +1,54 @@
 ---
-import { Image, getImage } from 'astro:assets';
+import { getImage } from 'astro:assets';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import NewsletterForm from '../components/NewsletterForm.astro';
+import Post from '../components/Post.astro';
 import { getCollection } from 'astro:content';
 import wireData from '../data/wire.json';
 import rawStatsData from '../data/stats.json';
 import { faviconUrl } from '../lib/favicon';
-import { categoryHref, categoryLabel } from '../lib/categories';
-import { calculateReadingTime, formatReadingTime } from '../lib/readingTime';
+
+// The homepage is a Wire-first, social-style feed: it changes on every 2h
+// sync, and original articles are woven into the stream as posts.
 
 const articles = (await getCollection('articles', ({ data }) => !data.draft))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 
-const GRID_SIZE = 8;
-
-const featured = articles.find((a) => a.data.featured) ?? articles[0];
-const rest = articles.filter((a) => a.id !== featured?.id).slice(0, GRID_SIZE);
-const featuredOgImage = featured?.data.image ? await getImage({ src: featured.data.image, width: 1200 }) : null;
-
 // wire.json is committed by an automated sync job; default the clustering
 // fields so a stale or hand-resolved-conflict copy without them can't crash
 // the build instead of just falling back to "every story stands alone".
-const normalizedWireItems = wireData.items.map((item) => ({
-  ...item,
-  sourceCount: item.sourceCount ?? 1,
-  related: item.related ?? [],
-}));
-
-const wireItems = normalizedWireItems.slice(0, 10);
+// Only stories with a preview image make the feed — a picture-led feed
+// looks broken with text-only posts mixed in.
+const wireItems = wireData.items
+  .filter((item) => item.image)
+  .map((item) => ({
+    ...item,
+    sourceCount: item.sourceCount ?? 1,
+    related: item.related ?? [],
+  }));
+type WireItem = (typeof wireItems)[number];
 const syncedAt = new Date(wireData.syncedAt);
 
-const trending = normalizedWireItems
-  .filter((item) => item.sourceCount > 1)
-  .sort((a, b) => b.sourceCount - a.sourceCount)
-  .slice(0, 6);
+// Pinned top post: the story the most outlets are covering right now, else the newest.
+const mostCovered = [...wireItems].sort((a, b) => b.sourceCount - a.sourceCount)[0];
+const lead = mostCovered?.sourceCount > 1 ? mostCovered : wireItems[0];
+
+// Social card stays branded: our featured article's image, not a third-party one.
+const featured = articles.find((a) => a.data.featured) ?? articles[0];
+const ogImage = featured?.data.image ? await getImage({ src: featured.data.image, width: 1200 }) : null;
+
+// "Stories" row: stories several outlets are covering, padded with the
+// newest pictured stories so the row never looks empty on a quiet day.
+const clustered = wireItems
+  .filter((item) => item.sourceCount > 1 && item !== lead)
+  .sort((a, b) => b.sourceCount - a.sourceCount);
+const trending = [
+  ...clustered,
+  ...wireItems.filter((item) => item.image && item !== lead && !clustered.includes(item)),
+].slice(0, 8);
 
 // stats.json is written by a scheduled sync job (see scripts/sync-stats.mjs)
-// and starts out empty until GoatCounter is configured and the job has run
-// at least once, so this section just doesn't render until there's data.
-// Cast rather than rely on inference: the committed seed file has an empty
-// `mostRead` array, which TS would otherwise narrow to `never[]`.
+// and starts out empty until GoatCounter is configured and the job has run.
 const statsData = rawStatsData as { syncedAt: string | null; mostRead: { slug: string; count: number }[] };
 const articlesBySlug = new Map(articles.map((a) => [a.slug, a]));
 const mostRead = (statsData.mostRead ?? [])
@@ -49,431 +58,256 @@ const mostRead = (statsData.mostRead ?? [])
   })
   .slice(0, 5);
 
-// Backfill the grid with Wire highlights when there aren't enough original
-// articles yet, so the homepage isn't sparse. Pull from items past the ones
-// already shown in the Wire section below, to avoid duplicates on the page.
-const fillCount = Math.max(0, GRID_SIZE - rest.length);
-const wireFill = normalizedWireItems.slice(10, 10 + fillCount);
+// Build the stream: pinned lead, then Wire stories in time order, with an
+// original article every ARTICLE_EVERY stories and newsletter / most-read slotted in.
+const ARTICLE_EVERY = 6;
+const NEWSLETTER_AT = 12;
+const MOST_READ_AT = 24;
+type Entry =
+  | { kind: 'wire'; item: WireItem; pinned?: boolean }
+  | { kind: 'article'; article: (typeof articles)[number] }
+  | { kind: 'newsletter' }
+  | { kind: 'most-read' };
+const feed: Entry[] = lead ? [{ kind: 'wire', item: lead, pinned: true }] : [];
+const articleQueue = [...articles];
+wireItems.filter((item) => item !== lead).forEach((item, i) => {
+  if (i > 0 && i % ARTICLE_EVERY === 0 && articleQueue.length) feed.push({ kind: 'article', article: articleQueue.shift()! });
+  if (i === NEWSLETTER_AT) feed.push({ kind: 'newsletter' });
+  if (i === MOST_READ_AT && mostRead.length) feed.push({ kind: 'most-read' });
+  feed.push({ kind: 'wire', item });
+});
+articleQueue.forEach((article) => feed.push({ kind: 'article', article }));
+if (!feed.some((e) => e.kind === 'newsletter')) feed.push({ kind: 'newsletter' });
 
-const moreCards = [
-  ...rest.map((a) => ({ kind: 'article' as const, article: a })),
-  ...wireFill.map((item) => ({ kind: 'wire' as const, item })),
-];
 ---
 <BaseLayout
   title="The Duke Post — All the Tech Trends, One Feed, No Tab-Hopping"
   description="The Duke Post tracks every major tech outlet so you don't have to. Original reporting plus a constantly updated Wire of curated headlines — the day's real trends in one place."
-  image={featuredOgImage?.src}
+  image={ogImage?.src}
 >
-  <p class="tagline wrap">Skip the dozen open tabs. Original reporting and a live, curated Wire from every major outlet — the trends that matter, in one feed.</p>
-  {featured && (
-    <section class="hero wrap">
-      <div class="hero__card">
-        <a href={`/articles/${featured.slug}`} class="hero__link sticker">
-          {featured.data.image && <Image class="hero__image" src={featured.data.image} alt="" densities={[1, 2]} loading="eager" fetchpriority="high" />}
-          <h1 class="hero__title">{featured.data.title}</h1>
-          <p class="hero__desc">{featured.data.description}</p>
-          <span class="byline">{featured.data.author} · {featured.data.pubDate.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}</span>
-        </a>
-        <a href={categoryHref(featured.data.category)} class="eyebrow hero__eyebrow">{categoryLabel(featured.data.category)}</a>
-        <button
-          type="button"
-          class="card__save hero__save"
-          data-save-toggle
-          data-save-slug={featured.slug}
-          data-save-title={featured.data.title}
-          data-save-href={`/articles/${featured.slug}`}
-          data-save-description={featured.data.description}
-          data-save-image={featured.data.image?.src ?? ''}
-          data-save-category={featured.data.category}
-          data-save-pub-date={featured.data.pubDate.toISOString()}
-          aria-pressed="false"
-          title="Save to reading list"
-          aria-label="Save to reading list"
-        >
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg>
-        </button>
-      </div>
-    </section>
-  )}
+  <div class="column">
+    <h1 class="visually-hidden">The Duke Post — latest tech news from every major outlet</h1>
+    <p class="status">
+      <span class="status__dot" aria-hidden="true"></span>
+      Updated <time datetime={syncedAt.toISOString()} data-rel>{syncedAt.toISOString().slice(0, 16).replace('T', ' ')} UTC</time>
+      <span id="new-count" hidden></span>
+    </p>
 
-  {trending.length > 0 && (
-    <section class="trending wrap">
-      <h2 class="section-title">🔥 Trending on the Wire</h2>
-      <div class="trending__row">
+    {trending.length > 0 && (
+      <section class="stories" aria-label="Trending stories">
         {trending.map((item) => (
-          <a href={item.link} target="_blank" rel="noopener noreferrer" class="trending__card sticker">
-            <span class="trending__badge">{item.sourceCount} outlets</span>
-            <h3 class="trending__title">{item.title}</h3>
-            <span class="trending__source">
-              {faviconUrl(item.link) && <img class="trending__logo" src={faviconUrl(item.link)} alt="" width="14" height="14" loading="lazy" />}
-              {item.source}
-            </span>
+          <a href={item.link} target="_blank" rel="noopener noreferrer" class="story">
+            {item.image && <img class="story__bg" src={item.image} alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('a').remove()" />}
+            {faviconUrl(item.link) && <img class="story__avatar" src={faviconUrl(item.link)} alt="" width="32" height="32" loading="lazy" />}
+            <span class="story__count">{item.sourceCount > 1 ? `🔥 ${item.sourceCount} outlets` : item.source}</span>
+            <span class="story__title">{item.title}</span>
           </a>
         ))}
-      </div>
-    </section>
-  )}
+      </section>
+    )}
 
-  {mostRead.length > 0 && (
-    <section class="most-read wrap">
-      <h2 class="section-title">📈 Most read this week</h2>
-      <ol class="most-read__list">
-        {mostRead.map(({ article, count }, index) => (
-          <li class="most-read__item">
-            <span class="most-read__rank">{index + 1}</span>
-            <a href={`/articles/${article.slug}`} class="most-read__link">
-              <span class="most-read__title">{article.data.title}</span>
-              <span class="most-read__meta">{count} {count === 1 ? 'read' : 'reads'} · {formatReadingTime(calculateReadingTime(article.body))}</span>
-            </a>
+    <ol class="feed" id="feed">
+      {feed.map((entry) => (
+        entry.kind === 'wire' ? (
+          <li class="feed__entry" data-published={entry.pinned ? undefined : entry.item.publishedAt}>
+            <Post kind="wire" item={entry.item} pinned={entry.pinned} />
           </li>
-        ))}
-      </ol>
-    </section>
-  )}
-
-  {moreCards.length > 0 && (
-    <section class="more-articles wrap">
-      <h2 class="section-title">Fresh off the desk</h2>
-      <div class="more-grid">
-        {moreCards.map((card) => (
-          card.kind === 'article' ? (
-            <div class="more-card-wrap">
-              <a href={`/articles/${card.article.slug}`} class="more-card sticker">
-                {card.article.data.image && <Image class="more-card__image" src={card.article.data.image} alt="" loading="lazy" densities={[1, 2]} />}
-                <h3>{card.article.data.title}</h3>
-                <p>{card.article.data.description}</p>
-                <span class="more-card__meta">{formatReadingTime(calculateReadingTime(card.article.body))}</span>
-              </a>
-              <a href={categoryHref(card.article.data.category)} class="eyebrow more-card__eyebrow">{categoryLabel(card.article.data.category)}</a>
-              <button
-                type="button"
-                class="card__save more-card__save"
-                data-save-toggle
-                data-save-slug={card.article.slug}
-                data-save-title={card.article.data.title}
-                data-save-href={`/articles/${card.article.slug}`}
-                data-save-description={card.article.data.description}
-                data-save-image={card.article.data.image?.src ?? ''}
-                data-save-category={card.article.data.category}
-                data-save-pub-date={card.article.data.pubDate.toISOString()}
-                aria-pressed="false"
-                title="Save to reading list"
-                aria-label="Save to reading list"
-              >
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg>
-              </button>
+        ) : entry.kind === 'article' ? (
+          <li class="feed__entry"><Post kind="article" article={entry.article} /></li>
+        ) : entry.kind === 'newsletter' ? (
+          <li class="feed__entry"><div class="post post--block"><NewsletterForm /></div></li>
+        ) : (
+          <li class="feed__entry">
+            <div class="post post--block">
+              <h2 class="block-title">📈 Most read on The Duke Post</h2>
+              <ol class="most-read">
+                {mostRead.map(({ article, count }) => (
+                  <li>
+                    <a href={`/articles/${article.slug}`}>{article.data.title}</a>
+                    <span class="post__sub">{count} {count === 1 ? 'read' : 'reads'}</span>
+                  </li>
+                ))}
+              </ol>
             </div>
-          ) : (
-            <a href={card.item.link} target="_blank" rel="noopener noreferrer" class="more-card more-card--wire sticker">
-              <img class="more-card__image" src={card.item.image || '/wire-placeholder.svg'} alt="" loading="lazy" />
-              <span class="eyebrow eyebrow--wire">From the Wire · {card.item.source}{card.item.sourceCount > 1 ? ` +${card.item.sourceCount - 1}` : ''}</span>
-              <h3>{card.item.title}</h3>
-              <p>{card.item.summary}</p>
-            </a>
-          )
-        ))}
-      </div>
-    </section>
-  )}
-
-  <section class="newsletter wrap">
-    <NewsletterForm />
-  </section>
-
-  <section class="wire wrap">
-    <div class="wire__header">
-      <h2 class="section-title">⚡ The Wire</h2>
-      <span class="wire__synced">last synced {syncedAt.toISOString().replace('T', ' ').slice(0, 16)} UTC</span>
-    </div>
-    <ul class="wire__list">
-      {wireItems.map((item) => (
-        <li class="wire__item">
-          <a href={item.link} target="_blank" rel="noopener noreferrer">
-            <span class="wire__source">
-              {faviconUrl(item.link) && <img class="wire__logo" src={faviconUrl(item.link)} alt="" width="14" height="14" loading="lazy" />}
-              {item.source}
-            </span>
-            <span class="wire__title">{item.title}</span>
-            {item.sourceCount > 1 && <span class="wire__also">+{item.sourceCount - 1}</span>}
-          </a>
-        </li>
+          </li>
+        )
       ))}
-    </ul>
-    <p class="wire__note">Headlines link directly to their original publishers. See <a href="/wire">the full Wire archive</a>.</p>
-  </section>
+    </ol>
+    <button type="button" class="more" id="more" hidden>Load more</button>
+    <p class="feed__end" id="feed-end" hidden>
+      You've reached the end — next refresh <time datetime={new Date(syncedAt.valueOf() + 2 * 3600_000).toISOString()} data-rel></time>.
+      Pull to the top for what's new, or check your <a href="/reading-list">saved stories</a>.
+    </p>
+  </div>
+
+  <script>
+    // "New since your last visit": a visit ends after 30 idle minutes, so a
+    // refresh doesn't wipe the badges.
+    const now = Date.now();
+    const sessionAt = Number(localStorage.getItem('home-session-at') || 0);
+    let seenAt = Number(localStorage.getItem('home-seen-at') || 0);
+    if (sessionAt && now - sessionAt > 30 * 60_000) {
+      seenAt = sessionAt;
+      localStorage.setItem('home-seen-at', String(seenAt));
+    }
+    localStorage.setItem('home-session-at', String(now));
+
+    const feed = document.getElementById('feed')!;
+    const entries = [...feed.querySelectorAll<HTMLLIElement>(':scope > .feed__entry')];
+    if (seenAt) {
+      const fresh = entries.filter((li) => li.dataset.published && Date.parse(li.dataset.published) > seenAt);
+      fresh.forEach((li) => { li.querySelector<HTMLElement>('.new-badge')!.hidden = false; });
+      const firstOld = entries.find((li) => li.dataset.published && Date.parse(li.dataset.published) <= seenAt);
+      if (fresh.length && firstOld) {
+        const divider = document.createElement('li');
+        divider.className = 'feed__entry caught-up';
+        divider.textContent = "✓ You're caught up — older stories below";
+        firstOld.before(divider);
+      }
+      const counter = document.getElementById('new-count')!;
+      counter.textContent = fresh.length ? `· ${fresh.length} new since your last visit` : '· nothing new since your last visit';
+      counter.hidden = false;
+    }
+
+    // Infinite scroll: reveal in batches as the reader nears the bottom.
+    const BATCH = 15;
+    const all = [...feed.querySelectorAll<HTMLLIElement>(':scope > .feed__entry')];
+    const more = document.getElementById('more')!;
+    const end = document.getElementById('feed-end')!;
+    let shown = 0;
+    function reveal() {
+      shown = Math.min(all.length, shown + BATCH);
+      all.forEach((li, i) => { li.hidden = i >= shown; });
+      more.hidden = shown >= all.length;
+      end.hidden = !more.hidden;
+    }
+    reveal();
+    more.addEventListener('click', reveal);
+    new IntersectionObserver((hits) => { if (hits[0].isIntersecting && !more.hidden) reveal(); }, { rootMargin: '800px' }).observe(more);
+  </script>
 </BaseLayout>
 
 <style>
-  .tagline {
-    padding: 28px 24px 0;
+  .column { padding-block: 24px 72px; }
+  .visually-hidden {
+    position: absolute; width: 1px; height: 1px; overflow: hidden;
+    clip: rect(0 0 0 0); white-space: nowrap;
+  }
+
+  .status {
+    margin: 0 0 16px;
     font-family: var(--font-mono);
-    font-size: 13px;
-    letter-spacing: 0.02em;
+    font-size: 12px;
     color: var(--slate);
-    max-width: 56ch;
   }
-  .hero { padding: 48px 24px; }
-  .hero__card { position: relative; }
-  .hero__eyebrow { position: absolute; top: 28px; left: 28px; z-index: 2; }
-
-  .card__save {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 32px;
-    height: 32px;
+  .status__dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    margin-right: 6px;
     border-radius: 50%;
-    border: 2px solid var(--ink);
-    background: var(--paper);
-    color: var(--ink);
-    cursor: pointer;
-    transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    background: var(--signal);
+    animation: pulse 2s ease-in-out infinite;
   }
-  .card__save svg { width: 16px; height: 16px; }
-  .card__save:hover { background: var(--accent); border-color: var(--accent); color: var(--paper); }
-  .card__save.is-saved { background: var(--signal); border-color: var(--signal); color: var(--ink-fixed); }
-  .card__save.is-saved svg { fill: currentColor; }
-  .hero__save { position: absolute; top: 28px; right: 28px; z-index: 2; }
-  .more-card__save { position: absolute; top: 14px; right: 14px; z-index: 2; }
-  .hero__link { display: block; padding: 40px 36px; }
-  .hero__image {
-    width: 100%;
-    max-height: 360px;
-    object-fit: cover;
-    border-radius: 16px;
-    border: 2px solid var(--ink);
-    margin-bottom: 24px;
-  }
-  .hero__title {
-    font-size: clamp(32px, 5vw, 56px);
-    margin-top: 14px;
-    max-width: 16ch;
-  }
-  .hero__desc {
-    font-size: 19px;
-    color: var(--slate);
-    max-width: 60ch;
-    margin: 18px 0 14px;
-    font-family: var(--font-display);
-    font-weight: 500;
-  }
+  @keyframes pulse { 50% { opacity: 0.3; } }
+  @media (prefers-reduced-motion: reduce) { .status__dot { animation: none; } }
 
-  .section-title {
-    font-size: 22px;
-    margin-bottom: 22px;
-  }
-
-  .trending { padding: 0 24px 8px; }
-  .trending__row {
+  /* Stories row */
+  .stories {
     display: flex;
-    gap: 20px;
+    gap: 10px;
     overflow-x: auto;
     padding-bottom: 8px;
+    margin-bottom: 20px;
     scroll-snap-type: x proximity;
   }
-  .trending__card {
-    flex: 0 0 260px;
+  .story {
+    position: relative;
+    flex: 0 0 112px;
+    height: 190px;
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
     scroll-snap-align: start;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    padding: 20px;
-  }
-  .trending__badge {
-    align-self: flex-start;
-    font-family: var(--font-mono);
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 0.03em;
-    color: var(--ink-fixed);
-    background: var(--signal);
-    border-radius: 999px;
-    padding: 3px 10px;
-  }
-  .trending__title {
-    font-size: 16px;
-    margin: 0;
-    overflow-wrap: anywhere;
-  }
-  .trending__source {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    font-family: var(--font-mono);
-    font-size: 12px;
-    text-transform: uppercase;
-    letter-spacing: 0.02em;
-    color: var(--slate);
-  }
-  .trending__logo { border-radius: 3px; }
-
-  .most-read { padding: 0 24px 8px; }
-  .most-read__list {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-  }
-  .most-read__item {
-    display: flex;
-    align-items: center;
-    gap: 18px;
-  }
-  .most-read__rank {
-    flex-shrink: 0;
-    width: 36px;
-    height: 36px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    border: 2px solid var(--ink);
-    border-radius: 50%;
-    font-family: var(--font-mono);
-    font-weight: 600;
-  }
-  .most-read__link {
-    flex: 1;
-    min-width: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-    padding: 10px 0;
-    border-bottom: 1px solid var(--paper-line);
-  }
-  .most-read__title {
-    font-family: var(--font-display);
-    font-size: 17px;
-    font-weight: 600;
-    overflow-wrap: anywhere;
-  }
-  .most-read__meta {
-    font-family: var(--font-mono);
-    font-size: 12px;
-    color: var(--slate);
-    text-transform: uppercase;
-    letter-spacing: 0.02em;
-  }
-
-  .more-articles { padding: 24px 24px 56px; }
-
-  .newsletter { padding: 48px 24px 24px; }
-  .more-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-    gap: 28px;
-  }
-  .more-card-wrap { position: relative; min-width: 0; }
-  .more-card-wrap > .more-card { height: 100%; }
-  .more-card__eyebrow { position: absolute; top: 14px; left: 14px; z-index: 2; }
-  .more-card { display: block; padding: 22px; }
-  .more-card__image {
-    width: 100%;
-    height: 140px;
-    object-fit: cover;
-    border-radius: 10px;
-    border: 2px solid var(--ink);
-    margin-bottom: 14px;
-  }
-  .more-card h3 {
-    font-size: 19px;
-    margin: 0 0 8px;
-    overflow-wrap: anywhere;
-  }
-  .more-card--wire { border-style: dashed; }
-  .eyebrow--wire { color: var(--signal); }
-  .more-card p {
-    color: var(--slate);
-    font-size: 15px;
-    margin: 0 0 8px;
-    overflow-wrap: anywhere;
-  }
-  .more-card__meta {
-    display: block;
-    font-family: var(--font-mono);
-    font-size: 12px;
-    color: var(--slate);
-    text-transform: uppercase;
-    letter-spacing: 0.02em;
-  }
-
-  .wire {
     background: var(--surface);
-    color: var(--surface-text);
-    padding: 48px 24px 56px;
-    border-radius: 24px;
-    margin: 0 auto 56px;
-  }
-  .wire .section-title { color: var(--surface-text); }
-  .wire__header {
+    color: #fff;
     display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-bottom: 10px;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 10px;
   }
-  .wire__synced {
+  .story::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    /* Dark from mid-tile down, so up to 4 lines of title stay readable on any photo. */
+    background: linear-gradient(rgba(0, 0, 0, 0) 20%, rgba(0, 0, 0, 0.55) 45%, rgba(0, 0, 0, 0.92));
+  }
+  .story__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 0.2s ease; }
+  .story:hover .story__bg { transform: scale(1.05); }
+  .story__avatar {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    z-index: 1;
+    border-radius: 50%;
+    border: 3px solid var(--signal);
+    background: #fff;
+  }
+  .story__count, .story__title { position: relative; z-index: 1; }
+  .story__count {
+    margin-bottom: 4px;
+    font-family: var(--font-mono);
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #93C5FD;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .story__title {
+    color: #fff;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.25;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .block-title { font-size: 18px; margin: 0 0 14px; }
+  .most-read { margin: 0; padding-left: 22px; display: grid; gap: 10px; }
+  .most-read a { font-weight: 600; display: block; }
+
+  :global(.caught-up) {
+    text-align: center;
     font-family: var(--font-mono);
     font-size: 12px;
-    color: #8B96A5;
-  }
-  .wire__list {
-    list-style: none;
-    margin: 24px 0 0;
-    padding: 0;
-    border-top: 1px solid var(--surface-line);
-  }
-  .wire__item {
-    border-bottom: 1px solid var(--surface-line);
-  }
-  .wire__item a {
-    display: flex;
-    gap: 16px;
-    align-items: baseline;
-    padding: 13px 0;
-  }
-  .wire__source {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    font-family: var(--font-mono);
-    font-size: 11px;
     text-transform: uppercase;
-    letter-spacing: 0.05em;
-    color: var(--signal);
-    flex-shrink: 0;
-    width: 140px;
+    letter-spacing: 0.04em;
+    color: var(--accent);
+    border-top: 2px dashed var(--accent);
+    padding-top: 12px;
   }
-  .wire__logo {
-    border-radius: 3px;
-    flex-shrink: 0;
-  }
-  .wire__title {
-    font-size: 15px;
-    transition: color 0.15s ease;
-  }
-  .wire__item a:hover .wire__title { color: var(--accent-soft); }
-  .wire__also {
-    flex-shrink: 0;
-    font-family: var(--font-mono);
-    font-size: 11px;
-    color: var(--ink-fixed);
-    background: var(--signal);
-    border-radius: 999px;
-    padding: 2px 8px;
-  }
-  .wire__note {
-    font-size: 13px;
-    color: #8B96A5;
-    margin-top: 22px;
-  }
-  .wire__note a { color: var(--surface-text); border-bottom: 1px solid var(--signal); }
 
-  @media (max-width: 640px) {
-    .wire__item a { flex-direction: column; gap: 4px; }
-    .wire__source { width: auto; }
+  .more {
+    display: block;
+    margin: 24px auto 0;
+    padding: 10px 28px;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    background: var(--paper);
+    color: var(--ink);
+    border: 1px solid var(--paper-line);
+    border-radius: 999px;
   }
+  .more[hidden] { display: none; }
+  .feed__end { text-align: center; color: var(--slate); margin-top: 32px; font-size: 14px; }
+  .feed__end a { border-bottom: 1px solid var(--signal); }
+
 </style>

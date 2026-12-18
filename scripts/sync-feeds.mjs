@@ -20,7 +20,8 @@ const FEEDS = [
   { name: 'VentureBeat', url: 'https://venturebeat.com/feed/' },
 ];
 
-const MAX_ITEMS_PER_FEED = 8;
+// Feeds the homepage's infinite scroll, so keep it deep enough to scroll.
+const MAX_ITEMS_PER_FEED = 20;
 const MAX_SUMMARY_LENGTH = 180;
 const IMAGE_FETCH_CONCURRENCY = 12;
 const IMAGE_FETCH_TIMEOUT_MS = 4000;
@@ -49,9 +50,22 @@ function decodeHtmlEntities(text) {
   return text
     .replace(/&amp;/g, '&')
     .replace(/&quot;/g, '"')
-    .replace(/&#0?39;/g, "'")
     .replace(/&lt;/g, '<')
-    .replace(/&gt;/g, '>');
+    .replace(/&gt;/g, '>')
+    .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)))
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)));
+}
+
+// Image URLs come from third-party HTML: decode entities (e.g. The Verge's
+// `&#038;`) and resolve relative paths (e.g. arXiv's `/static/...`) against
+// the article, or the browser would request them from our own domain.
+function absoluteImageUrl(src, pageUrl) {
+  try {
+    const url = new URL(decodeHtmlEntities(src), pageUrl);
+    return url.protocol === 'https:' || url.protocol === 'http:' ? url.href : null;
+  } catch {
+    return null;
+  }
 }
 
 const STOPWORDS = new Set([
@@ -160,11 +174,11 @@ function clusterStories(items) {
 // items that don't have one.
 function imageFromFeedItem(item) {
   if (item.enclosure?.url && /^image\//.test(item.enclosure.type ?? '')) {
-    return item.enclosure.url;
+    return absoluteImageUrl(item.enclosure.url, item.link);
   }
   const html = item['content:encoded'] ?? item.content ?? '';
   const match = html.match(/<img[^>]+src=["']([^"']+)["']/i);
-  return match ? decodeHtmlEntities(match[1]) : null;
+  return match ? absoluteImageUrl(match[1], item.link) : null;
 }
 
 // Races a promise against a plain timer so a hung connection can never
@@ -197,7 +211,7 @@ async function fetchPreviewImageUncapped(link) {
       html.match(/<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']+)["']/i) ||
       html.match(/<meta[^>]+content=["']([^"']+)["'][^>]+property=["']og:image["']/i) ||
       html.match(/<meta[^>]+name=["']twitter:image["'][^>]+content=["']([^"']+)["']/i);
-    return match ? decodeHtmlEntities(match[1]) : null;
+    return match ? absoluteImageUrl(match[1], res.url || link) : null;
   } catch {
     return null;
   }

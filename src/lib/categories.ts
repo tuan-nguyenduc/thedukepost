@@ -14,7 +14,3 @@ const LABELS: Record<Category, string> = {
 export function categoryLabel(category: Category): string {
   return LABELS[category];
 }
-
-export function categoryHref(category: Category): string {
-  return `/articles/category/${category}`;
-}

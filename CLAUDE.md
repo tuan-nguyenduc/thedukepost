@@ -35,10 +35,10 @@ site, and most pages are a straightforward `getCollection`/JSON-read + render:
 Wire content is third-party and untrusted — anywhere it's rendered via `innerHTML`/`set:html` (e.g.
 `SearchPalette.astro`, `search.astro`) it goes through a local `escapeHtml` helper first.
 
-**Routing**: `src/pages/` — most listing pages (`articles/[...page]`, `wire/[...page]`) use Astro's
-`paginate()`, and each duplicates its `PAGE_SIZE` constant once inside `getStaticPaths` and once at
+**Routing**: `src/pages/` — `articles/[...page]` uses Astro's
+`paginate()`, and duplicates its `PAGE_SIZE` constant once inside `getStaticPaths` and once at
 top level, because `getStaticPaths` runs in an isolated scope and can't see other frontmatter consts.
-Slug helpers live in `src/lib/` (`categoryHref`/`categoryLabel`, `tagHref`/`tagSlug`,
+Slug helpers live in `src/lib/` (`categoryLabel`, `tagHref`/`tagSlug`,
 `authorHref`/`authorSlug`) and should be reused instead of hand-building paths.
 
 **`Astro.url.pathname` has a trailing slash** in the static build (e.g. `/about/`, not `/about`) —
@@ -52,7 +52,7 @@ footer, theme toggle, and the search palette. Pages pass a `jsonLd` prop (single
 gets merged with the sitewide entries) for page-specific structured data, and a `noindex` prop for
 personalized/client-only pages that shouldn't be crawled (e.g. `/reading-list`). Breadcrumb trails
 (`src/components/Breadcrumbs.astro` + `src/lib/breadcrumbs.ts`'s `breadcrumbJsonLd`) exist on article,
-category, tag, and author pages — reuse both the component and the JSON-LD helper together if adding
+tag, and author pages — reuse both the component and the JSON-LD helper together if adding
 breadcrumbs elsewhere.
 
 **Social share images**: `src/lib/ogImage.ts` renders a branded 1200×630 PNG via satori + resvg, fonts
@@ -77,8 +77,12 @@ PNG for articles missing a hand-picked `image`, and `articles/[slug].astro` fall
 (`--ink`/`--paper`/`--slate`/`--signal`/`--accent`/`--font-*`, flipped by `[data-theme='dark']`) plus a
 `.sticker` utility class (bordered, offset drop-shadow card look) used throughout for cards/buttons.
 Each `.astro` file's `<style>` block is scoped by default; shared visual language comes from the CSS
-variables and utility classes, not shared components — most listing pages (category/tag/author) copy
-the same card-list markup/CSS rather than factoring out a shared component.
+variables and utility classes. Exception: every list of posts (homepage feed, articles, tags, authors)
+renders `src/components/Post.astro`, styled by the `.post*` rules in `global.css`; `/articles` also
+builds the same markup client-side when filtering, so keep its `buildCard()` in step with `Post.astro`.
+
+**Pages that no longer exist**: there is no `/wire` page or `/articles/category/*` pages — the Wire
+lives only in the homepage feed (image-bearing stories only), and categories are labels, not links.
 
 ## Content authoring
 

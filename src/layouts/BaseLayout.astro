@@ -1,7 +1,6 @@
 ---
 import '../styles/global.css';
 import Analytics from '@vercel/analytics/astro';
-import { CATEGORIES, categoryHref, categoryLabel } from '../lib/categories';
 import SearchPalette from '../components/SearchPalette.astro';
 
 interface Props {
@@ -27,13 +26,10 @@ const canonicalUrl = new URL(Astro.url.pathname, Astro.site);
 const ogImageUrl = image ? new URL(image, Astro.site) : undefined;
 
 const pathname = Astro.url.pathname.replace(/\/$/, '') || '/';
-const isArticlesActive = pathname === '/articles' || (pathname.startsWith('/articles/') && !pathname.startsWith('/articles/category/'));
-const isWireActive = pathname === '/wire' || pathname.startsWith('/wire/');
 const isNewsletterActive = pathname === '/newsletter' || pathname.startsWith('/newsletter/');
 const isSearchActive = pathname === '/search';
 const isSubscribeActive = pathname === '/subscribe';
 const isAboutActive = pathname === '/about';
-const isCategoriesActive = pathname === '/articles/category' || pathname.startsWith('/articles/category/') || pathname.startsWith('/tags') || pathname.startsWith('/authors') || pathname === '/archive' || pathname === '/reading-list';
 
 const siteJsonLd = [
   {
@@ -113,21 +109,7 @@ const siteJsonLd = [
         The Duke<span class="logo__accent">Post</span>
       </a>
       <nav class="site-nav">
-        <a href="/articles" aria-current={isArticlesActive ? 'page' : undefined}>Articles</a>
-        <details class="nav-dropdown" data-active={isCategoriesActive ? 'true' : undefined}>
-          <summary aria-current={isCategoriesActive ? 'true' : undefined}>Categories</summary>
-          <div class="nav-dropdown__panel">
-            <a href="/articles/category" aria-current={pathname === '/articles/category' ? 'page' : undefined}>All Categories</a>
-            {CATEGORIES.map((category) => (
-              <a href={categoryHref(category)} aria-current={pathname === categoryHref(category) ? 'page' : undefined}>{categoryLabel(category)}</a>
-            ))}
-            <a href="/tags" aria-current={pathname.startsWith('/tags') ? 'page' : undefined}>Tags</a>
-            <a href="/authors" aria-current={pathname.startsWith('/authors') ? 'page' : undefined}>Authors</a>
-            <a href="/archive" aria-current={pathname === '/archive' ? 'page' : undefined}>Archive</a>
-            <a href="/reading-list" aria-current={pathname === '/reading-list' ? 'page' : undefined}>Reading List</a>
-          </div>
-        </details>
-        <a href="/wire" aria-current={isWireActive ? 'page' : undefined}>Wire</a>
+        <a href="/reading-list" aria-current={pathname === '/reading-list' ? 'page' : undefined}>Saved</a>
         <a href="/newsletter" aria-current={isNewsletterActive ? 'page' : undefined}>Newsletter</a>
         <a href="/search" aria-label="Search" aria-current={isSearchActive ? 'page' : undefined}>Search <kbd class="kbd-hint">⌘K</kbd></a>
         <a href="/subscribe" class="nav-subscribe" aria-current={isSubscribeActive ? 'page' : undefined}>Subscribe</a>
@@ -168,11 +150,40 @@ const siteJsonLd = [
       });
     })();
 
+    // Feed posts (Post.astro): relative timestamps on <time data-rel> — the
+    // site is static, so "3 hours ago" has to be computed in the browser.
+    // Pages that render posts client-side call window.updateRelativeTimes().
+    (function () {
+      var rtf = new Intl.RelativeTimeFormat('en', { numeric: 'auto' });
+      function relative(iso) {
+        var mins = Math.round((Date.parse(iso) - Date.now()) / 60000);
+        if (Math.abs(mins) < 60) return rtf.format(mins, 'minute');
+        if (Math.abs(mins) < 60 * 24) return rtf.format(Math.round(mins / 60), 'hour');
+        return rtf.format(Math.round(mins / 1440), 'day');
+      }
+      function update() {
+        document.querySelectorAll('time[data-rel]').forEach(function (t) {
+          if (!isNaN(Date.parse(t.dateTime))) t.textContent = relative(t.dateTime);
+        });
+      }
+      window.updateRelativeTimes = update;
+      document.addEventListener('DOMContentLoaded', update);
+      setInterval(update, 60000);
+    })();
+
+    // Feed posts: Share button — native share sheet where available, else copy the link.
     document.addEventListener('click', function (event) {
-      document.querySelectorAll('.nav-dropdown[open]').forEach(function (details) {
-        if (!details.contains(event.target)) {
-          details.removeAttribute('open');
-        }
+      var btn = event.target.closest('[data-share]');
+      if (!btn) return;
+      var url = new URL(btn.dataset.share, location.href).href;
+      if (navigator.share) {
+        navigator.share({ title: btn.dataset.shareTitle, url: url }).catch(function () {});
+        return;
+      }
+      navigator.clipboard.writeText(url).then(function () {
+        var label = btn.textContent;
+        btn.textContent = '✓ Link copied';
+        setTimeout(function () { btn.textContent = label; }, 1500);
       });
     });
 
@@ -264,7 +275,7 @@ const siteJsonLd = [
   }
 
   .site-header {
-    border-bottom: 2px solid var(--ink);
+    border-bottom: 1px solid var(--paper-line);
     background: var(--paper);
     position: sticky;
     top: 0;
@@ -328,57 +339,11 @@ const siteJsonLd = [
   }
   .nav-subscribe {
     background: var(--signal);
-    color: var(--paper);
+    color: var(--on-accent);
   }
   .nav-subscribe:hover {
     background: #e00065;
     color: var(--paper);
-  }
-  .nav-dropdown { position: relative; }
-  .nav-dropdown summary {
-    display: inline-block;
-    list-style: none;
-    cursor: pointer;
-    padding: 6px 14px;
-    border-radius: 999px;
-    transition: background 0.15s ease, color 0.15s ease, transform 0.15s ease;
-  }
-  .nav-dropdown summary::-webkit-details-marker { display: none; }
-  .nav-dropdown summary:hover,
-  .nav-dropdown[open] summary {
-    background: var(--ink);
-    color: var(--paper);
-  }
-  .nav-dropdown[data-active='true'] summary {
-    text-decoration: underline;
-    text-underline-offset: 6px;
-    text-decoration-thickness: 2px;
-  }
-  .nav-dropdown__panel {
-    position: absolute;
-    top: calc(100% + 8px);
-    left: 0;
-    display: flex;
-    flex-direction: column;
-    min-width: 160px;
-    padding: 8px;
-    background: var(--paper);
-    border: 2px solid var(--ink);
-    border-radius: 14px;
-    box-shadow: 5px 5px 0 var(--ink);
-    z-index: 20;
-  }
-  .nav-dropdown__panel a {
-    padding: 8px 12px;
-    border-radius: 8px;
-    text-transform: none;
-    letter-spacing: normal;
-    font-family: var(--font-body);
-    font-size: 14px;
-  }
-  .nav-dropdown__panel a:hover {
-    background: var(--paper-line);
-    transform: none;
   }
   .theme-toggle {
     display: inline-flex;
@@ -386,7 +351,7 @@ const siteJsonLd = [
     justify-content: center;
     width: 30px;
     height: 30px;
-    border: 2px solid var(--ink);
+    border: 1px solid var(--paper-line);
     border-radius: 50%;
     background: none;
     font-size: 14px;
@@ -403,7 +368,7 @@ const siteJsonLd = [
   [data-theme='dark'] .theme-toggle__icon--moon { display: inline; }
 
   .site-footer {
-    border-top: 2px solid var(--ink);
+    border-top: 1px solid var(--paper-line);
     margin-top: 80px;
     padding: 28px 0 48px;
     color: var(--slate);

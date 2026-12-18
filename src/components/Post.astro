@@ -1,0 +1,112 @@
+---
+// One feed post, Facebook-style: avatar header, headline + text, a capped
+// link-preview image, and a Save / Share / Read action bar. Styles live in
+// global.css (.post*) because the Wire and Articles pages also build these
+// client-side when filtering — keep their buildPost() markup in step.
+import { Image } from 'astro:assets';
+import type { CollectionEntry } from 'astro:content';
+import { faviconUrl } from '../lib/favicon';
+import { categoryLabel } from '../lib/categories';
+import { calculateReadingTime, formatReadingTime } from '../lib/readingTime';
+
+interface WireItem {
+  source: string;
+  title: string;
+  link: string;
+  summary: string;
+  image: string | null;
+  publishedAt: string;
+  sourceCount: number;
+  related: { source: string; link: string }[];
+}
+
+type Props =
+  | { kind: 'wire'; item: WireItem; pinned?: boolean }
+  | { kind: 'article'; article: CollectionEntry<'articles'> };
+
+const props = Astro.props;
+const bookmark = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg>';
+---
+{props.kind === 'wire' ? (
+  <article class="post">
+    {props.pinned && <p class="post__pin">📌 Top story · {props.item.sourceCount > 1 ? `${props.item.sourceCount} outlets covering this` : 'latest'}</p>}
+    <header class="post__head">
+      <img class="post__avatar" src={faviconUrl(props.item.link) ?? '/icon-96.png'} alt="" width="40" height="40" loading="lazy" />
+      <div>
+        <span class="post__name">{props.item.source}</span>
+        <span class="post__sub"><time datetime={props.item.publishedAt} data-rel>{props.item.publishedAt.slice(0, 10)}</time><span class="new-badge" hidden>New</span></span>
+      </div>
+    </header>
+    <a href={props.item.link} target="_blank" rel="noopener noreferrer" class="post__link">
+      <h2 class="post__title">{props.item.title}</h2>
+      {props.item.summary && <p class="post__text">{props.item.summary}</p>}
+      {props.item.image && (
+        <img class="post__image" src={props.item.image} alt="" loading={props.pinned ? 'eager' : 'lazy'} referrerpolicy="no-referrer" onerror="(this.closest('li') || this.closest('article')).remove()" />
+      )}
+    </a>
+    {props.item.related.length > 0 && (
+      <p class="post__also">
+        🔥 Also covered by {props.item.related.map((r, i) => (
+          <>{i > 0 && ', '}<a href={r.link} target="_blank" rel="noopener noreferrer">{r.source}</a></>
+        ))}
+      </p>
+    )}
+    <footer class="post__actions">
+      <button
+        type="button"
+        class="action"
+        data-save-toggle
+        data-save-slug={props.item.link}
+        data-save-title={props.item.title}
+        data-save-href={props.item.link}
+        data-save-description={props.item.summary}
+        data-save-image={props.item.image || ''}
+        data-save-category={props.item.source}
+        data-save-pub-date={props.item.publishedAt}
+        aria-pressed="false"
+        title="Save to reading list"
+        aria-label="Save to reading list"
+      ><Fragment set:html={bookmark} /> Save</button>
+      <button type="button" class="action" data-share={props.item.link} data-share-title={props.item.title}>↗ Share</button>
+      <a class="action" href={props.item.link} target="_blank" rel="noopener noreferrer">Read on {props.item.source}</a>
+    </footer>
+  </article>
+) : (
+  <article class="post post--desk">
+    <header class="post__head">
+      <img class="post__avatar" src="/icon-96.png" alt="" width="40" height="40" loading="lazy" />
+      <div>
+        <span class="post__name">The Duke Post <span class="post__tag">Original</span></span>
+        <span class="post__sub">
+          {categoryLabel(props.article.data.category)}
+          · {props.article.data.pubDate.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}
+          · {formatReadingTime(calculateReadingTime(props.article.body))}
+        </span>
+      </div>
+    </header>
+    <a href={`/articles/${props.article.slug}`} class="post__link">
+      <h2 class="post__title">{props.article.data.title}</h2>
+      <p class="post__text">{props.article.data.description}</p>
+      {props.article.data.image && <Image class="post__image" src={props.article.data.image} alt="" loading="lazy" widths={[640, 1280]} sizes="(max-width: 640px) 100vw, 640px" />}
+    </a>
+    <footer class="post__actions">
+      <button
+        type="button"
+        class="action"
+        data-save-toggle
+        data-save-slug={props.article.slug}
+        data-save-title={props.article.data.title}
+        data-save-href={`/articles/${props.article.slug}`}
+        data-save-description={props.article.data.description}
+        data-save-image={props.article.data.image?.src ?? ''}
+        data-save-category={props.article.data.category}
+        data-save-pub-date={props.article.data.pubDate.toISOString()}
+        aria-pressed="false"
+        title="Save to reading list"
+        aria-label="Save to reading list"
+      ><Fragment set:html={bookmark} /> Save</button>
+      <button type="button" class="action" data-share={`/articles/${props.article.slug}`} data-share-title={props.article.data.title}>↗ Share</button>
+      <a class="action" href={`/articles/${props.article.slug}`}>Read article</a>
+    </footer>
+  </article>
+)}
