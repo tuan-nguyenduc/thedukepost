@@ -1,6 +1,90 @@
 {
-  "syncedAt": "2026-12-17T23:24:58.069Z",
+  "syncedAt": "2026-12-18T04:31:03.525Z",
   "items": [
+    {
+      "source": "Hacker News",
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "link": "https://arxiv.org/abs/2612.26424",
+      "summary": "Article URL: https://arxiv.org/abs/2612.26424\nComments URL: https://news.ycombinator.com/item?id=50946331\nPoints: 8\n# Comments: 0",
+      "publishedAt": "2026-12-18T02:53:49.000Z",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-18T02:53:49.000Z"
+    },
+    {
+      "source": "The Verge",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI cou…",
+      "publishedAt": "2026-12-18T02:01:55.000Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-18T02:01:55.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Mathocalypse Tracker",
+      "link": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "summary": "Article URL: https://defensesindepth.bio/mathocalypse-tracker/\nComments URL: https://news.ycombinator.com/item?id=50945279\nPoints: 90\n# Comments: 70",
+      "publishedAt": "2026-12-18T00:33:39.000Z",
+      "image": "https://defensesindepth.bio/mathocalypse-tracker/preview.png",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-18T00:33:39.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Π1: Expanding the Horizon of Physical Autonomy",
+      "link": "https://www.pi.website/blog/pi1",
+      "summary": "Article URL: https://www.pi.website/blog/pi1\nComments URL: https://news.ycombinator.com/item?id=50945268\nPoints: 66\n# Comments: 14",
+      "publishedAt": "2026-12-18T00:32:18.000Z",
+      "image": null,
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-18T00:32:18.000Z"
+    },
+    {
+      "source": "Engadget",
+      "title": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
+      "link": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/",
+      "summary": "Parents told the company in 2023 they were worried about the effect AI could have on their kids.",
+      "publishedAt": "2026-12-18T00:09:49.000Z",
+      "image": "https://www.engadget.com/img/gallery/google-was-reportedly-aware-schools-wouldnt-like-gemini-being-forced-on-children/l-intro-1797552368.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-18T00:09:49.000Z"
+    },
+    {
+      "source": "Engadget",
+      "title": "NYC passes bill limiting Amazon's control over delivery drivers",
+      "link": "https://www.engadget.com/2350014/nyc-passes-bill-limiting-amazon-control-over-delivery-drivers/",
+      "summary": "The company says the new law will raise prices and force it to serve customers from outside the city.",
+      "publishedAt": "2026-12-17T22:15:00.000Z",
+      "image": "https://www.engadget.com/img/gallery/nyc-passes-bill-limiting-amazons-control-over-delivery-drivers/l-intro-1797450950.jpg",
+      "sourceCount": 2,
+      "related": [
+        {
+          "source": "The Verge",
+          "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+          "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+          "publishedAt": "2026-12-17T23:52:44.000Z"
+        }
+      ],
+      "latestActivity": "2026-12-17T23:52:44.000Z"
+    },
+    {
+      "source": "Engadget",
+      "title": "Scout Motors will manufacture an Audi vehicle in the US",
+      "link": "https://www.engadget.com/2350061/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/",
+      "summary": "The vehicle will be the first US-made Audi (whenever it actually goes to production).",
+      "publishedAt": "2026-12-17T23:25:27.000Z",
+      "image": "https://www.engadget.com/img/gallery/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/l-intro-1797549758.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-17T23:25:27.000Z"
+    },
     {
       "source": "Wired",
       "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
@@ -38,45 +122,23 @@
       "source": "Hacker News",
       "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
       "link": "https://github.com/FedNazar/KittenRed",
-      "summary": "Article URL: https://github.com/FedNazar/KittenRed\nComments URL: https://news.ycombinator.com/item?id=50944081\nPoints: 10\n# Comments: 2",
+      "summary": "Article URL: https://github.com/FedNazar/KittenRed\nComments URL: https://news.ycombinator.com/item?id=50944081\nPoints: 59\n# Comments: 16",
       "publishedAt": "2026-12-17T22:46:15.000Z",
-      "image": "https://opengraph.githubassets.com/72eaf957431444a7218a0ce26958b2e09a9f3c1ca74f1c73d8b8ad724399958b/FedNazar/KittenRed",
+      "image": "https://opengraph.githubassets.com/f80657fdbdec26236c030a6d3b84b646bdfbe0df83d3d2742af2c22ee40db984/FedNazar/KittenRed",
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-17T22:46:15.000Z"
     },
     {
       "source": "Hacker News",
-      "title": "Pangram Bounty Claimed",
-      "link": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-      "summary": "Article URL: https://www.pangram.com/blog/false-positive-bounty-update-2026\nComments URL: https://news.ycombinator.com/item?id=50944080\nPoints: 48\n# Comments: 7",
-      "publishedAt": "2026-12-17T22:46:08.000Z",
-      "image": "https://cdn.sanity.io/images/6vunltag/production/cbd8fbb4591a1577dda6cc5c8da0b1adf96e0bff-1600x836.png?fit=max&w=1200&fm=jpg&q=90",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-17T22:46:08.000Z"
-    },
-    {
-      "source": "Hacker News",
       "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
       "link": "https://lukstei.com/dsh-plugins/",
-      "summary": "Article URL: https://lukstei.com/dsh-plugins/\nComments URL: https://news.ycombinator.com/item?id=50943885\nPoints: 8\n# Comments: 0",
+      "summary": "Article URL: https://lukstei.com/dsh-plugins/\nComments URL: https://news.ycombinator.com/item?id=50943885\nPoints: 54\n# Comments: 7",
       "publishedAt": "2026-12-17T22:30:17.000Z",
       "image": null,
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-17T22:30:17.000Z"
-    },
-    {
-      "source": "Engadget",
-      "title": "NYC passes bill limiting Amazon's control over delivery drivers",
-      "link": "https://www.engadget.com/2350014/nyc-passes-bill-limiting-amazon-control-over-delivery-drivers/",
-      "summary": "The company says the new law will raise prices and force it to serve customers from outside the city.",
-      "publishedAt": "2026-12-17T22:15:00.000Z",
-      "image": "https://www.engadget.com/img/gallery/nyc-passes-bill-limiting-amazons-control-over-delivery-drivers/l-intro-1797450950.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-17T22:15:00.000Z"
     },
     {
       "source": "The Verge",
@@ -199,7 +261,7 @@
       "source": "Hacker News",
       "title": "Keycloak authentication bypass/account takeover vulnerability",
       "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "summary": "https://cert.europa.eu/publications/security-advisories/2026...\nComments URL: https://news.ycombinator.com/item?id=50942394\nPoints: 203\n# Comments: 47",
+      "summary": "https://cert.europa.eu/publications/security-advisories/2026...\nComments URL: https://news.ycombinator.com/item?id=50942394\nPoints: 309\n# Comments: 85",
       "publishedAt": "2026-12-17T20:44:55.000Z",
       "image": null,
       "sourceCount": 1,
@@ -210,7 +272,7 @@
       "source": "Hacker News",
       "title": "Magnolia, a free post-quantum CA operated in Europe",
       "link": "https://blog.magnolia-ca.eu/hello/",
-      "summary": "Article URL: https://blog.magnolia-ca.eu/hello/\nComments URL: https://news.ycombinator.com/item?id=50942178\nPoints: 80\n# Comments: 10",
+      "summary": "Article URL: https://blog.magnolia-ca.eu/hello/\nComments URL: https://news.ycombinator.com/item?id=50942178\nPoints: 206\n# Comments: 31",
       "publishedAt": "2026-12-17T20:30:57.000Z",
       "image": "https://blog.magnolia-ca.eu/images/magnolia_hello.png",
       "sourceCount": 1,
@@ -251,17 +313,6 @@
       "latestActivity": "2026-12-17T19:51:27.000Z"
     },
     {
-      "source": "Hacker News",
-      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
-      "link": "https://whiteboard.build/",
-      "summary": "Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1].\nEach…",
-      "publishedAt": "2026-12-17T19:35:30.000Z",
-      "image": "https://whiteboard.build/assets/og.png",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-17T19:35:30.000Z"
-    },
-    {
       "source": "Ars Technica",
       "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
       "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
@@ -271,17 +322,6 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-17T19:18:22.000Z"
-    },
-    {
-      "source": "The Verge",
-      "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
-      "link": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
-      "summary": "The latest MacBook Air is an excellent laptop for most people. | Photo: Antonio G. Di Benedetto / The Verge\t\n\nApple’s MacBook Neo might be tempting now that it’s on sale for $629 (…",
-      "publishedAt": "2026-12-17T19:15:00.000Z",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268408_Apple_MacBook_Air_15_M5_laptop_ADiBenedetto_0002.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-17T19:15:00.000Z"
     },
     {
       "source": "Engadget",
@@ -304,28 +344,6 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-17T19:02:36.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Mojo v1.3.0",
-      "link": "https://mojolang.org/releases/v1.3.0/",
-      "summary": "Article URL: https://mojolang.org/releases/v1.3.0/\nComments URL: https://news.ycombinator.com/item?id=50940786\nPoints: 88\n# Comments: 27",
-      "publishedAt": "2026-12-17T19:02:31.000Z",
-      "image": null,
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-17T19:02:31.000Z"
-    },
-    {
-      "source": "The Verge",
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an u…",
-      "publishedAt": "2026-12-17T18:53:08.000Z",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-17T18:53:08.000Z"
     },
     {
       "source": "Ars Technica",
@@ -425,28 +443,6 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-17T16:51:38.000Z"
-    },
-    {
-      "source": "Engadget",
-      "title": "Police found $200 million worth of NVIDIA chips in stolen tractor-trailers",
-      "link": "https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/",
-      "summary": "These things are showing up just about everywhere.",
-      "publishedAt": "2026-12-17T16:37:24.000Z",
-      "image": "https://www.engadget.com/img/gallery/police-found-200-million-worth-of-nvidia-chips-in-some-stolen-tractor-trailers/l-intro-1797525344.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-17T16:37:24.000Z"
-    },
-    {
-      "source": "Engadget",
-      "title": "Spotify will let you stream imported audio files on other devices",
-      "link": "https://www.engadget.com/2349286/spotify-will-let-you-stream-imported-audio-files-on-other-devices/",
-      "summary": "Spotify is revamping its Local Files feature, which will let you share uploads with up to 10 other people.",
-      "publishedAt": "2026-12-17T16:14:32.000Z",
-      "image": "https://www.engadget.com/img/gallery/spotify-will-let-you-stream-imported-audio-files-on-other-devices/l-intro-1797523938.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-17T16:14:32.000Z"
     },
     {
       "source": "MIT Technology Review",
