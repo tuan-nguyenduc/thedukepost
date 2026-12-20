@@ -1,6 +1,94 @@
 {
-  "syncedAt": "2026-12-20T00:33:58.723Z",
+  "syncedAt": "2026-12-20T07:43:59.992Z",
   "items": [
+    {
+      "source": "Hacker News",
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "summary": "Article URL: https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data\nComments URL: https://news.ycombinator.com/item?id=50973175\nPoints: 41\n# Comments: 6",
+      "publishedAt": "2026-12-20T03:36:13.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!GAGY!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7d7bfa30-0145-4402-ab14-147300cd03cb_975x522.png",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-20T03:36:13.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "summary": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash\nComments URL: https://news.ycombinator.com/item?id=50972876\nPoints: 272\n# Comments: 114",
+      "publishedAt": "2026-12-20T02:44:21.000Z",
+      "image": "https://compute.cheap/og.png?v=2",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-20T02:44:21.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "link": "https://github.com/gianklug/esp-dect",
+      "summary": "Article URL: https://github.com/gianklug/esp-dect\nComments URL: https://news.ycombinator.com/item?id=50972864\nPoints: 49\n# Comments: 9",
+      "publishedAt": "2026-12-20T02:43:03.000Z",
+      "image": "https://opengraph.githubassets.com/79ff46f30a0cc56483aea813ce46d8b34fa2a64a727c3ef17b7098ae63bfef33/gianklug/esp-dect",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-20T02:43:03.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Claudnt: A chatbot that refuses every request",
+      "link": "https://www.daniellitt.com/research-preview/",
+      "summary": "Article URL: https://www.daniellitt.com/research-preview/\nComments URL: https://news.ycombinator.com/item?id=50972693\nPoints: 255\n# Comments: 47",
+      "publishedAt": "2026-12-20T02:16:33.000Z",
+      "image": "https://www.daniellitt.com/research-preview/preview.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-20T02:16:33.000Z"
+    },
+    {
+      "source": "Engadget",
+      "title": "What do the different lines mean on Google Maps?",
+      "link": "https://www.engadget.com/2345348/google-maps-different-lines-meaning/",
+      "summary": "Google Maps uses colors to indicate how quickly traffic is moving, which are intuitive enough. But what do the thinner blue and green lines mean?",
+      "publishedAt": "2026-12-20T01:30:00.000Z",
+      "image": "https://www.engadget.com/img/gallery/what-do-the-different-lines-mean-on-google-maps/l-intro-1796852259.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-20T01:30:00.000Z"
+    },
+    {
+      "source": "Engadget",
+      "title": "What does it mean when your Roku player has a red light?",
+      "link": "https://www.engadget.com/2345343/red-light-on-roku-player-meaning/",
+      "summary": "Figure out how to get your streamer running like new.",
+      "publishedAt": "2026-12-20T01:00:00.000Z",
+      "image": "https://www.engadget.com/img/gallery/what-does-it-mean-when-your-roku-player-has-a-red-light/l-intro-1796849431.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-20T01:00:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "summary": "https://github.com/openai/math/tree/82134501e62799757b9ca899...\nComments URL: https://news.ycombinator.com/item?id=50972208\nPoints: 211\n# Comments: 164",
+      "publishedAt": "2026-12-20T00:59:15.000Z",
+      "image": "https://api.alphaxiv.org/open-graph/v1/paper/2612.birch-and-swinnerton-dyer-rank-conjecture.png?v=2",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-20T00:59:15.000Z"
+    },
+    {
+      "source": "Engadget",
+      "title": "These Chromebooks will stop getting updates in 2027",
+      "link": "https://www.engadget.com/2345332/chromebooks-stop-getting-updates-2027/",
+      "summary": "You can keep using your Chromebook, but there are some things to consider as updates end.",
+      "publishedAt": "2026-12-20T00:30:00.000Z",
+      "image": "https://www.engadget.com/img/gallery/these-chromebooks-will-stop-getting-updates-in-2027/l-intro-1796920574.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-20T00:30:00.000Z"
+    },
     {
       "source": "Engadget",
       "title": "9 things you should never do with lithium-ion batteries",
@@ -22,17 +110,6 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-20T00:00:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Finding a zero-day RCE in Zoom's custom video codec",
-      "link": "https://mrbruh.com/zoom/#exploitation",
-      "summary": "Article URL: https://mrbruh.com/zoom/#exploitation\nComments URL: https://news.ycombinator.com/item?id=50971585\nPoints: 4\n# Comments: 1",
-      "publishedAt": "2026-12-19T23:40:53.000Z",
-      "image": null,
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-19T23:40:53.000Z"
     },
     {
       "source": "Engadget",
@@ -58,9 +135,9 @@
     },
     {
       "source": "Hacker News",
-      "title": "Don't Pay Claude API Rates",
+      "title": "Don't pay Claude API rates",
       "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html\nComments URL: https://news.ycombinator.com/item?id=50971112\nPoints: 268\n# Comments: 127",
+      "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html\nComments URL: https://news.ycombinator.com/item?id=50971112\nPoints: 681\n# Comments: 313",
       "publishedAt": "2026-12-19T22:47:07.000Z",
       "image": null,
       "sourceCount": 1,
@@ -82,7 +159,7 @@
       "source": "Hacker News",
       "title": "SSHush – a policy-aware SSH agent",
       "link": "https://sshu.sh/",
-      "summary": "Article URL: https://sshu.sh/\nComments URL: https://news.ycombinator.com/item?id=50970919\nPoints: 18\n# Comments: 7",
+      "summary": "Article URL: https://sshu.sh/\nComments URL: https://news.ycombinator.com/item?id=50970919\nPoints: 61\n# Comments: 19",
       "publishedAt": "2026-12-19T22:27:57.000Z",
       "image": null,
       "sourceCount": 1,
@@ -266,17 +343,6 @@
       "latestActivity": "2026-12-19T18:29:30.000Z"
     },
     {
-      "source": "Hacker News",
-      "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
-      "link": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
-      "summary": "Article URL: https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege\nComments URL: https://news.y…",
-      "publishedAt": "2026-12-19T18:23:30.000Z",
-      "image": "https://ca-times.brightspotcdn.com/dims4/default/a7bd201/2147483647/strip/true/crop/1632x857+0+184/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fd6%2Fc3%2Ff50376c14f42aaf43a8d2ae5e53a%2Fimg-2241.JPG",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-19T18:23:30.000Z"
-    },
-    {
       "source": "Engadget",
       "title": "How your phone's photos reveal your location through metadata",
       "link": "https://www.engadget.com/2339685/phone-photos-reveal-location-through-metadata/",
@@ -299,114 +365,26 @@
       "latestActivity": "2026-12-19T18:00:00.000Z"
     },
     {
-      "source": "Engadget",
-      "title": "6 Subaru Trailseeker features we wish every car had",
-      "link": "https://www.engadget.com/2343104/subaru-trailseeker-features-wish-every-car-had/",
-      "summary": "Subaru's 2026 Trailseeker has a lot of technical features we demand to see in other cars.",
-      "publishedAt": "2026-12-19T18:00:00.000Z",
-      "image": "https://www.engadget.com/img/gallery/6-subaru-trailseeker-features-we-wish-every-car-had/l-intro-1796984020.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-19T18:00:00.000Z"
-    },
-    {
       "source": "Hacker News",
       "title": "Brilliant computer chip Diné weaving",
       "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-      "summary": "Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html\nComments URL: https://news.ycombinator.com/item?id=50967977\nPoints: 125\n# Comments: 17",
+      "summary": "Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html\nComments URL: https://news.ycombinator.com/item?id=50967977\nPoints: 162\n# Comments: 19",
       "publishedAt": "2026-12-19T17:58:06.000Z",
-      "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_s5nsibSqA-bBrz6FjnuY0rBFLT0a_qHrZGx1GX4dYZh_MTVPAHmY5gtu88W-3zuc5YNtmg6jyk0DOAXfn3XOIhiVJL4joEUZQphC9ehmVJQvYWYNPPrTFTwnmCOyL4r-MpnBvbfDs=w1200-h630-p-k-no-nu",
+      "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_u-sCXzxMZNViGYkZkeXjTROnuR3bMskXdtqfWKWAuJ4d_WdjAfn1aoIvskmFw_RblxRhDDBb_N0IadL6vQsOmwuyscJt-JSKDuiwVLMHunFu8Eaxb5mocqN76gs9FsCzfxshTx81Q=w1200-h630-p-k-no-nu",
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-19T17:58:06.000Z"
     },
     {
-      "source": "Engadget",
-      "title": "Extended warranties aren't always the best bang for the buck – do this instead",
-      "link": "https://www.engadget.com/2345257/extended-warranty-alternatives-best-value/",
-      "summary": "Extended warranties are a profitable upsell for retailers, but they rarely pay off for shoppers. Here's what to know before you say yes at checkout.",
-      "publishedAt": "2026-12-19T17:45:00.000Z",
-      "image": "https://www.engadget.com/img/gallery/extended-warranties-arent-always-the-best-bang-for-the-buck-do-this-instead/l-intro-1796838564.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-19T17:45:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-      "link": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-      "summary": "Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy\nComments URL: https://news.ycombinator.com/item?id=50967788\nPoints: 64\n# Comments: 8",
-      "publishedAt": "2026-12-19T17:41:33.000Z",
-      "image": "https://cdn.sanity.io/images/phwxcc13/production/112649ce4a14c679eaa55bc0e24c37988373124a-2496x1664.png?rect=0,177,2496,1310&w=1200&h=630&auto=format",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-19T17:41:33.000Z"
-    },
-    {
-      "source": "Engadget",
-      "title": "3 under-the-radar Roku features you should know about",
-      "link": "https://www.engadget.com/2345254/overlooked-roku-features-to-know/",
-      "summary": "Roku does more than play your shows. Here are three easy-to-miss features that can make streaming simpler for you and your household, plus how to use them.",
-      "publishedAt": "2026-12-19T17:30:00.000Z",
-      "image": "https://www.engadget.com/img/gallery/3-under-the-radar-roku-features-you-should-know-about/l-intro-1796923542.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-19T17:30:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Precision Clock XL",
-      "link": "https://mitxela.com/projects/precision_clock_xl",
-      "summary": "Article URL: https://mitxela.com/projects/precision_clock_xl\nComments URL: https://news.ycombinator.com/item?id=50967415\nPoints: 43\n# Comments: 1",
-      "publishedAt": "2026-12-19T17:15:26.000Z",
-      "image": null,
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-19T17:15:26.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Low Tech Webring Directory (2025)",
-      "link": "https://emreed.net/LowTech_Directory",
-      "summary": "Article URL: https://emreed.net/LowTech_Directory\nComments URL: https://news.ycombinator.com/item?id=50966622\nPoints: 87\n# Comments: 25",
-      "publishedAt": "2026-12-19T16:16:56.000Z",
-      "image": null,
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-19T16:16:56.000Z"
-    },
-    {
       "source": "Hacker News",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
       "link": "https://github.com/the-shop/mitnc",
-      "summary": "Article URL: https://github.com/the-shop/mitnc\nComments URL: https://news.ycombinator.com/item?id=50966598\nPoints: 1624\n# Comments: 400",
+      "summary": "Article URL: https://github.com/the-shop/mitnc\nComments URL: https://news.ycombinator.com/item?id=50966598\nPoints: 1837\n# Comments: 438",
       "publishedAt": "2026-12-19T16:14:51.000Z",
-      "image": "https://opengraph.githubassets.com/839c471c30a78cbcd6343b92a4580c27cee127a0bbede44117c0030925f13e23/the-shop/mitnc",
+      "image": "https://opengraph.githubassets.com/cb5e80889a91af9371198dc0833e4b97f48f5ab95b89bd75731dcd8588c503f0/the-shop/mitnc",
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-19T16:14:51.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Linux in the Land of LLMs [video]",
-      "link": "https://www.youtube.com/watch?v=YGoV73qx12c",
-      "summary": "Article URL: https://www.youtube.com/watch?v=YGoV73qx12c\nComments URL: https://news.ycombinator.com/item?id=50966500\nPoints: 51\n# Comments: 5",
-      "publishedAt": "2026-12-19T16:08:32.000Z",
-      "image": null,
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-19T16:08:32.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-      "link": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
-      "summary": "Article URL: https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/\nComments URL: https://news.ycombinator.com/item?id=50966333\nPoints: 305…",
-      "publishedAt": "2026-12-19T15:58:33.000Z",
-      "image": null,
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-19T15:58:33.000Z"
     },
     {
       "source": "Hacker News",
@@ -445,7 +423,7 @@
       "source": "Hacker News",
       "title": "What code looks like when you're blind",
       "link": "https://quin.fyi/posts/what-code-looks-like.html",
-      "summary": "Article URL: https://quin.fyi/posts/what-code-looks-like.html\nComments URL: https://news.ycombinator.com/item?id=50965110\nPoints: 171\n# Comments: 24",
+      "summary": "Article URL: https://quin.fyi/posts/what-code-looks-like.html\nComments URL: https://news.ycombinator.com/item?id=50965110\nPoints: 325\n# Comments: 40",
       "publishedAt": "2026-12-19T14:10:05.000Z",
       "image": null,
       "sourceCount": 1,
@@ -456,7 +434,7 @@
       "source": "Hacker News",
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "link": "https://twitter.com/mark_k/status/2134189805395120497",
-      "summary": "https://twitter.com/ylecun/status/2134295429923676256\nComments URL: https://news.ycombinator.com/item?id=50965083\nPoints: 1918\n# Comments: 686",
+      "summary": "See also https://twitter.com/ylecun/status/2134295429923676256\nComments URL: https://news.ycombinator.com/item?id=50965083\nPoints: 2304\n# Comments: 778",
       "publishedAt": "2026-12-19T14:06:24.000Z",
       "image": null,
       "sourceCount": 1,
@@ -596,17 +574,6 @@
       "latestActivity": "2026-12-19T10:00:00.000Z"
     },
     {
-      "source": "Hacker News",
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "link": "https://news.ycombinator.com/item?id=50962809",
-      "summary": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only ac…",
-      "publishedAt": "2026-12-19T08:04:59.000Z",
-      "image": null,
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-19T08:04:59.000Z"
-    },
-    {
       "source": "Wired",
       "title": "Vevor Coupon Codes & Discounts for January 2027",
       "link": "https://www.wired.com/story/vevor-promo-code/",
@@ -632,7 +599,7 @@
       "source": "Hacker News",
       "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
       "link": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-      "summary": "Article URL: https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter\nComments URL: https://news.ycombinator.com/item?id=50961166\nPoints: 158\n# Comments: 8…",
+      "summary": "Article URL: https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter\nComments URL: https://news.ycombinator.com/item?id=50961166\nPoints: 299\n# Comments: 1…",
       "publishedAt": "2026-12-19T03:48:35.000Z",
       "image": "https://i.guim.co.uk/img/media/652abcb5277443047b8e6d4984f4270d8ad05853/1506_114_3718_2976/master/3718.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8c053abd31b60e081b0b4d0a62870568",
       "sourceCount": 1,
@@ -717,6 +684,28 @@
       "latestActivity": "2026-12-18T22:30:00.000Z"
     },
     {
+      "source": "Hacker News",
+      "title": "Digital Watercolors Postcards",
+      "link": "https://postcards.olup.me/windward-point",
+      "summary": "Article URL: https://postcards.olup.me/windward-point\nComments URL: https://news.ycombinator.com/item?id=50958165\nPoints: 104\n# Comments: 10",
+      "publishedAt": "2026-12-18T22:19:41.000Z",
+      "image": null,
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-18T22:19:41.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
+      "link": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
+      "summary": "Article URL: https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133\nComments URL: https://news.ycombinator.c…",
+      "publishedAt": "2026-12-18T22:15:24.000Z",
+      "image": null,
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-18T22:15:24.000Z"
+    },
+    {
       "source": "Ars Technica",
       "title": "Mom sues Google, says Gemini urged teen daughter to run away",
       "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
@@ -770,6 +759,17 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-18T19:01:12.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "City Wikis could make the internet kinda fun again",
+      "link": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "summary": "Article URL: https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again\nComments URL: https://news.ycombinator.com/item?id=50955613\nPoints: 252\n# Commen…",
+      "publishedAt": "2026-12-18T18:47:10.000Z",
+      "image": "https://weirdgloop.org/images/Weird%20Gloop%20square%20logo.png",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-18T18:47:10.000Z"
     },
     {
       "source": "Ars Technica",
