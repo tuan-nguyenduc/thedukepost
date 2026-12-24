@@ -1,11 +1,121 @@
 {
-  "syncedAt": "2026-12-23T22:40:20.626Z",
+  "syncedAt": "2026-12-24T05:21:39.193Z",
   "items": [
     {
       "source": "Hacker News",
-      "title": "Ironies of Automation [pdf]",
+      "title": "A sonnet for another machine",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "summary": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/\nComments URL: https://news.ycombinator.com/item?id=51032133\nPoints: 238\n# Comments: 222",
+      "publishedAt": "2026-12-24T02:13:48.000Z",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-24T02:13:48.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "link": "https://news.ycombinator.com/item?id=51031812",
+      "summary": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting.\nWe've opened numerous support tickets and received zero respons…",
+      "publishedAt": "2026-12-24T01:38:28.000Z",
+      "image": null,
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-24T01:38:28.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+      "link": "https://nissestyrelsen.dk/en/index.html",
+      "summary": "Article URL: https://nissestyrelsen.dk/en/index.html\nComments URL: https://news.ycombinator.com/item?id=51031398\nPoints: 16\n# Comments: 6",
+      "publishedAt": "2026-12-24T00:50:46.000Z",
+      "image": "https://nissestyrelsen.dk/assets/media/nsty_transparent.png?width=1200&height=630",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-24T00:50:46.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/\nComments URL: https://news.ycombinator.com/item?id=51030873\nPoints: 339\n# Comments: 186",
+      "publishedAt": "2026-12-23T23:53:32.000Z",
+      "image": null,
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-23T23:53:32.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "link": "https://devin.ai/blog/neon-vs-opus",
+      "summary": "Article URL: https://devin.ai/blog/neon-vs-opus\nComments URL: https://news.ycombinator.com/item?id=51030851\nPoints: 195\n# Comments: 60",
+      "publishedAt": "2026-12-23T23:51:07.000Z",
+      "image": "https://devin.ai/images/blog/neon-vs-opus/cover.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-23T23:51:07.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "DOSember 2026: Super VGA and the Edge of Yesterday",
+      "link": "https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/",
+      "summary": "Article URL: https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/\nComments URL: https://news.ycombinator.com/item?id=51030561\nPoints:…",
+      "publishedAt": "2026-12-23T23:22:17.000Z",
+      "image": "https://bumbershootsoft.wordpress.com/wp-content/uploads/2026/11/dosember_2026_08_svga_sample.png",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-23T23:22:17.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "title": "In Memoriam: Clint Eastwood",
+      "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+      "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+      "publishedAt": "2026-12-23T23:10:59.000Z",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-1152x601.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-23T23:10:59.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "I Stand with ASML",
+      "link": "https://lithowar.com/stand-with-asml/",
+      "summary": "Article URL: https://lithowar.com/stand-with-asml/\nComments URL: https://news.ycombinator.com/item?id=51030446\nPoints: 160\n# Comments: 119",
+      "publishedAt": "2026-12-23T23:10:10.000Z",
+      "image": "https://lithowar.com/stand-with-asml/og-stand-with-asml.png",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-23T23:10:10.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Ono-Sendai Model 7",
+      "link": "https://runbeyondreality.com/",
+      "summary": "Article URL: https://runbeyondreality.com/\nComments URL: https://news.ycombinator.com/item?id=51030392\nPoints: 47\n# Comments: 20",
+      "publishedAt": "2026-12-23T23:06:06.000Z",
+      "image": "https://runbeyondreality.com/og.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-23T23:06:06.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "The Tragedy of WebRTC",
+      "link": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+      "summary": "Article URL: https://pion.ly/blog/the-tragedy-of-webrtc/\nComments URL: https://news.ycombinator.com/item?id=51029680\nPoints: 90\n# Comments: 30",
+      "publishedAt": "2026-12-23T22:12:22.000Z",
+      "image": "https://pion.ly/social.png",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-23T22:12:22.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Ironies of Automation [pdf] (1983)",
       "link": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
-      "summary": "Article URL: https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf\nComments URL: https://news.ycombinator.com/item?id=51029408\nPoints: 13\n# Comments: 1",
+      "summary": "Article URL: https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf\nComments URL: https://news.ycombinator.com/item?id=51029408\nPoints: 65\n# Comments: 6",
       "publishedAt": "2026-12-23T21:53:41.000Z",
       "image": null,
       "sourceCount": 1,
@@ -47,9 +157,9 @@
     },
     {
       "source": "Hacker News",
-      "title": "Exercise does not cause Atrial Fibrillation in men",
+      "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
       "link": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
-      "summary": "Article URL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/\nComments URL: https://news.ycombinator.com/item?id=51028871\nPoints: 27\n#…",
+      "summary": "Article URL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/\nComments URL: https://news.ycombinator.com/item?id=51028871\nPoints: 96\n#…",
       "publishedAt": "2026-12-23T21:04:41.000Z",
       "image": "https://www.hippocraticpost.com/wp-content/uploads/b6887c79-12d4-4043-b790-ef88daba60af.jpeg",
       "sourceCount": 1,
@@ -80,20 +190,9 @@
     },
     {
       "source": "Hacker News",
-      "title": "Anthropic's \"shadow company\" of AI agents",
-      "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-      "summary": "Article URL: https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/\nComments URL: https://news.ycombinator.com/item?id=51…",
-      "publishedAt": "2026-12-23T20:58:30.000Z",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_agents-1200x678.png",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-23T20:58:30.000Z"
-    },
-    {
-      "source": "Hacker News",
       "title": "Paged Out Issue #10 [pdf]",
       "link": "https://pagedout.institute/download/PagedOut_010.pdf",
-      "summary": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf\nComments URL: https://news.ycombinator.com/item?id=51028780\nPoints: 68\n# Comments: 5",
+      "summary": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf\nComments URL: https://news.ycombinator.com/item?id=51028780\nPoints: 179\n# Comments: 13",
       "publishedAt": "2026-12-23T20:57:30.000Z",
       "image": null,
       "sourceCount": 1,
@@ -115,7 +214,7 @@
       "source": "Hacker News",
       "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
       "link": "https://hexagonmath.org/2612.06298v1",
-      "summary": "Article URL: https://hexagonmath.org/2612.06298v1\nComments URL: https://news.ycombinator.com/item?id=51028661\nPoints: 29\n# Comments: 5",
+      "summary": "Article URL: https://hexagonmath.org/2612.06298v1\nComments URL: https://news.ycombinator.com/item?id=51028661\nPoints: 90\n# Comments: 15",
       "publishedAt": "2026-12-23T20:45:35.000Z",
       "image": "https://hexagonmath.org/social-card/2612.06298v1",
       "sourceCount": 1,
@@ -126,7 +225,7 @@
       "source": "Hacker News",
       "title": "Perplexity for Engineering",
       "link": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
-      "summary": "Article URL: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering\nComments URL: https://news.ycombinator.com/item?id=51028620\nPoints: 22\n# Comments: 9",
+      "summary": "Article URL: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering\nComments URL: https://news.ycombinator.com/item?id=51028620\nPoints: 65\n# Comments: 30",
       "publishedAt": "2026-12-23T20:41:53.000Z",
       "image": null,
       "sourceCount": 1,
@@ -137,9 +236,9 @@
       "source": "Hacker News",
       "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
       "link": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-      "summary": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html\nComments URL: https://news.ycombinator.com/item?id=51028154\nPoints: 96\n# Comments: 20",
+      "summary": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html\nComments URL: https://news.ycombinator.com/item?id=51028154\nPoints: 156\n# Comments: 39",
       "publishedAt": "2026-12-23T20:02:11.000Z",
-      "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_vAIJ5BI9z2_3oKiS9esNtwe5g6oJpt-pYGTX0-XYJRn81b25xshh95bvIaNotB3X8htl4qpj2e9pW3-7O3DmvGiXIUPmAB_jNDfaTNDTnAqHUs-Ln6jA=w1200-h630-p-k-no-nu",
+      "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_s6LYNhWuaJJyzbf-r2BbqQfzbOKOdE-TeSlbuABM-Suuv0XG3aVF5FE8CSAY-dFVI6YGPpC4dXaacNR6KI6vognMZAKKkPPsneg9Tu0yWrsJFlXW1opQ=w1200-h630-p-k-no-nu",
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-23T20:02:11.000Z"
@@ -148,7 +247,7 @@
       "source": "Hacker News",
       "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
       "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes\nComments URL: https://news.ycombinator.com/item?id=51028083\nPoints: 74\n# Comments: 40",
+      "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes\nComments URL: https://news.ycombinator.com/item?id=51028083\nPoints: 139\n# Comments: 74",
       "publishedAt": "2026-12-23T19:56:25.000Z",
       "image": "https://e2b.dev/api/og?title=Firecracker%20vs.%20gVisor%20for%20AI%20Agent%20Sandboxes",
       "sourceCount": 1,
@@ -168,20 +267,9 @@
     },
     {
       "source": "Hacker News",
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "link": "https://news.ycombinator.com/item?id=51027707",
-      "summary": "Today I have been doing a fun, Christmas-themed mini CTF:  https://rootkit.zone/challenges/\nSeparately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic en…",
-      "publishedAt": "2026-12-23T19:26:21.000Z",
-      "image": null,
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-23T19:26:21.000Z"
-    },
-    {
-      "source": "Hacker News",
       "title": "The Technobenedictine Way",
       "link": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
-      "summary": "Article URL: https://longnow.org/ideas/digital-monasticism-benedict-john-last/\nComments URL: https://news.ycombinator.com/item?id=51027650\nPoints: 44\n# Comments: 17",
+      "summary": "Article URL: https://longnow.org/ideas/digital-monasticism-benedict-john-last/\nComments URL: https://news.ycombinator.com/item?id=51027650\nPoints: 91\n# Comments: 35",
       "publishedAt": "2026-12-23T19:21:30.000Z",
       "image": "https://static.longnow.org/2026/10/JR_Herbert_Laborare.jpg",
       "sourceCount": 1,
@@ -236,7 +324,7 @@
       "source": "Hacker News",
       "title": "What happened to SkyMall's IP addresses?",
       "link": "https://quin.fyi/posts/skymall.html",
-      "summary": "Article URL: https://quin.fyi/posts/skymall.html\nComments URL: https://news.ycombinator.com/item?id=51026488\nPoints: 98\n# Comments: 29",
+      "summary": "Article URL: https://quin.fyi/posts/skymall.html\nComments URL: https://news.ycombinator.com/item?id=51026488\nPoints: 152\n# Comments: 47",
       "publishedAt": "2026-12-23T17:58:39.000Z",
       "image": null,
       "sourceCount": 1,
@@ -253,17 +341,6 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-23T17:50:51.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/\nComments URL: https://news.ycombinator.com/item?id=51026332\nPoints: 278\n# Comments: 137",
-      "publishedAt": "2026-12-23T17:46:50.000Z",
-      "image": "https://www.adriankrebs.ch/_astro/hn-lab-sentiment.R3C1LzCI.png",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-23T17:46:50.000Z"
     },
     {
       "source": "Engadget",
@@ -297,28 +374,6 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-23T17:20:38.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Inference engineering for decision models",
-      "link": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
-      "summary": "Article URL: https://www.baseten.co/blog/inference-engineering-for-decision-models/\nComments URL: https://news.ycombinator.com/item?id=51025904\nPoints: 88\n# Comments: 9",
-      "publishedAt": "2026-12-23T17:15:15.000Z",
-      "image": "https://www.datocms-assets.com/104802/1798044509-title-with-art-blog-1600x840-1.png?auto=format&w=1600",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-23T17:15:15.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Shellvetica",
-      "link": "https://eieio.games/shellvetica/",
-      "summary": "Article URL: https://eieio.games/shellvetica/\nComments URL: https://news.ycombinator.com/item?id=51025885\nPoints: 777\n# Comments: 116",
-      "publishedAt": "2026-12-23T17:13:48.000Z",
-      "image": null,
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-23T17:13:48.000Z"
     },
     {
       "source": "MIT Technology Review",
@@ -363,17 +418,6 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-23T16:46:55.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Beating optimized CUDA with ordinary Rust",
-      "link": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "summary": "Article URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/\nComments URL: https://news.ycombinator.com/item?id=51025260\nPoints: 255\n# Comments: 102",
-      "publishedAt": "2026-12-23T16:29:20.000Z",
-      "image": null,
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-23T16:29:20.000Z"
     },
     {
       "source": "Engadget",
@@ -497,17 +541,6 @@
       "latestActivity": "2026-12-23T15:00:00.000Z"
     },
     {
-      "source": "Hacker News",
-      "title": "Is technological stagnation behind construction's poor productivity?",
-      "link": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
-      "summary": "Article URL: https://www.construction-physics.com/p/is-technological-stagnation-behind\nComments URL: https://news.ycombinator.com/item?id=51023871\nPoints: 71\n# Comments: 112",
-      "publishedAt": "2026-12-23T14:52:28.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!kfWY!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.4076!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F21a2eac9-e807-4e75-9589-34d2481b6ce7_2048x1675.png",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-23T14:52:28.000Z"
-    },
-    {
       "source": "Ars Technica",
       "title": "Slate starts truck production, says deliveries will start in 2026",
       "link": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
@@ -528,28 +561,6 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-23T14:03:21.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-      "link": "https://yle.fi/a/74-20263893",
-      "summary": "Article URL: https://yle.fi/a/74-20263893\nComments URL: https://news.ycombinator.com/item?id=51023153\nPoints: 275\n# Comments: 284",
-      "publishedAt": "2026-12-23T14:00:19.000Z",
-      "image": "https://img.img-cdn.yle.fi/crop_extract,w_2607,h_1466,x_0,y_165/crop_fill,w_1200,h_628/f_auto/39-17578286b2bd74e920ab/1798035313",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-23T14:00:19.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "link": "https://github.com/erfanzar/inferrex",
-      "summary": "Article URL: https://github.com/erfanzar/inferrex\nComments URL: https://news.ycombinator.com/item?id=51022963\nPoints: 285\n# Comments: 81",
-      "publishedAt": "2026-12-23T13:43:24.000Z",
-      "image": "https://opengraph.githubassets.com/9fbfa1747cfd85c90a3837e2e45b92f8ac31a6c2a1fabfd89438f01040a6bc86/erfanzar/inferrax",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-23T13:43:24.000Z"
     },
     {
       "source": "Engadget",
@@ -946,17 +957,6 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-22T17:20:26.000Z"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
-      "link": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
-      "summary": "Because I’m tall enough, I’m orange enough, but doggone it, Senators no longer like me.",
-      "publishedAt": "2026-12-22T15:22:25.000Z",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sls-cane-yoink-1152x648.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-22T15:22:25.000Z"
     },
     {
       "source": "MIT Technology Review",
