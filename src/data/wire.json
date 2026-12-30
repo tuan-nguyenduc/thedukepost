@@ -1,60 +1,291 @@
 {
-  "syncedAt": "2026-12-30T05:30:02.034Z",
+  "syncedAt": "2026-12-30T13:50:33.135Z",
   "items": [
+    {
+      "source": "Engadget",
+      "title": "Will Face ID ever be available on Mac? (And why it isn't already)",
+      "link": "https://www.engadget.com/2355997/will-face-id-ever-be-on-mac/",
+      "summary": "Ever wondered why most iPhones support logging in with Face ID, but the feature is missing on MacBooks with built-in webcams? This is why.",
+      "publishedAt": "2026-12-30T13:15:00.000Z",
+      "image": "https://www.engadget.com/img/gallery/will-face-id-ever-be-available-on-mac-and-why-it-isnt-already/l-intro-1798063949.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T13:15:00.000Z"
+    },
+    {
+      "source": "Engadget",
+      "title": "If Congress wants to take on tech in 2027, it has plenty of homework to copy ",
+      "link": "https://www.engadget.com/2359799/if-congress-wants-to-take-on-tech-in-2027-it-has-plenty-of-homework-to-copy/",
+      "summary": "There's no shame in borrowing Europe's legislative roadmap.",
+      "publishedAt": "2026-12-30T13:00:53.000Z",
+      "image": "https://www.engadget.com/img/gallery/if-congress-wants-to-take-on-tech-it-has-plenty-of-homework-to-copy/l-intro-1798635724.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T13:00:53.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+      "link": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+      "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
+      "publishedAt": "2026-12-30T13:00:27.000Z",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/PDP-AF105-Carousel-07-1152x648.webp",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T13:00:27.000Z"
+    },
+    {
+      "source": "The Verge",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027.\nThe industry was built with a g…",
+      "publishedAt": "2026-12-30T13:00:00.000Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T13:00:00.000Z"
+    },
+    {
+      "source": "Engadget",
+      "title": "Grado GW200 review: Open-back sound that sizzles, with the usual caveats",
+      "link": "https://www.engadget.com/2359214/grado-gw200-review/",
+      "summary": "The GW200's open-back design delivers a rare \"in the room\" feel without wires, as long as you don't mind everyone else hearing it too.",
+      "publishedAt": "2026-12-30T13:00:00.000Z",
+      "image": "https://www.engadget.com/img/gallery/grado-gw200-review-open-back-sound-that-sizzles-with-the-usual-caveats/l-intro-1798569739.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T13:00:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "The end of coding, and the beginning of doing",
+      "link": "https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/",
+      "summary": "Article URL: https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/\nComments URL: https://news.ycombinator.com/item?id=51118354\nPoints: 23\n# Comments…",
+      "publishedAt": "2026-12-30T12:57:39.000Z",
+      "image": null,
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T12:57:39.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "1986: Email – The Perfect Tech for the Jet Set – Micro Live – BBC Archives",
+      "link": "https://www.youtube.com/watch?v=JqJ159pngY8",
+      "summary": "Article URL: https://www.youtube.com/watch?v=JqJ159pngY8\nComments URL: https://news.ycombinator.com/item?id=51118309\nPoints: 6\n# Comments: 0",
+      "publishedAt": "2026-12-30T12:53:45.000Z",
+      "image": null,
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T12:53:45.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+      "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
+      "publishedAt": "2026-12-30T12:00:04.000Z",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/kalshi-ad-1152x648-1783536871.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T12:00:04.000Z"
+    },
+    {
+      "source": "The Verge",
+      "title": "The year AI hacked it all",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the…",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T12:00:00.000Z"
+    },
+    {
+      "source": "Wired",
+      "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
+      "link": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
+      "summary": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
+      "publishedAt": "2026-12-30T11:30:00.000Z",
+      "image": "https://media.wired.com/photos/6b2ab503b2b59eb4429987ae/191:100/w_1280,c_limit/Trump-UAP-Roundup-Science.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T11:30:00.000Z"
+    },
+    {
+      "source": "Wired",
+      "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
+      "link": "https://www.wired.com/story/best-pet-hair-vacuums/",
+      "summary": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
+      "publishedAt": "2026-12-30T11:30:00.000Z",
+      "image": "https://media.wired.com/photos/6b29e30e95eb42a0adae45fc/191:100/w_1280,c_limit/Do-You-Need-a-Pet-Hair-Vacuum-.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T11:30:00.000Z"
+    },
+    {
+      "source": "The Verge",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users,…",
+      "publishedAt": "2026-12-30T11:00:48.000Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T11:00:48.000Z"
+    },
+    {
+      "source": "Wired",
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+      "publishedAt": "2026-12-30T11:00:00.000Z",
+      "image": "https://media.wired.com/photos/6b1c0a862209bfc9366f597d/191:100/w_1280,c_limit/Security_AI%20Agents%20Are%20Destroying%20Privacy%20In%20Whole%20New%20Ways_v1.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T11:00:00.000Z"
+    },
+    {
+      "source": "Wired",
+      "title": "Focal Diva Mezza Utopia Review: A Class of One",
+      "link": "https://www.wired.com/review/focal-diva-mezza-utopia/",
+      "summary": "The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot.",
+      "publishedAt": "2026-12-30T11:00:00.000Z",
+      "image": "https://media.wired.com/photos/6b2b2bfd5673e6d9cb0c0869/191:100/w_1280,c_limit/Review--Focal-Diva-Mezza-Utopia.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T11:00:00.000Z"
+    },
+    {
+      "source": "Wired",
+      "title": "The Year That MAHA Crashed and Burned",
+      "link": "https://www.wired.com/story/expired-tired-wired-maha-waning-influence/",
+      "summary": "Sweeping federal cuts under health secretary Robert F. Kennedy Jr. led to predictable—and preventable—disease outbreaks.",
+      "publishedAt": "2026-12-30T11:00:00.000Z",
+      "image": "https://media.wired.com/photos/6b230a3adfcc50ef15f76867/191:100/w_1280,c_limit/MAHA%20final.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T11:00:00.000Z"
+    },
+    {
+      "source": "Engadget",
+      "title": "Trump's paid access to Truth Social posts could be unconstitutional, judge says",
+      "link": "https://www.engadget.com/2359775/truth-social-federal-court-ruling-likely-violates-constitution/",
+      "summary": "Trump may not be able to sell early access to his Truth Social posts for much longer.",
+      "publishedAt": "2026-12-30T10:49:52.000Z",
+      "image": "https://www.engadget.com/img/gallery/truth-socials-presidential-access-service-gets-courtroom-rebuke/l-intro-1798627436.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T10:49:52.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "summary": "Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/\nComments URL: https://news.ycombinator.com/item?id=51117176\nPoints: 106\n# Comments: 70",
+      "publishedAt": "2026-12-30T10:37:45.000Z",
+      "image": "https://www.adriankrebs.ch/_astro/holiday-shutdowns.Bk72hvRF.png",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T10:37:45.000Z"
+    },
+    {
+      "source": "Wired",
+      "title": "This Google Earth Alternative for the Mac Is Totally Free to Use",
+      "link": "https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/",
+      "summary": "If you love zooming around on a virtual 3D atlas, you should download the free app Kugelblitz.",
+      "publishedAt": "2026-12-30T10:30:00.000Z",
+      "image": "https://media.wired.com/photos/6b287b75b22e55a831784fe0/191:100/w_1280,c_limit/3.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T10:30:00.000Z"
+    },
+    {
+      "source": "Wired",
+      "title": "A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying",
+      "link": "https://www.wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying/",
+      "summary": "Quantum gradiometers allow scientists to track changes in groundwater and melting ice. But they also provide insights into the location of underground bunkers and other buried faci…",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "image": "https://media.wired.com/photos/6b2a9ef42a46246f0c62fb02/191:100/w_1280,c_limit/GettyImages-2291885807.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T10:00:00.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Job titles of the future: Neural implant trainer",
+      "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrop…",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/JOVANAMugosa-jf27.jpg?resize=1200,600",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T10:00:00.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Here are the climate highs and lows of 2026",
+      "link": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+      "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market…",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-97399039.jpg?resize=1200,600",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T10:00:00.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+      "link": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+      "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and w…",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2024/01/Mat-Honan-1.png",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T10:00:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "link": "https://arxiv.org/abs/2612.42643",
+      "summary": "Article URL: https://arxiv.org/abs/2612.42643\nComments URL: https://news.ycombinator.com/item?id=51115843\nPoints: 109\n# Comments: 39",
+      "publishedAt": "2026-12-30T07:55:12.000Z",
+      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T07:55:12.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Beating Neural Nets with Code",
+      "link": "https://trinkle23897.github.io/beating-neural-nets/",
+      "summary": "Article URL: https://trinkle23897.github.io/beating-neural-nets/\nComments URL: https://news.ycombinator.com/item?id=51115249\nPoints: 166\n# Comments: 63",
+      "publishedAt": "2026-12-30T06:35:19.000Z",
+      "image": "https://trinkle23897.github.io/beating-neural-nets/figures/code-vs-nets-card.jpeg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T06:35:19.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Beating Super Mario Bros. In Under 1 Minute",
+      "link": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
+      "summary": "Article URL: https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/\nComments URL: https://news.ycombinator.com/item?id=51114644\nPoints: 76\n# Comments:…",
+      "publishedAt": "2026-12-30T05:06:33.000Z",
+      "image": "https://0fps.net/wp-content/uploads/2026/12/two-koopas.png",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T05:06:33.000Z"
+    },
     {
       "source": "Hacker News",
       "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
       "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "summary": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072\nComments URL: https://news.ycombinator.com/item?id=51114459\nPoints: 24\n# Comments: 7",
+      "summary": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072\nComments URL: https://news.ycombinator.com/item?id=51114459\nPoints: 773\n# Comments: 301",
       "publishedAt": "2026-12-30T04:39:27.000Z",
       "image": null,
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-30T04:39:27.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "I Can't Afford to Quit Facebook",
-      "link": "https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/",
-      "summary": "Article URL: https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/\nComments URL: https://news.ycombinator.com/item?id=51114340\nPoints: 48\n# Comments: 41",
-      "publishedAt": "2026-12-30T04:23:57.000Z",
-      "image": "https://bear-images.sfo2.cdn.digitaloceanspaces.com/nickafter60/nickafter60-meta1.webp",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-30T04:23:57.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "France's National Assembly website defaced",
-      "link": "https://www.assemblee-nationale.fr/",
-      "summary": "Article URL: https://www.assemblee-nationale.fr/\nComments URL: https://news.ycombinator.com/item?id=51114179\nPoints: 33\n# Comments: 7",
-      "publishedAt": "2026-12-30T04:01:11.000Z",
-      "image": null,
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-30T04:01:11.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-      "link": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-      "summary": "Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026\nComments URL: https://news.ycombinator.com/item?id=51113632\nPoints: 60\n# Comments: 60",
-      "publishedAt": "2026-12-30T02:47:06.000Z",
-      "image": "https://soullessmusic.com/guides/artists/top-ai-artists-v2.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-30T02:47:06.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "ChatGPT is not your friend",
-      "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
-      "summary": "Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html\nComments URL: https://news.ycombinator.com/item?id=51112813\nPoints: 150\n# Comme…",
-      "publishedAt": "2026-12-30T01:09:28.000Z",
-      "image": null,
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-30T01:09:28.000Z"
     },
     {
       "source": "Engadget",
@@ -82,7 +313,7 @@
       "source": "Hacker News",
       "title": "Happy 17th Birthday to Krebsonsecurity.com",
       "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "summary": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/\nComments URL: https://news.ycombinator.com/item?id=51111927\nPoints: 210\n# Comments: 17",
+      "summary": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/\nComments URL: https://news.ycombinator.com/item?id=51111927\nPoints: 314\n# Comments: 26",
       "publishedAt": "2026-12-29T23:33:38.000Z",
       "image": null,
       "sourceCount": 1,
@@ -131,20 +362,9 @@
     },
     {
       "source": "Hacker News",
-      "title": "Why is everyone making the same game?",
-      "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-      "summary": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/\nComments URL: https://news.ycombinator.com/item?id=51110905\nPoints: 426\n# Comments: 290",
-      "publishedAt": "2026-12-29T22:09:08.000Z",
-      "image": "https://hkattelu.com/images/mirage/neon-breaker-zh_hu_6cf982bcfb24e77e.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-29T22:09:08.000Z"
-    },
-    {
-      "source": "Hacker News",
       "title": "String operations are evil",
       "link": "https://boppreh.com/strings",
-      "summary": "Article URL: https://boppreh.com/strings\nComments URL: https://news.ycombinator.com/item?id=51110347\nPoints: 129\n# Comments: 65",
+      "summary": "Article URL: https://boppreh.com/strings\nComments URL: https://news.ycombinator.com/item?id=51110347\nPoints: 211\n# Comments: 105",
       "publishedAt": "2026-12-29T21:29:12.000Z",
       "image": "https://boppreh.com/preview.png",
       "sourceCount": 1,
@@ -188,7 +408,7 @@
       "source": "Hacker News",
       "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
       "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-      "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9\nComments URL: https://news.ycombinator.com/item?id=51109304\nPoints: 198\n# Comments: 32",
+      "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9\nComments URL: https://news.ycombinator.com/item?id=51109304\nPoints: 262\n# Comments: 41",
       "publishedAt": "2026-12-29T20:17:47.000Z",
       "image": null,
       "sourceCount": 1,
@@ -197,20 +417,9 @@
     },
     {
       "source": "Hacker News",
-      "title": "5.4M Solar Panels",
-      "link": "https://tech.marksblogg.com/american-solar-farms-v3.html",
-      "summary": "Article URL: https://tech.marksblogg.com/american-solar-farms-v3.html\nComments URL: https://news.ycombinator.com/item?id=51109261\nPoints: 98\n# Comments: 45",
-      "publishedAt": "2026-12-29T20:13:52.000Z",
-      "image": null,
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-29T20:13:52.000Z"
-    },
-    {
-      "source": "Hacker News",
       "title": "A 26-year-old glibc bug that gives you root without a password",
       "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "summary": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation\nComments URL: https://news.ycombinator.com/item?id=51109070\nPoints: 921\n# Comments: 375",
+      "summary": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation\nComments URL: https://news.ycombinator.com/item?id=51109070\nPoints: 1211\n# Comments: 533",
       "publishedAt": "2026-12-29T20:01:30.000Z",
       "image": "https://wakefield.co/og/research-glibc-lpe.png",
       "sourceCount": 1,
@@ -221,7 +430,7 @@
       "source": "Hacker News",
       "title": "We have forgotten that privacy is a means, not a goal [video]",
       "link": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-      "summary": "Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal\nComments URL: https://news.ycombinator.com/item?id=51108394\nPoints: 183\n# Comment…",
+      "summary": "Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal\nComments URL: https://news.ycombinator.com/item?id=51108394\nPoints: 238\n# Comment…",
       "publishedAt": "2026-12-29T19:14:09.000Z",
       "image": "https://static.media.ccc.de/media/congress/2026/3134-a5644f1f-1c1b-55ed-97ce-54d251b867d6_preview.jpg",
       "sourceCount": 1,
@@ -232,7 +441,7 @@
       "source": "Hacker News",
       "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
       "link": "https://pentester.ca/blog/troomi",
-      "summary": "Article URL: https://pentester.ca/blog/troomi\nComments URL: https://news.ycombinator.com/item?id=51108351\nPoints: 146\n# Comments: 51",
+      "summary": "Article URL: https://pentester.ca/blog/troomi\nComments URL: https://news.ycombinator.com/item?id=51108351\nPoints: 231\n# Comments: 79",
       "publishedAt": "2026-12-29T19:11:52.000Z",
       "image": "https://pentester.ca/assets/images/blogs/troomi/blogHeader.png",
       "sourceCount": 1,
@@ -318,20 +527,9 @@
     },
     {
       "source": "Hacker News",
-      "title": "TexFont: A font that typesets LaTeX",
-      "link": "https://theblazehen.github.io/texfont/",
-      "summary": "Article URL: https://theblazehen.github.io/texfont/\nComments URL: https://news.ycombinator.com/item?id=51106701\nPoints: 84\n# Comments: 13",
-      "publishedAt": "2026-12-29T17:13:12.000Z",
-      "image": "https://theblazehen.github.io/texfont/assets/social.png",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-29T17:13:12.000Z"
-    },
-    {
-      "source": "Hacker News",
       "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
       "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-      "summary": "Article URL: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c\nComments URL: https://news.ycombinator.com/item?id=51106581\nPoints: 243\n# Comments: 30",
+      "summary": "Article URL: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c\nComments URL: https://news.ycombinator.com/item?id=51106581\nPoints: 342\n# Comments: 54",
       "publishedAt": "2026-12-29T17:06:32.000Z",
       "image": "https://cdn.mainichi.jp/vol1/2026/12/28/20261228p2a00m0na008000p/0c10.jpg?1",
       "sourceCount": 1,
@@ -353,9 +551,9 @@
       "source": "Hacker News",
       "title": "Europe's Electricity, Live",
       "link": "https://380kv.eu/",
-      "summary": "Article URL: https://380kv.eu/\nComments URL: https://news.ycombinator.com/item?id=51106419\nPoints: 639\n# Comments: 266",
+      "summary": "Article URL: https://380kv.eu/\nComments URL: https://news.ycombinator.com/item?id=51106419\nPoints: 804\n# Comments: 371",
       "publishedAt": "2026-12-29T16:56:17.000Z",
-      "image": "https://380kv.eu/og.png?v=63510d42",
+      "image": "https://380kv.eu/og.png?v=9282e2a7",
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-29T16:56:17.000Z"
@@ -386,7 +584,7 @@
       "source": "Hacker News",
       "title": "Small, quirky, needy: building language models from scratch [video]",
       "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-      "summary": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch\nComments URL: https://news.ycombinator.com/item?id=51106023\nPoints: 252\n# Com…",
+      "summary": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch\nComments URL: https://news.ycombinator.com/item?id=51106023\nPoints: 282\n# Com…",
       "publishedAt": "2026-12-29T16:30:26.000Z",
       "image": "https://static.media.ccc.de/media/congress/2026/3594-02a3e117-54a5-5cb9-9cba-91356447ac05_preview.jpg",
       "sourceCount": 1,
@@ -427,17 +625,6 @@
       "latestActivity": "2026-12-29T16:15:00.000Z"
     },
     {
-      "source": "Engadget",
-      "title": "Google says a hacker stole code from two of its Gemini AI models",
-      "link": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
-      "summary": "It's unclear exactly what the attacker obtained.",
-      "publishedAt": "2026-12-29T16:10:24.000Z",
-      "image": "https://www.engadget.com/img/gallery/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/l-intro-1798560401.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-29T16:10:24.000Z"
-    },
-    {
       "source": "The Verge",
       "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
       "link": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
@@ -452,23 +639,12 @@
       "source": "Hacker News",
       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
       "link": "https://github.com/simeronAI/marlin",
-      "summary": "Article URL: https://github.com/simeronAI/marlin\nComments URL: https://news.ycombinator.com/item?id=51105330\nPoints: 490\n# Comments: 123",
+      "summary": "Article URL: https://github.com/simeronAI/marlin\nComments URL: https://news.ycombinator.com/item?id=51105330\nPoints: 555\n# Comments: 140",
       "publishedAt": "2026-12-29T15:45:09.000Z",
-      "image": "https://opengraph.githubassets.com/d387f9a736dee5f4855ebccbc48a928e1f86bf24d5ad17c4d0af0d3b810c708f/simeronAI/marlin",
+      "image": "https://opengraph.githubassets.com/cbabd86628bc182548afa0d45789210689d5ab29c9491cd8c6cdacda78de28ac/simeronAI/marlin",
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-29T15:45:09.000Z"
-    },
-    {
-      "source": "Engadget",
-      "title": "The best AirTag alternative that still uses Apple's Find My network",
-      "link": "https://www.engadget.com/2354675/best-airtag-alternatives-uses-apple-find-my-network/",
-      "summary": "Apple's Find My network now works with various third-party Bluetooth trackers. These are the best AirTag alternatives we recommend to keep tabs on your stuff.",
-      "publishedAt": "2026-12-29T15:45:00.000Z",
-      "image": "https://www.engadget.com/img/gallery/the-best-airtag-alternative-that-still-uses-apples-find-my-network/l-intro-1797958902.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-29T15:45:00.000Z"
     },
     {
       "source": "Hacker News",
@@ -482,26 +658,15 @@
       "latestActivity": "2026-12-29T15:33:56.000Z"
     },
     {
-      "source": "Engadget",
-      "title": "Should you back up your security camera to an external drive?",
-      "link": "https://www.engadget.com/2354618/should-you-back-up-security-camera-external-drive/",
-      "summary": "Backing up your security camera footage to an external hard drive or SD card comes with costs and tradeoffs that can make cloud backups more appealing.",
-      "publishedAt": "2026-12-29T14:45:00.000Z",
-      "image": "https://www.engadget.com/img/gallery/should-you-back-up-your-security-camera-to-an-external-drive/l-intro-1797970745.jpg",
+      "source": "Hacker News",
+      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "link": "https://john-leitch.github.io/win31.html",
+      "summary": "This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean.\nThis is a fairly complete port, done with Opus 5.6. Apps, s…",
+      "publishedAt": "2026-12-29T15:16:26.000Z",
+      "image": null,
       "sourceCount": 1,
       "related": [],
-      "latestActivity": "2026-12-29T14:45:00.000Z"
-    },
-    {
-      "source": "Engadget",
-      "title": "Common reasons your CarPlay screen is glitching",
-      "link": "https://www.engadget.com/2354543/carplay-screen-glitching-common-reasons/",
-      "summary": "CarPlay freezing or the screen flickering? Most glitches trace back to causes you can check yourself in minutes. Here's how to get the display back.",
-      "publishedAt": "2026-12-29T14:15:00.000Z",
-      "image": "https://www.engadget.com/img/gallery/common-reasons-your-carplay-screen-is-glitching/l-intro-1797968760.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-29T14:15:00.000Z"
+      "latestActivity": "2026-12-29T15:16:26.000Z"
     },
     {
       "source": "The Verge",
@@ -548,28 +713,6 @@
       "latestActivity": "2026-12-29T13:00:18.000Z"
     },
     {
-      "source": "The Verge",
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "summary": "Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge\t\n\nClaude's version of Google Docs makes perfect sense. \nIf you spend a lot of time with Claude at work,…",
-      "publishedAt": "2026-12-29T13:00:00.000Z",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&strip=all&crop=0,0,100,100",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-29T13:00:00.000Z"
-    },
-    {
-      "source": "The Verge",
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action.\nThe election was…",
-      "publishedAt": "2026-12-29T13:00:00.000Z",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-29T13:00:00.000Z"
-    },
-    {
       "source": "Ars Technica",
       "title": "Film Technica: Our top picks for the best films of 2026",
       "link": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
@@ -579,17 +722,6 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-29T12:00:15.000Z"
-    },
-    {
-      "source": "The Verge",
-      "title": "The movies we couldn’t stop talking about in 2026",
-      "link": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
-      "summary": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been…",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BEST-MOVIES.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-29T12:00:00.000Z"
     },
     {
       "source": "Wired",
@@ -637,22 +769,22 @@
     },
     {
       "source": "Wired",
-      "title": "Getting Government Contracts Is the New Government Efficiency",
-      "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
-      "summary": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors…",
+      "title": "Get Ready for AI in Your Brain",
+      "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
       "publishedAt": "2026-12-29T11:00:00.000Z",
-      "image": "https://media.wired.com/photos/6b1c901b7bb089146df349c7/191:100/w_1280,c_limit/politics_government_contracts_efficiency.jpg",
+      "image": "https://media.wired.com/photos/6b230a3af4f7a34065314ac7/191:100/w_1280,c_limit/Ai%20in%20your%20brain%20final.jpg",
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-29T11:00:00.000Z"
     },
     {
       "source": "Wired",
-      "title": "Get Ready for AI in Your Brain",
-      "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
-      "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+      "title": "Getting Government Contracts Is the New Government Efficiency",
+      "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
+      "summary": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors…",
       "publishedAt": "2026-12-29T11:00:00.000Z",
-      "image": "https://media.wired.com/photos/6b230a3af4f7a34065314ac7/191:100/w_1280,c_limit/Ai%20in%20your%20brain%20final.jpg",
+      "image": "https://media.wired.com/photos/6b1c901b7bb089146df349c7/191:100/w_1280,c_limit/politics_government_contracts_efficiency.jpg",
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-29T11:00:00.000Z"
@@ -834,61 +966,6 @@
       "latestActivity": "2026-12-28T11:30:00.000Z"
     },
     {
-      "source": "Wired",
-      "title": "Math Drama Is Officially the Sexiest Drama",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
-      "summary": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
-      "publishedAt": "2026-12-28T11:00:00.000Z",
-      "image": "https://media.wired.com/photos/6b230a3af4cec4f5c1498e0e/191:100/w_1280,c_limit/Spicy%20math%20final.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-28T11:00:00.000Z"
-    },
-    {
-      "source": "Wired",
-      "title": "Carbon Removal’s New Hero? Big Oil",
-      "link": "https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/",
-      "summary": "Big Tech used to spend billions on carbon removal to meet their climate goals. AI and Trump have led to a huge dip in that spending, but carbon dioxide has a surprising new buyer.",
-      "publishedAt": "2026-12-28T11:00:00.000Z",
-      "image": "https://media.wired.com/photos/6b1c746130365752dbb1d94d/191:100/w_1280,c_limit/wired-etw-big-oil-carbon-4x3.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-28T11:00:00.000Z"
-    },
-    {
-      "source": "Wired",
-      "title": "Why Adorable Self-Driving Trash Cans Have Been Unleashed In Japan’s Busiest Train Station",
-      "link": "https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station/",
-      "summary": "“Just because it’s a cutting-edge machine doesn’t mean it has to look that way, does it?”",
-      "publishedAt": "2026-12-28T10:30:00.000Z",
-      "image": "https://media.wired.com/photos/6b231525278cc20d9ed70cb8/191:100/w_1280,c_limit/_DSC5839.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-28T10:30:00.000Z"
-    },
-    {
-      "source": "Wired",
-      "title": "The Best Cheap Phone Plans for Calling on a Budget",
-      "link": "https://www.wired.com/story/best-cheap-phone-plans/",
-      "summary": "Budget phone plans are more abundant than ever. These are our top picks from AT&T, Verizon, US Mobile, and more.",
-      "publishedAt": "2026-12-28T10:15:00.000Z",
-      "image": "https://media.wired.com/photos/6b29fd8c783370dd3d5db9de/191:100/w_1280,c_limit/The-Best-Cheap-Cell-Phone-Plans.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-28T10:15:00.000Z"
-    },
-    {
-      "source": "Wired",
-      "title": "The Most Dangerous People on the Internet in 2026",
-      "link": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
-      "summary": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
-      "publishedAt": "2026-12-28T10:00:00.000Z",
-      "image": "https://media.wired.com/photos/6b2983a50d537a7a1bfab817/191:100/w_1280,c_limit/Security_The%20Most%20Dangerous%20People%20on%20the%20Internet%20in%202026_v1.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-28T10:00:00.000Z"
-    },
-    {
       "source": "MIT Technology Review",
       "title": "This invisible light could make indoor air safer",
       "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
@@ -909,28 +986,6 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-28T10:00:00.000Z"
-    },
-    {
-      "source": "Wired",
-      "title": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
-      "link": "https://www.wired.com/review/xgody-gimbal-n8-projector/",
-      "summary": "This budget projector is frustrating to use and costs the same as much-better alternatives from Element and Soundcore.",
-      "publishedAt": "2026-12-27T12:00:00.000Z",
-      "image": "https://media.wired.com/photos/6b2b2efde770098e1b804ab4/191:100/w_1280,c_limit/Review--XGody-Gimbal-N8-Projector.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-27T12:00:00.000Z"
-    },
-    {
-      "source": "Wired",
-      "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
-      "link": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
-      "summary": "Scientific scandal killed the brief promise of cold fusion, but some physicists are reviving the idea as they search for new fundamental laws of nature.",
-      "publishedAt": "2026-12-27T11:30:00.000Z",
-      "image": "https://media.wired.com/photos/6b21d326fbfc5301003c99b7/191:100/w_1280,c_limit/Qualia-Muon-Fusion-cr.Oleg-Borodin-Lede.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-27T11:30:00.000Z"
     },
     {
       "source": "Ars Technica",
@@ -1032,28 +1087,6 @@
       "latestActivity": "2026-12-23T21:00:50.000Z"
     },
     {
-      "source": "Ars Technica",
-      "title": "One of the most intricate planetary missions ever stung by its own complexity",
-      "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-      "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
-      "publishedAt": "2026-12-23T19:00:10.000Z",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sunshield_integration-1-1152x648-1798050765.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-23T19:00:10.000Z"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "summary": "Without good prompts, AI writes too many words too quickly.",
-      "publishedAt": "2026-12-23T18:30:32.000Z",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-23T18:30:32.000Z"
-    },
-    {
       "source": "MIT Technology Review",
       "title": "The problem with crop-based jet fuel",
       "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
@@ -1063,39 +1096,6 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-23T17:00:00.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "See the data behind our investigation of deaths at the border",
-      "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, M…",
-      "publishedAt": "2026-12-23T17:00:00.000Z",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AP22270725694999.jpg?resize=1200,600",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-23T17:00:00.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the…",
-      "publishedAt": "2026-12-23T17:00:00.000Z",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/IMG_8306.jpg?w=840",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-23T17:00:00.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "The Download: Science’s existential AI crisis and the right to know",
-      "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis i…",
-      "publishedAt": "2026-12-23T13:10:00.000Z",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/09/martincic-2026-supertopic-thumb_d7484f.jpg?w=840",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-23T13:10:00.000Z"
     }
   ]
 }
