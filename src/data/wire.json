@@ -1,6 +1,138 @@
 {
-  "syncedAt": "2026-12-30T20:35:45.876Z",
+  "syncedAt": "2026-12-31T02:16:48.652Z",
   "items": [
+    {
+      "source": "Hacker News",
+      "title": "Computer, Please",
+      "link": "https://computerplease.dev/",
+      "summary": "Article URL: https://computerplease.dev/\nComments URL: https://news.ycombinator.com/item?id=51127216\nPoints: 11\n# Comments: 7",
+      "publishedAt": "2026-12-31T01:19:32.000Z",
+      "image": null,
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-31T01:19:32.000Z"
+    },
+    {
+      "source": "Engadget",
+      "title": "The TVs from CES 2027 that have been announced so far",
+      "link": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced/",
+      "summary": "TV makers are doubling down on Micro RGB ahead of CES 2027.",
+      "publishedAt": "2026-12-30T23:04:48.000Z",
+      "image": "https://www.engadget.com/img/gallery/the-tvs-from-ces-2027-that-have-been-announced-so-far/l-intro-1798671080.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T23:04:48.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "How to install Anubis on SteamOS",
+      "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+      "summary": "Article URL: https://xeiaso.net/blog/2026/anubis-steam-deck/\nComments URL: https://news.ycombinator.com/item?id=51125868\nPoints: 60\n# Comments: 23",
+      "publishedAt": "2026-12-30T23:00:52.000Z",
+      "image": "https://files.xeiaso.net/hero/anubis-deck.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T23:00:52.000Z"
+    },
+    {
+      "source": "The Verge",
+      "title": "The EPA won’t pull the plug on its online archive just yet",
+      "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+      "summary": "The seal of the Environmental Protection Agency (EPA) outside the agencys headquarters in Washington, DC, US, on Tuesday, Feb. 18, 2025. | Photo: Getty Images\t\n\nAfter initially set…",
+      "publishedAt": "2026-12-30T22:59:07.000Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2199767715.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T22:59:07.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "link": "https://csrc.nist.gov/projects/crypto-transitions",
+      "summary": "Article URL: https://csrc.nist.gov/projects/crypto-transitions\nComments URL: https://news.ycombinator.com/item?id=51125724\nPoints: 291\n# Comments: 121",
+      "publishedAt": "2026-12-30T22:47:32.000Z",
+      "image": null,
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T22:47:32.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Running Windows NT on a PlayStation 2",
+      "link": "https://rgsilva.com/blog/ps2-nt/",
+      "summary": "Article URL: https://rgsilva.com/blog/ps2-nt/\nComments URL: https://news.ycombinator.com/item?id=51125610\nPoints: 41\n# Comments: 18",
+      "publishedAt": "2026-12-30T22:37:27.000Z",
+      "image": "https://rgsilva.com/blog/ps2-nt/cover.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T22:37:27.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+      "link": "https://arxiv.org/abs/2612.40127",
+      "summary": "Article URL: https://arxiv.org/abs/2612.40127\nComments URL: https://news.ycombinator.com/item?id=51125566\nPoints: 97\n# Comments: 27",
+      "publishedAt": "2026-12-30T22:34:47.000Z",
+      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T22:34:47.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "summary": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/\nComments URL: h…",
+      "publishedAt": "2026-12-30T22:10:02.000Z",
+      "image": null,
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T22:10:02.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "link": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "summary": "Article URL: https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html\nComments URL: https://news.ycombinator.com/item?id=51125212\nPoints: 100\n# Comments: 29",
+      "publishedAt": "2026-12-30T22:09:49.000Z",
+      "image": null,
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T22:09:49.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "link": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "summary": "Article URL: https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html\nComments URL: https://news.ycombinator.com/item?id=51125003\nPoints: 143\n# Comments: 76",
+      "publishedAt": "2026-12-30T21:55:29.000Z",
+      "image": null,
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T21:55:29.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+      "link": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+      "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
+      "publishedAt": "2026-12-30T21:07:58.000Z",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/spinal1-1152x648.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T21:07:58.000Z"
+    },
+    {
+      "source": "Engadget",
+      "title": "Why wind power isn't as practical as solar for home use",
+      "link": "https://www.engadget.com/2356477/why-wind-power-isnt-practical-as-solar-home-use/",
+      "summary": "The environmental conditions need to be just right to make it worthwhile.",
+      "publishedAt": "2026-12-30T21:00:00.000Z",
+      "image": "https://www.engadget.com/img/gallery/why-wind-power-isnt-as-practical-as-solar-for-home-use/l-intro-1797181993.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T21:00:00.000Z"
+    },
     {
       "source": "Engadget",
       "title": "Samsung is bringing a TV-sized OLED gaming monitor to CES",
@@ -27,7 +159,7 @@
       "source": "Hacker News",
       "title": "RSS is the best social media network/platform/protocol, here's why",
       "link": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-      "summary": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html\nComments URL: https://news.ycombinator.com/item?id=51123718\nPoints: 12\n#…",
+      "summary": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html\nComments URL: https://news.ycombinator.com/item?id=51123718\nPoints: 322\n#…",
       "publishedAt": "2026-12-30T20:12:23.000Z",
       "image": null,
       "sourceCount": 1,
@@ -38,7 +170,7 @@
       "source": "Hacker News",
       "title": "Terminal Graphics Kit",
       "link": "https://www.tgk.dev/",
-      "summary": "Article URL: https://www.tgk.dev/\nComments URL: https://news.ycombinator.com/item?id=51123381\nPoints: 3\n# Comments: 1",
+      "summary": "Article URL: https://www.tgk.dev/\nComments URL: https://news.ycombinator.com/item?id=51123381\nPoints: 114\n# Comments: 59",
       "publishedAt": "2026-12-30T19:51:05.000Z",
       "image": "https://www.tgk.dev/og.png",
       "sourceCount": 1,
@@ -49,7 +181,7 @@
       "source": "Hacker News",
       "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
       "link": "https://massr.net/maths/two-synthetic-rh/",
-      "summary": "Article URL: https://massr.net/maths/two-synthetic-rh/\nComments URL: https://news.ycombinator.com/item?id=51123175\nPoints: 9\n# Comments: 2",
+      "summary": "Article URL: https://massr.net/maths/two-synthetic-rh/\nComments URL: https://news.ycombinator.com/item?id=51123175\nPoints: 93\n# Comments: 56",
       "publishedAt": "2026-12-30T19:38:51.000Z",
       "image": null,
       "sourceCount": 1,
@@ -58,53 +190,24 @@
     },
     {
       "source": "Hacker News",
-      "title": "Past Imperfect: The art of telling the full story",
-      "link": "https://yalereview.org/article/yiyun-li-past-imperfect",
-      "summary": "Article URL: https://yalereview.org/article/yiyun-li-past-imperfect\nComments URL: https://news.ycombinator.com/item?id=51122943\nPoints: 10\n# Comments: 1",
-      "publishedAt": "2026-12-30T19:22:42.000Z",
-      "image": "https://d181q449nqu6en.cloudfront.net/content/craft/articles/Li-Web.jpg",
+      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+      "link": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+      "summary": "Article URL: https://twitter.com/Scott_Helme/status/2138230239595503641\nComments URL: https://news.ycombinator.com/item?id=51122603\nPoints: 38\n# Comments: 10",
+      "publishedAt": "2026-12-30T18:58:40.000Z",
+      "image": null,
       "sourceCount": 1,
       "related": [],
-      "latestActivity": "2026-12-30T19:22:42.000Z"
+      "latestActivity": "2026-12-30T18:58:40.000Z"
     },
     {
-      "source": "Hacker News",
-      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
-      "link": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
-      "summary": "Article URL: https://strict.ai/blog/peer-to-peer-mac-screen-sharing\nComments URL: https://news.ycombinator.com/item?id=51122864\nPoints: 13\n# Comments: 1",
-      "publishedAt": "2026-12-30T19:16:35.000Z",
-      "image": "https://strict.ai/og/blog.png",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-30T19:16:35.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "My Dinner with Rasputin (1924)",
-      "link": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
-      "summary": "Article URL: https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/\nComments URL: https://news.ycombinator.com/item?id=51122861\nPoints: 7\n# Comments: 0",
-      "publishedAt": "2026-12-30T19:16:23.000Z",
-      "image": "https://i0.wp.com/longreads.com/wp-content/uploads/2016/04/d0b3d180d0b8d0b3d0bed180d0b8d0b9_d180d0b0d181d0bfd183d182d0b8d0bd_1914-1916b-3.jpg?fit=864%2C570&ssl=1",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-30T19:16:23.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "SpaceX covertly used Anthropic AI to train Grok",
-      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "summary": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-...\nhttps://www.reuters.com/business/media-telecom/spacex-covert...\nComments URL: https://news…",
-      "publishedAt": "2026-12-30T18:09:34.000Z",
+      "source": "Engadget",
+      "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+      "link": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+      "summary": "Anthropic has yet to publicly comment on the allegations.",
+      "publishedAt": "2026-12-30T18:56:55.000Z",
       "image": "https://www.engadget.com/img/gallery/spacex-reportedly-used-anthropics-ai-models-to-train-grok/l-intro-1798656793.jpg",
-      "sourceCount": 2,
-      "related": [
-        {
-          "source": "Engadget",
-          "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
-          "link": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
-          "publishedAt": "2026-12-30T18:56:55.000Z"
-        }
-      ],
+      "sourceCount": 1,
+      "related": [],
       "latestActivity": "2026-12-30T18:56:55.000Z"
     },
     {
@@ -120,36 +223,14 @@
     },
     {
       "source": "Hacker News",
-      "title": "Hollowing out the entirety of society and economy",
-      "link": "https://hidde.blog/links/hollowing-out-the-entirety-of-society-and-economy/",
-      "summary": "Article URL: https://hidde.blog/links/hollowing-out-the-entirety-of-society-and-economy/\nComments URL: https://news.ycombinator.com/item?id=51121966\nPoints: 24\n# Comments: 5",
-      "publishedAt": "2026-12-30T18:10:57.000Z",
-      "image": "https://hidde.blog/",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-30T18:10:57.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "All Oru woodburning stove monitors recalled",
+      "title": "Safety recall: Oru woodstove temperature monitors",
       "link": "https://www.getoru.com/recall#refund",
-      "summary": "Article URL: https://www.getoru.com/recall#refund\nComments URL: https://news.ycombinator.com/item?id=51121923\nPoints: 22\n# Comments: 10",
+      "summary": "Article URL: https://www.getoru.com/recall#refund\nComments URL: https://news.ycombinator.com/item?id=51121923\nPoints: 46\n# Comments: 19",
       "publishedAt": "2026-12-30T18:06:46.000Z",
       "image": "https://www.getoru.com/recall-notice-photos.jpg",
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-30T18:06:46.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
-      "link": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
-      "summary": "Article URL: https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline\nComments URL: https://news.ycombinator.com/item?id=51121758\nPoints: 197\n# C…",
-      "publishedAt": "2026-12-30T17:52:33.000Z",
-      "image": "https://lawcommentary.sfo3.cdn.digitaloceanspaces.com/.cache/articles/01MAXMKWQN7VANSB1EQBWKW8JJ.jpeg/806d1cb4d0a91454",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-30T17:52:33.000Z"
     },
     {
       "source": "Engadget",
@@ -161,17 +242,6 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-30T17:45:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Withings' reverses banning GrapheneOS after pressure",
-      "link": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
-      "summary": "Article URL: https://support.withings.com/hc/en-us/community/posts/54581480694033\nComments URL: https://news.ycombinator.com/item?id=51121469\nPoints: 121\n# Comments: 37",
-      "publishedAt": "2026-12-30T17:30:17.000Z",
-      "image": "https://support.withings.com/hc/theming_assets/01J3K4N64TS6GRYHKG5XD2MPKX",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-30T17:30:17.000Z"
     },
     {
       "source": "Engadget",
@@ -188,7 +258,7 @@
       "source": "Hacker News",
       "title": "Down the USB-C rabbit hole",
       "link": "https://chuck.is/usb-c/",
-      "summary": "Article URL: https://chuck.is/usb-c/\nComments URL: https://news.ycombinator.com/item?id=51121362\nPoints: 197\n# Comments: 105",
+      "summary": "Article URL: https://chuck.is/usb-c/\nComments URL: https://news.ycombinator.com/item?id=51121362\nPoints: 319\n# Comments: 192",
       "publishedAt": "2026-12-30T17:21:28.000Z",
       "image": null,
       "sourceCount": 1,
@@ -199,7 +269,7 @@
       "source": "Hacker News",
       "title": "Ladybird is now available for Windows",
       "link": "https://ladybird.org/posts/windows-alpha/",
-      "summary": "Article URL: https://ladybird.org/posts/windows-alpha/\nComments URL: https://news.ycombinator.com/item?id=51120999\nPoints: 577\n# Comments: 264",
+      "summary": "Article URL: https://ladybird.org/posts/windows-alpha/\nComments URL: https://news.ycombinator.com/item?id=51120999\nPoints: 930\n# Comments: 460",
       "publishedAt": "2026-12-30T16:50:14.000Z",
       "image": "https://ladybird.org/assets/img/logo-new.webp",
       "sourceCount": 1,
@@ -208,9 +278,20 @@
     },
     {
       "source": "Hacker News",
+      "title": "Vegetables are now half as nutritious than 60 years ago",
+      "link": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "summary": "Article URL: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html\nComments URL: https://news.ycombinator.com/item?id=5112…",
+      "publishedAt": "2026-12-30T16:38:42.000Z",
+      "image": "https://static.independent.co.uk/2026/12/15/09/01M9W7WF1FQQ5D1KJ2WS1AH1AK.jpg?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2026-12-30T16:38:42.000Z"
+    },
+    {
+      "source": "Hacker News",
       "title": "How LLMs work, an intuitive and visual guide",
       "link": "https://www.jonathanlhuang.com/llms/",
-      "summary": "Article URL: https://www.jonathanlhuang.com/llms/\nComments URL: https://news.ycombinator.com/item?id=51120884\nPoints: 390\n# Comments: 68",
+      "summary": "Article URL: https://www.jonathanlhuang.com/llms/\nComments URL: https://news.ycombinator.com/item?id=51120884\nPoints: 749\n# Comments: 164",
       "publishedAt": "2026-12-30T16:38:29.000Z",
       "image": null,
       "sourceCount": 1,
@@ -221,9 +302,9 @@
       "source": "Hacker News",
       "title": "Shrooms.md – recreational drugs for your agent",
       "link": "https://github.com/xraymemory/shrooms.md",
-      "summary": "Article URL: https://github.com/xraymemory/shrooms.md\nComments URL: https://news.ycombinator.com/item?id=51120843\nPoints: 197\n# Comments: 61",
+      "summary": "Article URL: https://github.com/xraymemory/shrooms.md\nComments URL: https://news.ycombinator.com/item?id=51120843\nPoints: 402\n# Comments: 130",
       "publishedAt": "2026-12-30T16:34:35.000Z",
-      "image": "https://opengraph.githubassets.com/535940230d3fbbdfdc098dcf790bc76fc7977cc600a88b283367bf6117852cdf/xraymemory/shrooms.md",
+      "image": "https://opengraph.githubassets.com/2941284dd89508db203b6e7328b92bff70b79967f2346f1aab8db07428776532/xraymemory/shrooms.md",
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-30T16:34:35.000Z"
@@ -252,9 +333,9 @@
     },
     {
       "source": "Hacker News",
-      "title": "Who Gets the Moon's Radio Spectrum?",
+      "title": "Who gets the moon's radio spectrum?",
       "link": "https://spectrum.ieee.org/moon-radio-spectrum",
-      "summary": "Article URL: https://spectrum.ieee.org/moon-radio-spectrum\nComments URL: https://news.ycombinator.com/item?id=51119713\nPoints: 63\n# Comments: 23",
+      "summary": "Article URL: https://spectrum.ieee.org/moon-radio-spectrum\nComments URL: https://news.ycombinator.com/item?id=51119713\nPoints: 76\n# Comments: 52",
       "publishedAt": "2026-12-30T15:06:49.000Z",
       "image": "https://spectrum.ieee.org/media-library/image.png?id=68942953&width=1200&height=600&coordinates=0%2C403%2C0%2C403",
       "sourceCount": 1,
@@ -271,17 +352,6 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-30T14:28:47.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
-      "link": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
-      "summary": "Article URL: https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/\nComments URL: https://news.ycombinator.com/item?id=51119124\nPoints:…",
-      "publishedAt": "2026-12-30T14:15:09.000Z",
-      "image": null,
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-30T14:15:09.000Z"
     },
     {
       "source": "The Verge",
@@ -384,22 +454,22 @@
     },
     {
       "source": "Wired",
-      "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
-      "link": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
-      "summary": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
+      "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
+      "link": "https://www.wired.com/story/best-pet-hair-vacuums/",
+      "summary": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
       "publishedAt": "2026-12-30T11:30:00.000Z",
-      "image": "https://media.wired.com/photos/6b2ab503b2b59eb4429987ae/191:100/w_1280,c_limit/Trump-UAP-Roundup-Science.jpg",
+      "image": "https://media.wired.com/photos/6b29e30e95eb42a0adae45fc/191:100/w_1280,c_limit/Do-You-Need-a-Pet-Hair-Vacuum-.jpg",
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-30T11:30:00.000Z"
     },
     {
       "source": "Wired",
-      "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
-      "link": "https://www.wired.com/story/best-pet-hair-vacuums/",
-      "summary": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
+      "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
+      "link": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
+      "summary": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
       "publishedAt": "2026-12-30T11:30:00.000Z",
-      "image": "https://media.wired.com/photos/6b29e30e95eb42a0adae45fc/191:100/w_1280,c_limit/Do-You-Need-a-Pet-Hair-Vacuum-.jpg",
+      "image": "https://media.wired.com/photos/6b2ab503b2b59eb4429987ae/191:100/w_1280,c_limit/Trump-UAP-Roundup-Science.jpg",
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-30T11:30:00.000Z"
@@ -460,17 +530,6 @@
       "latestActivity": "2026-12-30T10:49:52.000Z"
     },
     {
-      "source": "Hacker News",
-      "title": "A list of websites that are closed for the holidays",
-      "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-      "summary": "Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/\nComments URL: https://news.ycombinator.com/item?id=51117176\nPoints: 333\n# Comments: 199",
-      "publishedAt": "2026-12-30T10:37:45.000Z",
-      "image": "https://www.adriankrebs.ch/_astro/holiday-shutdowns.Bk72hvRF.png",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-30T10:37:45.000Z"
-    },
-    {
       "source": "Wired",
       "title": "This Google Earth Alternative for the Mac Is Totally Free to Use",
       "link": "https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/",
@@ -524,17 +583,6 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-30T10:00:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "A fast, formally verified, and trustworthy Wasm compiler",
-      "link": "https://arxiv.org/abs/2612.42643",
-      "summary": "Article URL: https://arxiv.org/abs/2612.42643\nComments URL: https://news.ycombinator.com/item?id=51115843\nPoints: 189\n# Comments: 62",
-      "publishedAt": "2026-12-30T07:55:12.000Z",
-      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-30T07:55:12.000Z"
     },
     {
       "source": "Engadget",
@@ -676,39 +724,6 @@
       "latestActivity": "2026-12-29T17:45:00.000Z"
     },
     {
-      "source": "Engadget",
-      "title": "Samsung adds hearing aid features to some Galaxy Buds models in the US",
-      "link": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/",
-      "summary": "The company announced FDA approval for the software earlier this year.",
-      "publishedAt": "2026-12-29T17:28:22.000Z",
-      "image": "https://www.engadget.com/img/gallery/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/l-intro-1798565248.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-29T17:28:22.000Z"
-    },
-    {
-      "source": "Engadget",
-      "title": "What is considered a mid-range CPU?",
-      "link": "https://www.engadget.com/2355260/what-is-considered-mid-range-cpu/",
-      "summary": "If you're in the market for a new CPU and want something more mid-range than high-end, you can identify a good option by checking these specs.",
-      "publishedAt": "2026-12-29T17:15:00.000Z",
-      "image": "https://www.engadget.com/img/gallery/what-is-considered-a-mid-range-cpu/l-intro-1798037858.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-29T17:15:00.000Z"
-    },
-    {
-      "source": "The Verge",
-      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
-      "link": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
-      "summary": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through D…",
-      "publishedAt": "2026-12-29T16:30:00.000Z",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/Beats-Powerbeats-Pro-2-Deal-Header.png?quality=90&strip=all&crop=0,0,100,100",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-29T16:30:00.000Z"
-    },
-    {
       "source": "Ars Technica",
       "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
       "link": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
@@ -776,22 +791,22 @@
     },
     {
       "source": "Wired",
-      "title": "Get Ready for AI in Your Brain",
-      "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
-      "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+      "title": "Getting Government Contracts Is the New Government Efficiency",
+      "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
+      "summary": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors…",
       "publishedAt": "2026-12-29T11:00:00.000Z",
-      "image": "https://media.wired.com/photos/6b230a3af4f7a34065314ac7/191:100/w_1280,c_limit/Ai%20in%20your%20brain%20final.jpg",
+      "image": "https://media.wired.com/photos/6b1c901b7bb089146df349c7/191:100/w_1280,c_limit/politics_government_contracts_efficiency.jpg",
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-29T11:00:00.000Z"
     },
     {
       "source": "Wired",
-      "title": "Getting Government Contracts Is the New Government Efficiency",
-      "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
-      "summary": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors…",
+      "title": "Get Ready for AI in Your Brain",
+      "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
       "publishedAt": "2026-12-29T11:00:00.000Z",
-      "image": "https://media.wired.com/photos/6b1c901b7bb089146df349c7/191:100/w_1280,c_limit/politics_government_contracts_efficiency.jpg",
+      "image": "https://media.wired.com/photos/6b230a3af4f7a34065314ac7/191:100/w_1280,c_limit/Ai%20in%20your%20brain%20final.jpg",
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-29T11:00:00.000Z"
@@ -1070,17 +1085,6 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-24T10:00:00.000Z"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "In Memoriam: Our top 12 Clint Eastwood films",
-      "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-      "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
-      "publishedAt": "2026-12-23T23:10:59.000Z",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-1152x601.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-23T23:10:59.000Z"
     },
     {
       "source": "MIT Technology Review",
