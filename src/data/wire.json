@@ -1,38 +1,412 @@
 {
-  "syncedAt": "2027-01-01T09:27:15.970Z",
+  "syncedAt": "2027-01-01T17:58:27.296Z",
   "items": [
     {
       "source": "Hacker News",
-      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
-      "link": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
-      "summary": "Article URL: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home\nComments URL: https://news.ycombinator.com/item?id=51144190\nPoints: 7\n# Comments: 0",
-      "publishedAt": "2027-01-01T08:13:18.000Z",
-      "image": "https://aaddrick.com/og/post/a-toy-phone-that-knows-how-to-phone-home.png",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2027-01-01T08:13:18.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "link": "https://github.com/openai/codex/issues/71902",
-      "summary": "Article URL: https://github.com/openai/codex/issues/71902\nComments URL: https://news.ycombinator.com/item?id=51143884\nPoints: 141\n# Comments: 37",
-      "publishedAt": "2027-01-01T07:21:10.000Z",
-      "image": "https://opengraph.githubassets.com/a14287d06599bbd3343b70af23976f5659bb85c5f32c3d165a8accc46ea7d0c6/openai/codex/issues/71902",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2027-01-01T07:21:10.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
-      "link": "https://henrygetz.github.io/PhotoBomb3D/",
-      "summary": "Hey Hacker News community, I just thought I'd share a fun project with you guys that I made for myself.\nTry me here: https://henrygetz.github.io/PhotoBomb3D/\nI've always loved maki…",
-      "publishedAt": "2027-01-01T06:00:27.000Z",
+      "title": "I Built an Image Forensics Tool. Then It Lost a Boat",
+      "link": "https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/",
+      "summary": "Article URL: https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/\nComments URL: https://news.ycombinator.com/item?id=51149053\nPoints: 4\n# Comments: 1",
+      "publishedAt": "2027-01-01T17:17:01.000Z",
       "image": null,
       "sourceCount": 1,
       "related": [],
-      "latestActivity": "2027-01-01T06:00:27.000Z"
+      "latestActivity": "2027-01-01T17:17:01.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "TRELLIS.3",
+      "link": "https://microsoft.github.io/TRELLIS.3/",
+      "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/\nComments URL: https://news.ycombinator.com/item?id=51148915\nPoints: 57\n# Comments: 17",
+      "publishedAt": "2027-01-01T17:06:58.000Z",
+      "image": null,
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T17:06:58.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "A list of disposable email domains",
+      "link": "https://github.com/disposable-email-domains/disposable-email-domains",
+      "summary": "Article URL: https://github.com/disposable-email-domains/disposable-email-domains\nComments URL: https://news.ycombinator.com/item?id=51148908\nPoints: 13\n# Comments: 6",
+      "publishedAt": "2027-01-01T17:06:39.000Z",
+      "image": "https://repository-images.githubusercontent.com/23594485/13b0c887-bf08-4161-93f2-33091951ce2e",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T17:06:39.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Bacterial debris can reset cells' internal clocks",
+      "link": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+      "summary": "Different cells respond differently, and we don't know what mediates the effect.",
+      "publishedAt": "2027-01-01T17:01:02.000Z",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780-1152x648.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T17:01:02.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
+      "link": "https://www.workatastartup.com/jobs/130666",
+      "summary": "Article URL: https://www.workatastartup.com/jobs/130666\nComments URL: https://news.ycombinator.com/item?id=51148842\nPoints: 0\n# Comments: 0",
+      "publishedAt": "2027-01-01T17:00:54.000Z",
+      "image": null,
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T17:00:54.000Z"
+    },
+    {
+      "source": "The Verge",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, A…",
+      "publishedAt": "2027-01-01T16:56:47.000Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T16:56:47.000Z"
+    },
+    {
+      "source": "Engadget",
+      "title": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
+      "link": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+      "summary": "The breach was discovered on December 15.",
+      "publishedAt": "2027-01-01T16:50:29.000Z",
+      "image": "https://www.engadget.com/img/gallery/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/l-intro-1798821958.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T16:50:29.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking\nComments URL: https://news.ycombinator.com/item?id=5114855…",
+      "publishedAt": "2027-01-01T16:38:30.000Z",
+      "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/3YpwxujY8wJmrtRgo/jjvjcbu7lxqijlyzmlkc",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T16:38:30.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Chongqing on Cyberpunk 35mm",
+      "link": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+      "summary": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/\nComments URL: https://news.ycombinator.com/item?id=51148479\nPoints: 51\n# Comments: 12",
+      "publishedAt": "2027-01-01T16:32:13.000Z",
+      "image": "https://shellzine.net/wp-content/uploads/2027/01/chongqing_street_1.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T16:32:13.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Crusader Kings III and AI Use",
+      "link": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+      "summary": "Article URL: https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/\nComments URL: https://news.ycombinator.com/item?id=51148392\nPoints: 41\n# Comments:…",
+      "publishedAt": "2027-01-01T16:24:32.000Z",
+      "image": null,
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T16:24:32.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+      "link": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+      "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+      "publishedAt": "2027-01-01T16:21:15.000Z",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/codequeensTOP-1152x648.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T16:21:15.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Functor, Applicative, Monad",
+      "link": "https://vitez.me/functor-applicative-monad",
+      "summary": "Article URL: https://vitez.me/functor-applicative-monad\nComments URL: https://news.ycombinator.com/item?id=51148099\nPoints: 42\n# Comments: 17",
+      "publishedAt": "2027-01-01T16:00:09.000Z",
+      "image": null,
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T16:00:09.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Alternative Firmware for Oasis Mini Sand Tables",
+      "link": "https://thrl.ing/",
+      "summary": "Article URL: https://thrl.ing/\nComments URL: https://news.ycombinator.com/item?id=51147927\nPoints: 19\n# Comments: 2",
+      "publishedAt": "2027-01-01T15:43:45.000Z",
+      "image": null,
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T15:43:45.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/\nComments URL: https://news.ycombinator.com/item?id=51147917\nPoints:…",
+      "publishedAt": "2027-01-01T15:43:02.000Z",
+      "image": "https://codemanship.wordpress.com/wp-content/uploads/2026/08/screenshot-2026-06-05-074629.png",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T15:43:02.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "The frustrations of Show HN in the AI age",
+      "link": "https://timjansen.id/p/feed/post/21",
+      "summary": "Article URL: https://timjansen.id/p/feed/post/21\nComments URL: https://news.ycombinator.com/item?id=51147905\nPoints: 142\n# Comments: 101",
+      "publishedAt": "2027-01-01T15:42:20.000Z",
+      "image": null,
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T15:42:20.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "DINO.mp4: A tiny vision model compiled to H.264",
+      "link": "https://github.com/dimentary/dino-mp4",
+      "summary": "Article URL: https://github.com/dimentary/dino-mp4\nComments URL: https://news.ycombinator.com/item?id=51147777\nPoints: 21\n# Comments: 3",
+      "publishedAt": "2027-01-01T15:29:57.000Z",
+      "image": "https://opengraph.githubassets.com/918f41701dc9926a11511a27a18c3e573a816f7801b4bf7e5704959a77947517/dimentary/dino-mp4",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T15:29:57.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "We exposed customer account details on December 30",
+      "link": "https://37signals.com/notice/2026-12-30/post-mortem",
+      "summary": "Article URL: https://37signals.com/notice/2026-12-30/post-mortem\nComments URL: https://news.ycombinator.com/item?id=51147603\nPoints: 87\n# Comments: 29",
+      "publishedAt": "2027-01-01T15:11:12.000Z",
+      "image": "https://37signals.com/assets/images/opengraph.png",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T15:11:12.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Public Domain Day 2027 in Literature",
+      "link": "https://standardebooks.org/blog/public-domain-day-2027",
+      "summary": "Article URL: https://standardebooks.org/blog/public-domain-day-2027\nComments URL: https://news.ycombinator.com/item?id=51147592\nPoints: 90\n# Comments: 15",
+      "publishedAt": "2027-01-01T15:09:29.000Z",
+      "image": "https://standardebooks.org/images/old-library@2x.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T15:09:29.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "summary": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/\nComments URL: https://news.ycombinator.com/item?id=51147543\nPoints: 278…",
+      "publishedAt": "2027-01-01T15:04:49.000Z",
+      "image": null,
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T15:04:49.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+      "link": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+      "summary": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+      "publishedAt": "2027-01-01T14:11:07.000Z",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-1152x648-1798811831.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T14:11:07.000Z"
+    },
+    {
+      "source": "The Verge",
+      "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+      "link": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+      "summary": "Bela Lugosi as the titular vampire in the 1931 film Dracula. | Image: Getty Images\t\n\nThe new year marks a new beginning - not only for you and me, but also for the trove of copyrig…",
+      "publishedAt": "2027-01-01T14:00:00.000Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T14:00:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "link": "https://news.ycombinator.com/item?id=51146328",
+      "summary": "Last time I posted this, 11\nmonths ago: https://news.ycombinator.com/item?id=46796779\nComments URL: https://news.ycombinator.com/item?id=51146328\nPoints: 55\n# Comments: 107",
+      "publishedAt": "2027-01-01T13:04:49.000Z",
+      "image": null,
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T13:04:49.000Z"
+    },
+    {
+      "source": "The Verge",
+      "title": "Meet the new tech laws of 2027",
+      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and mor…",
+      "publishedAt": "2027-01-01T13:00:00.000Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T13:00:00.000Z"
+    },
+    {
+      "source": "The Verge",
+      "title": "What to expect at CES 2027",
+      "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+      "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique…",
+      "publishedAt": "2027-01-01T13:00:00.000Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&strip=all&crop=0,0,100,100",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T13:00:00.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Strange prehistoric squid was the chunkiest of its kind",
+      "link": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+      "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
+      "publishedAt": "2027-01-01T13:00:00.000Z",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-1152x648.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T13:00:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "localhost has automatic subdomains",
+      "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "summary": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/\nComments URL: https://news.ycombinator.com/item?id=51146184\nPoints: 559\n# Comments: 122",
+      "publishedAt": "2027-01-01T12:46:10.000Z",
+      "image": null,
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T12:46:10.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "How not to release historic source code (2024)",
+      "link": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+      "summary": "Article URL: https://www.os2museum.com/wp/how-not-to-release-historic-source-code/\nComments URL: https://news.ycombinator.com/item?id=51146010\nPoints: 90\n# Comments: 18",
+      "publishedAt": "2027-01-01T12:23:28.000Z",
+      "image": null,
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T12:23:28.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "link": "https://news.ycombinator.com/item?id=51145835",
+      "summary": "I am sure this \"isn't news\" to many of you, but until my partner's mail provider locked her out of her account this morning I didn't realise that you cannot ever change your email…",
+      "publishedAt": "2027-01-01T12:02:37.000Z",
+      "image": null,
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T12:02:37.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "publishedAt": "2027-01-01T12:00:59.000Z",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T12:00:59.000Z"
+    },
+    {
+      "source": "Wired",
+      "title": "Hyte Y50 Review: A PC Case With Endless Aura",
+      "link": "https://www.wired.com/review/hyte-y50/",
+      "summary": "Hyte brings its iconic fishbowl design under $100 with many of the top features in tow.",
+      "publishedAt": "2027-01-01T12:00:00.000Z",
+      "image": "https://media.wired.com/photos/6b30ba833aa86e463c042af1/191:100/w_1280,c_limit/Review--Hyte-Y50-RGB-Essential-Aesthetics-Case.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T12:00:00.000Z"
+    },
+    {
+      "source": "Wired",
+      "title": "Best Humidifier for Home, Travel & More (2026)",
+      "link": "https://www.wired.com/story/best-humidifiers/",
+      "summary": "From a quiet-looking bedroom pick to a warm-mist model for cold nights, these are the humidifiers I’d use again.",
+      "publishedAt": "2027-01-01T11:34:00.000Z",
+      "image": "https://media.wired.com/photos/6b25cac6e8a605bae26b5ded/191:100/w_1280,c_limit/The-Best-Humidifiers-for-Dry-Winter-Air.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T11:34:00.000Z"
+    },
+    {
+      "source": "Wired",
+      "title": "Best Portable Blenders of 2027: Ninja, Nutribullet",
+      "link": "https://www.wired.com/story/best-portable-blenders-2027/",
+      "summary": "We tested eight cordless blenders on protein shakes, frozen fruit, and picnic margaritas. Only one turned ice cubes into fluffy snow without a running start.",
+      "publishedAt": "2027-01-01T11:09:00.000Z",
+      "image": "https://media.wired.com/photos/6b29f345b19646b1c0eb802a/191:100/w_1280,c_limit/The-Best-Portable-Blenders-Can-Finally-Crush-Ice.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T11:09:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+      "link": "https://github.com/ianchitdas/Cadence",
+      "summary": "Article URL: https://github.com/ianchitdas/Cadence\nComments URL: https://news.ycombinator.com/item?id=51145206\nPoints: 81\n# Comments: 26",
+      "publishedAt": "2027-01-01T10:46:35.000Z",
+      "image": "https://opengraph.githubassets.com/0c0b7e663e5fadeaed85a3e419de30da3eda6f1c1991f0848341be94a2fabf06/ianchitdas/Cadence",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T10:46:35.000Z"
+    },
+    {
+      "source": "Wired",
+      "title": "The 17 Best EVs Coming in 2027",
+      "link": "https://www.wired.com/story/best-evs-coming-in-2027/",
+      "summary": "With a slew of new electrics from Ford, Mercedes, BMW, Slate, BYD, and Xiaomi—among others—arriving this year, EV fans are spoiled for choice. Here are the incoming rides we’re mos…",
+      "publishedAt": "2027-01-01T10:30:00.000Z",
+      "image": "https://media.wired.com/photos/6b197dc07d6b2fd301d227d7/191:100/w_1280,c_limit/120926-Best%20EV%2027.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T10:30:00.000Z"
+    },
+    {
+      "source": "Wired",
+      "title": "How to Start (and Keep) a Healthy Habit (2027)",
+      "link": "https://www.wired.com/story/how-to-start-and-keep-a-healthy-habit/",
+      "summary": "Whether you want to run a marathon or learn to play the guitar, here’s how to set yourself up for success.",
+      "publishedAt": "2027-01-01T10:00:00.000Z",
+      "image": "https://media.wired.com/photos/6b28c8ad3b7ff4297f78c6ac/191:100/w_1280,c_limit/GettyImages-2282015552.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T10:00:00.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Until breathing feels good",
+      "link": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+      "summary": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneousl…",
+      "publishedAt": "2027-01-01T10:00:00.000Z",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-1238235682-thumb.jpg?resize=1200,600",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T10:00:00.000Z"
+    },
+    {
+      "source": "Wired",
+      "title": "30% Off Canon Promo Codes | January 2026",
+      "link": "https://www.wired.com/story/canon-promo-code/",
+      "summary": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this January 2027.",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "image": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/191:100/w_1280,c_limit/WIRED-Coupons-3.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T06:00:00.000Z"
     },
     {
       "source": "Wired",
@@ -157,17 +531,6 @@
     },
     {
       "source": "Wired",
-      "title": "30% Off Canon Promo Codes | January 2026",
-      "link": "https://www.wired.com/story/canon-promo-code/",
-      "summary": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this January 2027.",
-      "publishedAt": "2027-01-01T06:00:00.000Z",
-      "image": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/191:100/w_1280,c_limit/WIRED-Coupons-3.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2027-01-01T06:00:00.000Z"
-    },
-    {
-      "source": "Wired",
       "title": "eBay Coupons: 20% Off in January 2027",
       "link": "https://www.wired.com/story/ebay-coupon-code/",
       "summary": "Save up to 60% on a selection of items at eBay, including electronics, home products, card games, car parts and more.",
@@ -200,61 +563,6 @@
       "latestActivity": "2027-01-01T06:00:00.000Z"
     },
     {
-      "source": "Wired",
-      "title": "Whoop Promo Codes: 20% Off This January 2027",
-      "link": "https://www.wired.com/story/whoop-promo-code/",
-      "summary": "Whether you're looking for a Whoop free trial, student discount, or military savings, our guide to Whoop promo codes will help you maximize your membership benefits. Stay on top of…",
-      "publishedAt": "2027-01-01T06:00:00.000Z",
-      "image": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/191:100/w_1280,c_limit/WIRED-Coupons-3.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2027-01-01T06:00:00.000Z"
-    },
-    {
-      "source": "Wired",
-      "title": "Dyson Promo Codes: 25% Off in January 2027",
-      "link": "https://www.wired.com/story/dyson-cordless-vacuum-promo-code/",
-      "summary": "Get 25% off with a Dyson coupon code, plus save up to $600 with discounts on vacuums, $150 off Airwraps, and more.",
-      "publishedAt": "2027-01-01T06:00:00.000Z",
-      "image": "https://media.wired.com/photos/67b63b919468ebbf8f0cbc7a/191:100/w_1280,c_limit/WIRED-Coupons-R2_9.png",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2027-01-01T06:00:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-      "link": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
-      "summary": "Article URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/\nComments URL: https://news.ycombinator.com/item?id=51143406\nPoints: 128\n# Comments: 29",
-      "publishedAt": "2027-01-01T05:54:22.000Z",
-      "image": "https://storage.ghost.io/c/95/96/9596ca6b-e09d-4cad-ac1c-03f11680f732/content/images/size/w1200/2026/12/HT7A2851-1.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2027-01-01T05:54:22.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Gemini Neon Nerfed",
-      "link": "https://www.nerfcheck.com",
-      "summary": "Article URL: https://www.nerfcheck.com\nComments URL: https://news.ycombinator.com/item?id=51143400\nPoints: 17\n# Comments: 1",
-      "publishedAt": "2027-01-01T05:53:23.000Z",
-      "image": "https://www.nerfcheck.com/api/og?tool=opus-5-6",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2027-01-01T05:53:23.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "The Joy of Kintsugi",
-      "link": "https://www.autodidacts.io/the-joy-of-kintsugi/",
-      "summary": "Article URL: https://www.autodidacts.io/the-joy-of-kintsugi/\nComments URL: https://news.ycombinator.com/item?id=51142878\nPoints: 63\n# Comments: 14",
-      "publishedAt": "2027-01-01T04:28:53.000Z",
-      "image": "https://www.autodidacts.io/content/images/2026/11/kintsugi.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2027-01-01T04:28:53.000Z"
-    },
-    {
       "source": "Engadget",
       "title": "FCC grants second approval for an orbital AI data center",
       "link": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
@@ -264,83 +572,6 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2027-01-01T03:39:33.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Keeping SSH keys off my laptop",
-      "link": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
-      "summary": "Article URL: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/\nComments URL: https://news.ycombinator.com/item?id=51141224\nPoints: 108\n# Comments: 32",
-      "publishedAt": "2027-01-01T01:13:03.000Z",
-      "image": "https://gavin.carothers.name/_astro/img_0265.1QQ6pZMq_ZovJA6.jpeg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2027-01-01T01:13:03.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "The $25B Eigenvector (2006) [pdf]",
-      "link": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
-      "summary": "Article URL: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf\nComments URL: https://news.ycombinator.com/item?id=51140829\nPoints: 92\n# Comments: 32",
-      "publishedAt": "2027-01-01T00:33:49.000Z",
-      "image": null,
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2027-01-01T00:33:49.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-      "link": "https://news.ycombinator.com/item?id=51139671",
-      "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the…",
-      "publishedAt": "2026-12-31T22:33:02.000Z",
-      "image": null,
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-31T22:33:02.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Open Problems in History",
-      "link": "https://historyproblems.com/about",
-      "summary": "The list is at https://historyproblems.com/\nComments URL: https://news.ycombinator.com/item?id=51139625\nPoints: 162\n# Comments: 48",
-      "publishedAt": "2026-12-31T22:28:34.000Z",
-      "image": "https://historyproblems.com/og/index.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-31T22:28:34.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions\nComments URL: https://news.ycombinator.com/item?id=5113…",
-      "publishedAt": "2026-12-31T22:05:10.000Z",
-      "image": null,
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-31T22:05:10.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Ask HN: Good alternatives to Claude?",
-      "link": "https://news.ycombinator.com/item?id=51139409",
-      "summary": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it mak…",
-      "publishedAt": "2026-12-31T22:05:00.000Z",
-      "image": null,
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-31T22:05:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Squid reveal a different evolutionary route to complex nervous systems",
-      "link": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
-      "summary": "Article URL: https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/\nComments URL: https://news.ycombinator.com/item?id=51139122\nPoints: 92\n# Comments: 9",
-      "publishedAt": "2026-12-31T21:37:17.000Z",
-      "image": null,
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-31T21:37:17.000Z"
     },
     {
       "source": "Engadget",
@@ -354,28 +585,6 @@
       "latestActivity": "2026-12-31T21:00:00.000Z"
     },
     {
-      "source": "Hacker News",
-      "title": "Grok 5",
-      "link": "https://spacexsi.com/news/grok-5",
-      "summary": "Article URL: https://spacexsi.com/news/grok-5\nComments URL: https://news.ycombinator.com/item?id=51138528\nPoints: 964\n# Comments: 665",
-      "publishedAt": "2026-12-31T20:43:39.000Z",
-      "image": "https://spacexsi.com/images/news-covers/cards/grok-5.png",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-31T20:43:39.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Humans will walk on the moon again before HS2 is finished",
-      "link": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
-      "summary": "Article URL: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished\nComments URL: https://news.ycombinator.com/item?id=51137603\nPoints: 95\n# Comme…",
-      "publishedAt": "2026-12-31T19:26:24.000Z",
-      "image": "https://cdn.u.pika.page/wBNBHqO11zvBYzxFssX2O8XXYcLaLTsM29Drre0b9nk/s:1800:1400/fn:keithbradnam_social_teal_terracotta_1200x628/plain/s3://pika-production/g6586bscgyb8cb8j6c4op9e6eqtr",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-31T19:26:24.000Z"
-    },
-    {
       "source": "The Verge",
       "title": "What made California storms bad enough to postpone the Rose Parade",
       "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
@@ -385,50 +594,6 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-31T19:24:54.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-      "link": "https://thelastshelf.org/",
-      "summary": "Article URL: https://thelastshelf.org/\nComments URL: https://news.ycombinator.com/item?id=51137492\nPoints: 453\n# Comments: 83",
-      "publishedAt": "2026-12-31T19:19:02.000Z",
-      "image": "https://thelastshelf.org/social.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-31T19:19:02.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Optimus Gen 3 plays soccer [video]",
-      "link": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
-      "summary": "https://x.com/Tesla/status/2138675713834365309\nComments URL: https://news.ycombinator.com/item?id=51137210\nPoints: 119\n# Comments: 95",
-      "publishedAt": "2026-12-31T19:00:02.000Z",
-      "image": null,
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-31T19:00:02.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Bliss lies on the other side of boredom",
-      "link": "https://www.henrikkarlsson.xyz/p/boredom",
-      "summary": "Article URL: https://www.henrikkarlsson.xyz/p/boredom\nComments URL: https://news.ycombinator.com/item?id=51136895\nPoints: 111\n# Comments: 9",
-      "publishedAt": "2026-12-31T18:36:08.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!NKEl!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc49b9603-9bfa-403d-8486-ca761a942a3f_2000x1510.png",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-31T18:36:08.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "link": "https://river.ai/river-1-base",
-      "summary": "https://x.com/river_ai_inc/status/2138699338805301254\nComments URL: https://news.ycombinator.com/item?id=51136885\nPoints: 838\n# Comments: 200",
-      "publishedAt": "2026-12-31T18:35:42.000Z",
-      "image": "https://river.ai/assets/river-1-base-og.jpg?v=4",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-31T18:35:42.000Z"
     },
     {
       "source": "Engadget",
@@ -451,17 +616,6 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-31T15:45:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Home Assistant, beyond the light switch",
-      "link": "https://dr-knz.net/ha/",
-      "summary": "Article URL: https://dr-knz.net/ha/\nComments URL: https://news.ycombinator.com/item?id=51133521\nPoints: 169\n# Comments: 87",
-      "publishedAt": "2026-12-31T14:51:14.000Z",
-      "image": null,
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-31T14:51:14.000Z"
     },
     {
       "source": "Engadget",
@@ -541,17 +695,6 @@
       "latestActivity": "2026-12-31T12:00:00.000Z"
     },
     {
-      "source": "Wired",
-      "title": "6 App Settings I Changed for a Better New Year",
-      "link": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/",
-      "summary": "You don’t have to ditch your phone to fix your relationship with it. Start by resetting your feeds and muting the noise.",
-      "publishedAt": "2026-12-31T12:00:00.000Z",
-      "image": "https://media.wired.com/photos/6b287cd6b7285d6da8c1fe13/191:100/w_1280,c_limit/GettyImages-2304112659.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-31T12:00:00.000Z"
-    },
-    {
       "source": "Engadget",
       "title": "Google, Meta and TikTok fail to block California social media law intended to protect kids",
       "link": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/",
@@ -561,28 +704,6 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-31T11:38:47.000Z"
-    },
-    {
-      "source": "Wired",
-      "title": "Razer Basilisk V4 Pro Review: Excellent for Work and Play",
-      "link": "https://www.wired.com/review/razer-basilisk-v4-pro/",
-      "summary": "Ultra-light mice are great for gaming, but a more well-rounded mouse like the Razer Basilisk V4 Pro is as good for work as it is for play.",
-      "publishedAt": "2026-12-31T11:30:00.000Z",
-      "image": "https://media.wired.com/photos/6b2b36ee05bc92cfa15a6c02/191:100/w_1280,c_limit/DSCF6535.JPG",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-31T11:30:00.000Z"
-    },
-    {
-      "source": "Wired",
-      "title": "Best Air Purifier of 2027: Tested Picks for Every Room",
-      "link": "https://www.wired.com/story/best-air-purifiers/",
-      "summary": "Protect your home against allergens and more with the best air purifiers, tested firsthand.",
-      "publishedAt": "2026-12-31T11:30:00.000Z",
-      "image": "https://media.wired.com/photos/6b29cd9c25bcb3bf15035345/191:100/w_1280,c_limit/I-Filled-a-Tent-With-Smoke-to-Find-the-Best-Air-Purifiers.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-31T11:30:00.000Z"
     },
     {
       "source": "Engadget",
@@ -735,39 +856,6 @@
       "latestActivity": "2026-12-30T15:45:00.000Z"
     },
     {
-      "source": "The Verge",
-      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
-      "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
-      "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement i…",
-      "publishedAt": "2026-12-30T15:23:46.000Z",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&strip=all&crop=0,0,100,100",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-30T15:23:46.000Z"
-    },
-    {
-      "source": "The Verge",
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with th…",
-      "publishedAt": "2026-12-30T14:28:47.000Z",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-30T14:28:47.000Z"
-    },
-    {
-      "source": "The Verge",
-      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
-      "link": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
-      "summary": "The Art Frame 2 is at its best when displaying traditional paintings in bright, natural light. | Photo: Sheena Vasani / The Verge\t\n\nIhave never been a big fan of color E Ink displa…",
-      "publishedAt": "2026-12-30T14:00:00.000Z",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268907_SwitchBot_AI_Art_Frame_2_SVasani_0004.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-30T14:00:00.000Z"
-    },
-    {
       "source": "Engadget",
       "title": "Will Face ID ever be available on Mac? (And why it isn't already)",
       "link": "https://www.engadget.com/2355997/will-face-id-ever-be-on-mac/",
@@ -801,17 +889,6 @@
       "latestActivity": "2026-12-30T13:00:27.000Z"
     },
     {
-      "source": "The Verge",
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027.\nThe industry was built with a g…",
-      "publishedAt": "2026-12-30T13:00:00.000Z",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-30T13:00:00.000Z"
-    },
-    {
       "source": "Engadget",
       "title": "Grado GW200 review: Open-back sound that sizzles, with the usual caveats",
       "link": "https://www.engadget.com/2359214/grado-gw200-review/",
@@ -832,17 +909,6 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-30T12:00:04.000Z"
-    },
-    {
-      "source": "Engadget",
-      "title": "Trump's paid access to Truth Social posts could be unconstitutional, judge says",
-      "link": "https://www.engadget.com/2359775/truth-social-federal-court-ruling-likely-violates-constitution/",
-      "summary": "Trump may not be able to sell early access to his Truth Social posts for much longer.",
-      "publishedAt": "2026-12-30T10:49:52.000Z",
-      "image": "https://www.engadget.com/img/gallery/truth-socials-presidential-access-service-gets-courtroom-rebuke/l-intro-1798627436.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-30T10:49:52.000Z"
     },
     {
       "source": "MIT Technology Review",
@@ -999,28 +1065,6 @@
       "latestActivity": "2026-12-28T14:00:34.000Z"
     },
     {
-      "source": "Ars Technica",
-      "title": "2026 was the year that AI changed security forever",
-      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
-      "publishedAt": "2026-12-28T13:00:38.000Z",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-28T13:00:38.000Z"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "TV Technica: Our picks for best 2026 shows",
-      "link": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
-      "summary": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
-      "publishedAt": "2026-12-28T12:00:05.000Z",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-tv-2026-1152x648.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-28T12:00:05.000Z"
-    },
-    {
       "source": "MIT Technology Review",
       "title": "This invisible light could make indoor air safer",
       "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
@@ -1043,17 +1087,6 @@
       "latestActivity": "2026-12-28T10:00:00.000Z"
     },
     {
-      "source": "Ars Technica",
-      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-      "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-      "summary": "This holiday season, give the gift of repairability.",
-      "publishedAt": "2026-12-25T11:00:28.000Z",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-25T11:00:28.000Z"
-    },
-    {
       "source": "MIT Technology Review",
       "title": "Tiny trackers are unlocking the lives of insects",
       "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
@@ -1063,39 +1096,6 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-25T10:00:00.000Z"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-      "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-      "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
-      "publishedAt": "2026-12-24T18:44:38.000Z",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-24T18:44:38.000Z"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-      "summary": "Watching Earth from spacecraft to understand what living planets look like.",
-      "publishedAt": "2026-12-24T15:00:23.000Z",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-24T15:00:23.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "AI is giving people an extreme case of future shock",
-      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some qu…",
-      "publishedAt": "2026-12-24T10:00:00.000Z",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-24T10:00:00.000Z"
     }
   ]
 }
