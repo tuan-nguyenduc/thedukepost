@@ -1,6 +1,94 @@
 {
-  "syncedAt": "2027-01-01T23:27:54.104Z",
+  "syncedAt": "2027-01-02T05:20:34.636Z",
   "items": [
+    {
+      "source": "Hacker News",
+      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+      "link": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+      "summary": "Article URL: https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf\nComments URL: https://news.ycombinator.com/item?id=51156396\nPoints: 3\n# Comments: 0",
+      "publishedAt": "2027-01-02T04:43:15.000Z",
+      "image": null,
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-02T04:43:15.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "link": "https://ghost.hack.build",
+      "summary": "Article URL: https://ghost.hack.build\nComments URL: https://news.ycombinator.com/item?id=51156201\nPoints: 15\n# Comments: 3",
+      "publishedAt": "2027-01-02T04:13:42.000Z",
+      "image": "https://ghost.hack.build/view/pictures/front/title.webp",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-02T04:13:42.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Stewart Brand has died",
+      "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "summary": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra..., https://archive.ph/U14RQ\nComments URL: https://news.ycombinator.com/item?id=51155532\nPoints: 219\n# Comments: 35",
+      "publishedAt": "2027-01-02T02:42:33.000Z",
+      "image": null,
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-02T02:42:33.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "link": "https://www.petervijeh.com/projects/iran-strike",
+      "summary": "Article URL: https://www.petervijeh.com/projects/iran-strike\nComments URL: https://news.ycombinator.com/item?id=51155182\nPoints: 183\n# Comments: 95",
+      "publishedAt": "2027-01-02T01:59:26.000Z",
+      "image": "https://petervijeh.com/projects/iran-strike/opengraph-image?d155b26a763be5c5",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-02T01:59:26.000Z"
+    },
+    {
+      "source": "Engadget",
+      "title": "Snap's $350 million settlement includes increased protections from online predators",
+      "link": "https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/",
+      "summary": "NC Attorney General Jeff Jackson provided more info on the various changes Snap will make for teen users.",
+      "publishedAt": "2027-01-02T01:39:00.000Z",
+      "image": "https://www.engadget.com/img/gallery/snaps-recent-350-million-settlement-includes-increased-protections-from-online-predators/l-intro-1798838986.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-02T01:39:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "summary": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/\nComments URL: https://news.ycombinator.com/item?id=51154827\nPoints: 120\n# Comments: 50",
+      "publishedAt": "2027-01-02T01:14:47.000Z",
+      "image": "https://static.simonwillison.net/static/2027/imagination-class-models.webp",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-02T01:14:47.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "OpenAudible has been discontinued",
+      "link": "https://openaudible.org/",
+      "summary": "Article URL: https://openaudible.org/\nComments URL: https://news.ycombinator.com/item?id=51154626\nPoints: 58\n# Comments: 29",
+      "publishedAt": "2027-01-02T00:52:42.000Z",
+      "image": null,
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-02T00:52:42.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Outperforming Rust's HashMap with 300 Lines of C",
+      "link": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+      "summary": "Article URL: https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/\nComments URL: https://news.ycombinator.com/item?id=51153896\nPoints: 51\n# Comments: 25",
+      "publishedAt": "2027-01-01T23:40:58.000Z",
+      "image": "https://fredric-cover.me/content/images/size/w1200/2026/12/CvsRust.jpeg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T23:40:58.000Z"
+    },
     {
       "source": "The Verge",
       "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
@@ -23,7 +111,7 @@
       "source": "Hacker News",
       "title": "Is there anything left in the dream of cold fusion?",
       "link": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
-      "summary": "Article URL: https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/\nComments URL: https://news.ycombinator.com/item?id=51153027\nPoints: 26\n# Co…",
+      "summary": "Article URL: https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/\nComments URL: https://news.ycombinator.com/item?id=51153027\nPoints: 81\n# Co…",
       "publishedAt": "2027-01-01T22:25:11.000Z",
       "image": "https://www.quantamagazine.org/wp-content/uploads/2026/10/Qualia-Muon-Fussion-cr.Oleg-Borodin-Social.jpg",
       "sourceCount": 1,
@@ -34,7 +122,7 @@
       "source": "Hacker News",
       "title": "Weirdstuff Warehouse Reopens",
       "link": "https://weirdstuff.com/",
-      "summary": "Article URL: https://weirdstuff.com/\nComments URL: https://news.ycombinator.com/item?id=51152947\nPoints: 21\n# Comments: 4",
+      "summary": "Article URL: https://weirdstuff.com/\nComments URL: https://news.ycombinator.com/item?id=51152947\nPoints: 64\n# Comments: 21",
       "publishedAt": "2027-01-01T22:17:40.000Z",
       "image": null,
       "sourceCount": 1,
@@ -74,7 +162,7 @@
       "source": "Hacker News",
       "title": "Detecting speech without AI in just 18 KiB of C",
       "link": "https://arxiv.org/abs/2612.49265",
-      "summary": "Article URL: https://arxiv.org/abs/2612.49265\nComments URL: https://news.ycombinator.com/item?id=51152038\nPoints: 79\n# Comments: 19",
+      "summary": "Article URL: https://arxiv.org/abs/2612.49265\nComments URL: https://news.ycombinator.com/item?id=51152038\nPoints: 181\n# Comments: 31",
       "publishedAt": "2027-01-01T20:54:03.000Z",
       "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
       "sourceCount": 1,
@@ -93,17 +181,6 @@
       "latestActivity": "2027-01-01T20:14:16.000Z"
     },
     {
-      "source": "Hacker News",
-      "title": "Fil-C's Legacy Capability Models",
-      "link": "https://fil-c.org/legacy_capability_models",
-      "summary": "Article URL: https://fil-c.org/legacy_capability_models\nComments URL: https://news.ycombinator.com/item?id=51151467\nPoints: 52\n# Comments: 2",
-      "publishedAt": "2027-01-01T20:03:12.000Z",
-      "image": "https://fil-c.org/fil-c-card.png",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2027-01-01T20:03:12.000Z"
-    },
-    {
       "source": "Ars Technica",
       "title": "Exotic quantum vortexes can be modeled with soap bubbles",
       "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
@@ -113,17 +190,6 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2027-01-01T19:01:50.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "2026 Letter",
-      "link": "https://danwang.co/2026-letter/",
-      "summary": "Article URL: https://danwang.co/2026-letter/\nComments URL: https://news.ycombinator.com/item?id=51150548\nPoints: 33\n# Comments: 3",
-      "publishedAt": "2027-01-01T18:57:19.000Z",
-      "image": "https://danwang.co/wp-content/uploads/2027/01/kent-moby-dick-700x999.png",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2027-01-01T18:57:19.000Z"
     },
     {
       "source": "Hacker News",
@@ -160,20 +226,9 @@
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes",
-      "link": "https://github.com/calebj0seph/yonder",
-      "summary": "I built this as I often work on computer graphics-adjacent projects where my agents frequently need to render things on the GPU and capture them, or run tests that involve the GPU.…",
-      "publishedAt": "2027-01-01T17:07:50.000Z",
-      "image": "https://opengraph.githubassets.com/9dc6b8af47507f6cfa9a26a99b6730e14a64eb76e7b737d1b1c660fdf5401668/calebj0seph/yonder",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2027-01-01T17:07:50.000Z"
-    },
-    {
-      "source": "Hacker News",
       "title": "TRELLIS.3",
       "link": "https://microsoft.github.io/TRELLIS.3/",
-      "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/\nComments URL: https://news.ycombinator.com/item?id=51148915\nPoints: 595\n# Comments: 198",
+      "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/\nComments URL: https://news.ycombinator.com/item?id=51148915\nPoints: 744\n# Comments: 243",
       "publishedAt": "2027-01-01T17:06:58.000Z",
       "image": null,
       "sourceCount": 1,
@@ -195,7 +250,7 @@
       "source": "Hacker News",
       "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
       "link": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
-      "summary": "Article URL: https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace\nComments URL: https://news.ycombinator.com/item?id=51148809\nPoints: 17\n# Com…",
+      "summary": "Article URL: https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace\nComments URL: https://news.ycombinator.com/item?id=51148809\nPoints: 72\n# Com…",
       "publishedAt": "2027-01-01T16:58:18.000Z",
       "image": "https://static.media.ccc.de/media/congress/2026/2663-c441969b-a2cf-5dca-943e-acc8c7b527b6_preview.jpg",
       "sourceCount": 1,
@@ -217,7 +272,7 @@
       "source": "Hacker News",
       "title": "Chongqing on Cyberpunk 35mm",
       "link": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
-      "summary": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/\nComments URL: https://news.ycombinator.com/item?id=51148479\nPoints: 188\n# Comments: 48",
+      "summary": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/\nComments URL: https://news.ycombinator.com/item?id=51148479\nPoints: 216\n# Comments: 57",
       "publishedAt": "2027-01-01T16:32:13.000Z",
       "image": "https://shellzine.net/wp-content/uploads/2027/01/chongqing_street_1.jpg",
       "sourceCount": 1,
@@ -228,7 +283,7 @@
       "source": "Hacker News",
       "title": "6K Monitors",
       "link": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
-      "summary": "Article URL: https://etbe.coker.com.au/2027/01/01/6k-monitors/\nComments URL: https://news.ycombinator.com/item?id=51148415\nPoints: 29\n# Comments: 31",
+      "summary": "Article URL: https://etbe.coker.com.au/2027/01/01/6k-monitors/\nComments URL: https://news.ycombinator.com/item?id=51148415\nPoints: 80\n# Comments: 115",
       "publishedAt": "2027-01-01T16:26:24.000Z",
       "image": null,
       "sourceCount": 1,
@@ -248,28 +303,6 @@
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: Big Dill – Pickleball in the browser",
-      "link": "https://playbigdill.com/",
-      "summary": "Hey HN! I'm an avid pickleball fan and wanted a way to play with friends when we were away.\nI spent the last couple of months building Big Dill, a 3D multiplayer pickleball game th…",
-      "publishedAt": "2027-01-01T16:00:33.000Z",
-      "image": "https://playbigdill.com/og.png?v=2",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2027-01-01T16:00:33.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "They got hooked on farming in videogames. Now they're trying to do it for real",
-      "link": "https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474",
-      "summary": "https://unwall.app/www.wsj.com/business/they-got-hooked-on-f...\nhttps://archive.is/msGf6\nComments URL: https://news.ycombinator.com/item?id=51148101\nPoints: 16\n# Comments: 5",
-      "publishedAt": "2027-01-01T16:00:15.000Z",
-      "image": null,
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2027-01-01T16:00:15.000Z"
-    },
-    {
-      "source": "Hacker News",
       "title": "What if the bottleneck is software demand, not supply?",
       "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
       "summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/\nComments URL: https://news.ycombinator.com/item?id=51147917\nPoints:…",
@@ -278,28 +311,6 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2027-01-01T15:43:02.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "The frustrations of Show HN in the AI age",
-      "link": "https://timjansen.id/p/feed/post/21",
-      "summary": "Article URL: https://timjansen.id/p/feed/post/21\nComments URL: https://news.ycombinator.com/item?id=51147905\nPoints: 253\n# Comments: 164",
-      "publishedAt": "2027-01-01T15:42:20.000Z",
-      "image": null,
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2027-01-01T15:42:20.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Italian Radio 1983: A technical discussion",
-      "link": "https://nihilarity.com/reconstructing-rock-time/",
-      "summary": "Article URL: https://nihilarity.com/reconstructing-rock-time/\nComments URL: https://news.ycombinator.com/item?id=51147904\nPoints: 25\n# Comments: 3",
-      "publishedAt": "2027-01-01T15:42:15.000Z",
-      "image": "https://nihilarity.com/reconstructing-rock-time/media/realistic-scr-6.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2027-01-01T15:42:15.000Z"
     },
     {
       "source": "Ars Technica",
@@ -446,17 +457,6 @@
     },
     {
       "source": "Wired",
-      "title": "Columbia Promo Codes: 15% Off | January 2027",
-      "link": "https://www.wired.com/story/columbia-promo-code/",
-      "summary": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
-      "publishedAt": "2027-01-01T06:00:00.000Z",
-      "image": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/191:100/w_1280,c_limit/WIRED-Coupons-R2_13.png",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2027-01-01T06:00:00.000Z"
-    },
-    {
-      "source": "Wired",
       "title": "Peacock Promo Codes: 40% Off January 2027",
       "link": "https://www.wired.com/story/peacock-promo-code/",
       "summary": "Stream your favorite shows for up to $80 off in December 2026, and save on subscription plans with the latest Peacock TV coupons from WIRED.",
@@ -490,55 +490,11 @@
     },
     {
       "source": "Wired",
-      "title": "B&H Photo Promo Codes and Deals This January 2027",
-      "link": "https://www.wired.com/story/bh-photo-coupon/",
-      "summary": "Enjoy top deals on cameras, computers, and tech essentials at B&H Photo.",
-      "publishedAt": "2027-01-01T06:00:00.000Z",
-      "image": "https://media.wired.com/photos/66ea0772ca863bb4c1028b66/191:100/w_1280,c_limit/WIRED-Coupons-4.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2027-01-01T06:00:00.000Z"
-    },
-    {
-      "source": "Wired",
-      "title": "Chewy Promo Codes: 50% Off January 2027",
-      "link": "https://www.wired.com/story/chewy-promo-code/",
-      "summary": "Explore Chewy coupon codes for $30 off, $20 off your first order of $49, 50% off pet food, and more January 2027 discounts.",
-      "publishedAt": "2027-01-01T06:00:00.000Z",
-      "image": "https://media.wired.com/photos/66ea077015aa1d8092e99428/191:100/w_1280,c_limit/WIRED-Coupons-6.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2027-01-01T06:00:00.000Z"
-    },
-    {
-      "source": "Wired",
-      "title": "Dell Coupon Codes: 20% Off for January 2027",
-      "link": "https://www.wired.com/story/dell-coupon-code/",
-      "summary": "Get 20% off with verified Dell promo code, plus today’s coupons for up to $600 off laptops, Alienware monitors, and all things tech.",
-      "publishedAt": "2027-01-01T06:00:00.000Z",
-      "image": "https://media.wired.com/photos/66ea076e571d60947a48460b/191:100/w_1280,c_limit/WIRED-Coupons-16.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2027-01-01T06:00:00.000Z"
-    },
-    {
-      "source": "Wired",
       "title": "50% Off DoorDash Promo Code | January 2027",
       "link": "https://www.wired.com/story/doordash-promo-code/",
       "summary": "Explore today’s top DoorDash promo codes for $25 off your first order, free delivery, and 50% off DashPass for students and select users.",
       "publishedAt": "2027-01-01T06:00:00.000Z",
       "image": "https://media.wired.com/photos/66ea0770c0b39dc87b71207a/191:100/w_1280,c_limit/WIRED-Coupons-10.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2027-01-01T06:00:00.000Z"
-    },
-    {
-      "source": "Wired",
-      "title": "Top Home Depot Promo Codes: 30% Off in January 2027",
-      "link": "https://www.wired.com/story/home-depot-promo-code/",
-      "summary": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this January.",
-      "publishedAt": "2027-01-01T06:00:00.000Z",
-      "image": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/191:100/w_1280,c_limit/WIRED-Coupons-R2_13.png",
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2027-01-01T06:00:00.000Z"
@@ -567,11 +523,55 @@
     },
     {
       "source": "Wired",
-      "title": "20% Off Samsung Promo Code | January 2027",
-      "link": "https://www.wired.com/story/samsung-promo-codes/",
-      "summary": "Save 30% or 10% with Samsung coupon codes, up to $1,000 on appliances, plus limited-time deals on the Galaxy Z Fold7, Flip7, and S25.",
+      "title": "Dell Coupon Codes: 20% Off for January 2027",
+      "link": "https://www.wired.com/story/dell-coupon-code/",
+      "summary": "Get 20% off with verified Dell promo code, plus today’s coupons for up to $600 off laptops, Alienware monitors, and all things tech.",
       "publishedAt": "2027-01-01T06:00:00.000Z",
-      "image": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/191:100/w_1280,c_limit/WIRED-Coupons-3.jpg",
+      "image": "https://media.wired.com/photos/66ea076e571d60947a48460b/191:100/w_1280,c_limit/WIRED-Coupons-16.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T06:00:00.000Z"
+    },
+    {
+      "source": "Wired",
+      "title": "B&H Photo Promo Codes and Deals This January 2027",
+      "link": "https://www.wired.com/story/bh-photo-coupon/",
+      "summary": "Enjoy top deals on cameras, computers, and tech essentials at B&H Photo.",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "image": "https://media.wired.com/photos/66ea0772ca863bb4c1028b66/191:100/w_1280,c_limit/WIRED-Coupons-4.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T06:00:00.000Z"
+    },
+    {
+      "source": "Wired",
+      "title": "Chewy Promo Codes: 50% Off January 2027",
+      "link": "https://www.wired.com/story/chewy-promo-code/",
+      "summary": "Explore Chewy coupon codes for $30 off, $20 off your first order of $49, 50% off pet food, and more January 2027 discounts.",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "image": "https://media.wired.com/photos/66ea077015aa1d8092e99428/191:100/w_1280,c_limit/WIRED-Coupons-6.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T06:00:00.000Z"
+    },
+    {
+      "source": "Wired",
+      "title": "Columbia Promo Codes: 15% Off | January 2027",
+      "link": "https://www.wired.com/story/columbia-promo-code/",
+      "summary": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "image": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/191:100/w_1280,c_limit/WIRED-Coupons-R2_13.png",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T06:00:00.000Z"
+    },
+    {
+      "source": "Wired",
+      "title": "Top Home Depot Promo Codes: 30% Off in January 2027",
+      "link": "https://www.wired.com/story/home-depot-promo-code/",
+      "summary": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this January.",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "image": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/191:100/w_1280,c_limit/WIRED-Coupons-R2_13.png",
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2027-01-01T06:00:00.000Z"
@@ -589,11 +589,22 @@
     },
     {
       "source": "Wired",
-      "title": "Dyson Promo Codes: 25% Off in January 2027",
-      "link": "https://www.wired.com/story/dyson-cordless-vacuum-promo-code/",
-      "summary": "Get 25% off with a Dyson coupon code, plus save up to $600 with discounts on vacuums, $150 off Airwraps, and more.",
+      "title": "Squarespace Promo Codes: 20% Off in January 2027",
+      "link": "https://www.wired.com/story/squarespace-promo-code/",
+      "summary": "Get 20% off your next website, 10% off with an exclusive Squarespace discount code, 50% off plans, and more top coupons from WIRED.",
       "publishedAt": "2027-01-01T06:00:00.000Z",
-      "image": "https://media.wired.com/photos/67b63b919468ebbf8f0cbc7a/191:100/w_1280,c_limit/WIRED-Coupons-R2_9.png",
+      "image": "https://media.wired.com/photos/66ea076ee8502211cd1d9a42/191:100/w_1280,c_limit/WIRED-Coupons-13.jpg",
+      "sourceCount": 1,
+      "related": [],
+      "latestActivity": "2027-01-01T06:00:00.000Z"
+    },
+    {
+      "source": "Wired",
+      "title": "Whoop Promo Codes: 20% Off This January 2027",
+      "link": "https://www.wired.com/story/whoop-promo-code/",
+      "summary": "Whether you're looking for a Whoop free trial, student discount, or military savings, our guide to Whoop promo codes will help you maximize your membership benefits. Stay on top of…",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "image": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/191:100/w_1280,c_limit/WIRED-Coupons-3.jpg",
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2027-01-01T06:00:00.000Z"
@@ -883,17 +894,6 @@
       "sourceCount": 1,
       "related": [],
       "latestActivity": "2026-12-30T13:15:00.000Z"
-    },
-    {
-      "source": "Engadget",
-      "title": "If Congress wants to take on tech in 2027, it has plenty of homework to copy ",
-      "link": "https://www.engadget.com/2359799/if-congress-wants-to-take-on-tech-in-2027-it-has-plenty-of-homework-to-copy/",
-      "summary": "There's no shame in borrowing Europe's legislative roadmap.",
-      "publishedAt": "2026-12-30T13:00:53.000Z",
-      "image": "https://www.engadget.com/img/gallery/if-congress-wants-to-take-on-tech-it-has-plenty-of-homework-to-copy/l-intro-1798635724.jpg",
-      "sourceCount": 1,
-      "related": [],
-      "latestActivity": "2026-12-30T13:00:53.000Z"
     },
     {
       "source": "Ars Technica",
